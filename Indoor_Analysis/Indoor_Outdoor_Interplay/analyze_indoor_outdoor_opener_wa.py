@@ -36,7 +36,7 @@ from pathlib import Path
 
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
 INDOOR_ROOT = PROJECT_ROOT / "indoor_analysis"
-OUTPUT_ROOT = INDOOR_ROOT / "Indoor_Outdoor_Interplay"
+OUTPUT_ROOT = INDOOR_ROOT / "indoor_outdoor_interplay"
 
 SEASONS = ("2024", "2025", "2026")
 RELAY_IDS = {21, 22, 23, 24, 25, 26, 29, 30, 31}
@@ -138,7 +138,7 @@ def iter_indoor_paths(year: str) -> list[tuple[Path, str]]:
     for folder in sorted(INDOOR_ROOT.iterdir()):
         if not folder.is_dir() or not folder.name.startswith("Indoor_"):
             continue
-        if folder.name == "Indoor_Outdoor_Interplay":
+        if folder.name == "indoor_outdoor_interplay":
             continue
         group = folder.name.replace("Indoor_", "")
         for gender in ("Men", "Women"):
@@ -150,10 +150,10 @@ def iter_indoor_paths(year: str) -> list[tuple[Path, str]]:
 
 def iter_outdoor_paths(year: str) -> list[tuple[Path, str]]:
     sources = [
-        (PROJECT_ROOT / "relays_findings" / "Sprinters_Relays_Findings", "Sprinters"),
-        (PROJECT_ROOT / "relays_findings" / "Hurdles_Relays_Findings", "Hurdles"),
-        (PROJECT_ROOT / "relays_findings" / "Jumps_Relays_Findings", "Jumps"),
-        (PROJECT_ROOT / "relays_findings" / "Throws_Relays_Findings", "Throws"),
+        (PROJECT_ROOT / "relays_findings" / "sprinters_relays_findings", "Sprinters"),
+        (PROJECT_ROOT / "relays_findings" / "hurdles_relays_findings", "Hurdles"),
+        (PROJECT_ROOT / "relays_findings" / "jumps_relays_findings", "Jumps"),
+        (PROJECT_ROOT / "relays_findings" / "throws_relays_findings", "Throws"),
         (PROJECT_ROOT / "new_steeplechase_data", "Distance"),
     ]
     out = []
@@ -164,7 +164,7 @@ def iter_outdoor_paths(year: str) -> list[tuple[Path, str]]:
                 path = (
                     PROJECT_ROOT
                     / "relays_findings"
-                    / "Distance_Relays_Findings"
+                    / "distance_relays_findings"
                     / f"Relays_Distance_{gender}_Outdoor_{year}_Data.csv"
                 )
             if path.exists():
@@ -609,7 +609,7 @@ def write_report(
     lines.extend(
         [
             "",
-            "Source: indoor_analysis/Indoor_Outdoor_Interplay/analyze_indoor_outdoor_opener_wa.py",
+            "Source: indoor_analysis/indoor_outdoor_interplay/analyze_indoor_outdoor_opener_wa.py",
         ]
     )
     path.write_text("\n".join(lines).rstrip() + "\n")

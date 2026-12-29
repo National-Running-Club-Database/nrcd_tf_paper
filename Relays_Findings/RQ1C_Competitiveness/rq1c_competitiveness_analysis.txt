@@ -5,7 +5,7 @@ RQ1A event = highest absolute WA personal best.
 Relay events: team WA credited to each leg athlete; clear-rate listings ordered by count clearing bar.
 
 ======================================================================
-## Sprints
+## sprints
 ======================================================================
 
 ### Men
@@ -87,7 +87,7 @@ Individual head-to-head competitiveness:
   200m vs. 400m (129 in both): 200m more competitive: 25 | 400m more competitive: 102 | ties: 2
 
 ======================================================================
-## Distance
+## distance
 ======================================================================
 
 ### Men
@@ -185,7 +185,7 @@ Individual head-to-head competitiveness:
   3000m Steeplechase vs. 5000m (44 in both): 3000m Steeplechase more competitive: 40 | 5000m more competitive: 4
 
 ======================================================================
-## Hurdles
+## hurdles
 ======================================================================
 
 ### Men
@@ -196,29 +196,29 @@ RQ1A = RQ1C agreement: 261 (88.2%) | Mismatch: 35
 Most competitive event (RQ1C):
   4x400m: 672 athletes | 81/822 clear 8th-place bar (9.9%) | threshold=785.3
   4x100m: 401 athletes | 133/506 clear 8th-place bar (26.3%) | threshold=760.3
-  400m Hurdles: 86 athletes | 27/161 clear 8th-place bar (16.8%) | threshold=728.3
-  110m Hurdles: 69 athletes | 38/117 clear 8th-place bar (32.5%) | threshold=629.0
+  400m hurdles: 86 athletes | 27/161 clear 8th-place bar (16.8%) | threshold=728.3
+  110m hurdles: 69 athletes | 38/117 clear 8th-place bar (32.5%) | threshold=629.0
 
 Best event (RQ1A) for comparison:
   4x400m: 688
   4x100m: 395
-  400m Hurdles: 95
-  110m Hurdles: 50
+  400m hurdles: 95
+  110m hurdles: 50
 
 Nationals clear-rate (ordered by count clearing 8th-place bar):
   4x100m: 133/506 (26.3%)
   4x400m: 81/822 (9.9%)
-  110m Hurdles: 38/117 (32.5%)
-  400m Hurdles: 27/161 (16.8%)
+  110m hurdles: 38/117 (32.5%)
+  400m hurdles: 27/161 (16.8%)
 
 Individual×relay competitiveness (margin above 8th-place threshold):
-  110m Hurdles vs. 4x100m (39 in both): 110m Hurdles more competitive: 18 | 4x100m more competitive: 21
-  110m Hurdles vs. 4x400m (42 in both): 110m Hurdles more competitive: 21 | 4x400m more competitive: 21
-  400m Hurdles vs. 4x100m (50 in both): 400m Hurdles more competitive: 24 | 4x100m more competitive: 25 | ties: 1
-  400m Hurdles vs. 4x400m (81 in both): 400m Hurdles more competitive: 40 | 4x400m more competitive: 41
+  110m hurdles vs. 4x100m (39 in both): 110m hurdles more competitive: 18 | 4x100m more competitive: 21
+  110m hurdles vs. 4x400m (42 in both): 110m hurdles more competitive: 21 | 4x400m more competitive: 21
+  400m hurdles vs. 4x100m (50 in both): 400m hurdles more competitive: 24 | 4x100m more competitive: 25 | ties: 1
+  400m hurdles vs. 4x400m (81 in both): 400m hurdles more competitive: 40 | 4x400m more competitive: 41
 
 Individual head-to-head competitiveness:
-  110m Hurdles vs. 400m Hurdles (69 in both): 110m Hurdles more competitive: 27 | 400m Hurdles more competitive: 42
+  110m hurdles vs. 400m hurdles (69 in both): 110m hurdles more competitive: 27 | 400m hurdles more competitive: 42
 
 ### Women
 Athletes in discipline: 673
@@ -228,32 +228,32 @@ RQ1A = RQ1C agreement: 133 (77.3%) | Mismatch: 39
 Most competitive event (RQ1C):
   4x400m: 360 athletes | 78/434 clear 8th-place bar (18.0%) | threshold=747.7
   4x100m: 208 athletes | 105/282 clear 8th-place bar (37.2%) | threshold=776.0
-  100m Hurdles: 59 athletes | 28/103 clear 8th-place bar (27.2%) | threshold=607.7
-  400m Hurdles: 46 athletes | 32/80 clear 8th-place bar (40.0%) | threshold=660.7
+  100m hurdles: 59 athletes | 28/103 clear 8th-place bar (27.2%) | threshold=607.7
+  400m hurdles: 46 athletes | 32/80 clear 8th-place bar (40.0%) | threshold=660.7
 
 Best event (RQ1A) for comparison:
   4x400m: 356
   4x100m: 234
-  100m Hurdles: 45
-  400m Hurdles: 38
+  100m hurdles: 45
+  400m hurdles: 38
 
 Nationals clear-rate (ordered by count clearing 8th-place bar):
   4x100m: 105/282 (37.2%)
   4x400m: 78/434 (18.0%)
-  400m Hurdles: 32/80 (40.0%)
-  100m Hurdles: 28/103 (27.2%)
+  400m hurdles: 32/80 (40.0%)
+  100m hurdles: 28/103 (27.2%)
 
 Individual×relay competitiveness (margin above 8th-place threshold):
-  100m Hurdles vs. 4x100m (46 in both): 100m Hurdles more competitive: 21 | 4x100m more competitive: 25
-  100m Hurdles vs. 4x400m (31 in both): 100m Hurdles more competitive: 16 | 4x400m more competitive: 15
-  400m Hurdles vs. 4x100m (30 in both): 400m Hurdles more competitive: 17 | 4x100m more competitive: 13
-  400m Hurdles vs. 4x400m (35 in both): 400m Hurdles more competitive: 25 | 4x400m more competitive: 9 | ties: 1
+  100m hurdles vs. 4x100m (46 in both): 100m hurdles more competitive: 21 | 4x100m more competitive: 25
+  100m hurdles vs. 4x400m (31 in both): 100m hurdles more competitive: 16 | 4x400m more competitive: 15
+  400m hurdles vs. 4x100m (30 in both): 400m hurdles more competitive: 17 | 4x100m more competitive: 13
+  400m hurdles vs. 4x400m (35 in both): 400m hurdles more competitive: 25 | 4x400m more competitive: 9 | ties: 1
 
 Individual head-to-head competitiveness:
-  100m Hurdles vs. 400m Hurdles (44 in both): 100m Hurdles more competitive: 18 | 400m Hurdles more competitive: 26
+  100m hurdles vs. 400m hurdles (44 in both): 100m hurdles more competitive: 18 | 400m hurdles more competitive: 26
 
 ======================================================================
-## Jumps
+## jumps
 ======================================================================
 
 ### Men
@@ -335,7 +335,7 @@ Individual head-to-head competitiveness:
   Triple Jump vs. High Jump (18 in both): Triple Jump more competitive: 6 | High Jump more competitive: 12
 
 ======================================================================
-## Throws
+## throws
 ======================================================================
 
 ### Men
@@ -414,60 +414,60 @@ Individual head-to-head competitiveness:
 ======================================================================
 
 ### Men
-  4x100m                   133 clear (133/506, 26.3%) [Sprints]
-  4x100m                   133 clear (133/506, 26.3%) [Distance]
-  4x100m                   133 clear (133/506, 26.3%) [Hurdles]
-  4x100m                   133 clear (133/506, 26.3%) [Jumps]
-  4x100m                   133 clear (133/506, 26.3%) [Throws]
-  4x400m                    81 clear (81/822, 9.9%) [Sprints]
-  4x400m                    81 clear (81/822, 9.9%) [Distance]
-  4x400m                    81 clear (81/822, 9.9%) [Hurdles]
-  4x400m                    81 clear (81/822, 9.9%) [Jumps]
-  4x400m                    81 clear (81/822, 9.9%) [Throws]
-  200m                      72 clear (72/706, 10.2%) [Sprints]
-  100m                      65 clear (65/700, 9.3%) [Sprints]
-  1500m                     51 clear (51/1179, 4.3%) [Distance]
-  800m                      46 clear (46/992, 4.6%) [Distance]
-  400m                      42 clear (42/613, 6.9%) [Sprints]
-  110m Hurdles              38 clear (38/117, 32.5%) [Hurdles]
-  5000m                     36 clear (36/737, 4.9%) [Distance]
-  Long Jump                 34 clear (34/250, 13.6%) [Jumps]
-  High Jump                 29 clear (29/104, 27.9%) [Jumps]
-  400m Hurdles              27 clear (27/161, 16.8%) [Hurdles]
-  Discus                    25 clear (25/131, 19.1%) [Throws]
-  3000m Steeplechase        24 clear (24/265, 9.1%) [Distance]
-  Triple Jump               23 clear (23/100, 23.0%) [Jumps]
-  Shot Put                  22 clear (22/172, 12.8%) [Throws]
-  Hammer Throw               0 clear (0/8, 0.0%) [Throws]
-  Javelin Throw              0 clear (0/44, 0.0%) [Throws]
+  4x100m                   133 clear (133/506, 26.3%) [sprints]
+  4x100m                   133 clear (133/506, 26.3%) [distance]
+  4x100m                   133 clear (133/506, 26.3%) [hurdles]
+  4x100m                   133 clear (133/506, 26.3%) [jumps]
+  4x100m                   133 clear (133/506, 26.3%) [throws]
+  4x400m                    81 clear (81/822, 9.9%) [sprints]
+  4x400m                    81 clear (81/822, 9.9%) [distance]
+  4x400m                    81 clear (81/822, 9.9%) [hurdles]
+  4x400m                    81 clear (81/822, 9.9%) [jumps]
+  4x400m                    81 clear (81/822, 9.9%) [throws]
+  200m                      72 clear (72/706, 10.2%) [sprints]
+  100m                      65 clear (65/700, 9.3%) [sprints]
+  1500m                     51 clear (51/1179, 4.3%) [distance]
+  800m                      46 clear (46/992, 4.6%) [distance]
+  400m                      42 clear (42/613, 6.9%) [sprints]
+  110m hurdles              38 clear (38/117, 32.5%) [hurdles]
+  5000m                     36 clear (36/737, 4.9%) [distance]
+  Long Jump                 34 clear (34/250, 13.6%) [jumps]
+  High Jump                 29 clear (29/104, 27.9%) [jumps]
+  400m hurdles              27 clear (27/161, 16.8%) [hurdles]
+  Discus                    25 clear (25/131, 19.1%) [throws]
+  3000m Steeplechase        24 clear (24/265, 9.1%) [distance]
+  Triple Jump               23 clear (23/100, 23.0%) [jumps]
+  Shot Put                  22 clear (22/172, 12.8%) [throws]
+  Hammer Throw               0 clear (0/8, 0.0%) [throws]
+  Javelin Throw              0 clear (0/44, 0.0%) [throws]
 
 ### Women
-  4x100m                   105 clear (105/282, 37.2%) [Sprints]
-  4x100m                   105 clear (105/282, 37.2%) [Distance]
-  4x100m                   105 clear (105/282, 37.2%) [Hurdles]
-  4x100m                   105 clear (105/282, 37.2%) [Jumps]
-  4x100m                   105 clear (105/282, 37.2%) [Throws]
-  4x400m                    78 clear (78/434, 18.0%) [Sprints]
-  4x400m                    78 clear (78/434, 18.0%) [Distance]
-  4x400m                    78 clear (78/434, 18.0%) [Hurdles]
-  4x400m                    78 clear (78/434, 18.0%) [Jumps]
-  4x400m                    78 clear (78/434, 18.0%) [Throws]
-  1500m                     46 clear (46/577, 8.0%) [Distance]
-  400m Hurdles              32 clear (32/80, 40.0%) [Hurdles]
-  800m                      30 clear (30/468, 6.4%) [Distance]
-  5000m                     29 clear (29/303, 9.6%) [Distance]
-  100m Hurdles              28 clear (28/103, 27.2%) [Hurdles]
-  High Jump                 28 clear (28/75, 37.3%) [Jumps]
-  100m                      27 clear (27/290, 9.3%) [Sprints]
-  Long Jump                 26 clear (26/157, 16.6%) [Jumps]
-  200m                      25 clear (25/348, 7.2%) [Sprints]
-  Discus                    25 clear (25/86, 29.1%) [Throws]
-  400m                      23 clear (23/244, 9.4%) [Sprints]
-  Shot Put                  23 clear (23/115, 20.0%) [Throws]
-  3000m Steeplechase        22 clear (22/135, 16.3%) [Distance]
-  Triple Jump               18 clear (18/57, 31.6%) [Jumps]
-  Hammer Throw               0 clear (0/7, 0.0%) [Throws]
-  Javelin Throw              0 clear (0/21, 0.0%) [Throws]
+  4x100m                   105 clear (105/282, 37.2%) [sprints]
+  4x100m                   105 clear (105/282, 37.2%) [distance]
+  4x100m                   105 clear (105/282, 37.2%) [hurdles]
+  4x100m                   105 clear (105/282, 37.2%) [jumps]
+  4x100m                   105 clear (105/282, 37.2%) [throws]
+  4x400m                    78 clear (78/434, 18.0%) [sprints]
+  4x400m                    78 clear (78/434, 18.0%) [distance]
+  4x400m                    78 clear (78/434, 18.0%) [hurdles]
+  4x400m                    78 clear (78/434, 18.0%) [jumps]
+  4x400m                    78 clear (78/434, 18.0%) [throws]
+  1500m                     46 clear (46/577, 8.0%) [distance]
+  400m hurdles              32 clear (32/80, 40.0%) [hurdles]
+  800m                      30 clear (30/468, 6.4%) [distance]
+  5000m                     29 clear (29/303, 9.6%) [distance]
+  100m hurdles              28 clear (28/103, 27.2%) [hurdles]
+  High Jump                 28 clear (28/75, 37.3%) [jumps]
+  100m                      27 clear (27/290, 9.3%) [sprints]
+  Long Jump                 26 clear (26/157, 16.6%) [jumps]
+  200m                      25 clear (25/348, 7.2%) [sprints]
+  Discus                    25 clear (25/86, 29.1%) [throws]
+  400m                      23 clear (23/244, 9.4%) [sprints]
+  Shot Put                  23 clear (23/115, 20.0%) [throws]
+  3000m Steeplechase        22 clear (22/135, 16.3%) [distance]
+  Triple Jump               18 clear (18/57, 31.6%) [jumps]
+  Hammer Throw               0 clear (0/7, 0.0%) [throws]
+  Javelin Throw              0 clear (0/21, 0.0%) [throws]
 
 ======================================================================
 ## Relay Events Excluded from Threshold-Based Comparisons

@@ -10,7 +10,7 @@ when scoring predictions of that event.
 Usage
 -----
   python analyze_test_data_leakage.py
-  python analyze_test_data_leakage.py --dataset All_Divisions
+  python analyze_test_data_leakage.py --dataset all_divisions
   python analyze_test_data_leakage.py --dataset D1_Only
   python analyze_test_data_leakage.py --dataset both
 
@@ -103,8 +103,8 @@ Executive verdict
 
 
 def _dataset_paths(name: str) -> dict[str, Path]:
-    if name == "All_Divisions":
-        base = OUT_ROOT / "All_Divisions"
+    if name == "all_divisions":
+        base = OUT_ROOT / "all_divisions"
         return {
             "base": base,
             "predictions": base / "model_validation" / "predictions.csv",
@@ -369,13 +369,13 @@ def main(argv: list[str] | None = None) -> None:
     )
     parser.add_argument(
         "--dataset",
-        choices=("All_Divisions", "D1_Only", "both"),
+        choices=("all_divisions", "D1_Only", "both"),
         default="both",
         help="Which validation outputs to scan (default: both).",
     )
     args = parser.parse_args(argv)
     names = (
-        ["All_Divisions", "D1_Only"]
+        ["all_divisions", "D1_Only"]
         if args.dataset == "both"
         else [args.dataset]
     )

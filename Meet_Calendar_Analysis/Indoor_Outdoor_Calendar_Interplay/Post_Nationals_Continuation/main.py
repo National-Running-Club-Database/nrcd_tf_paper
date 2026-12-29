@@ -1,4 +1,4 @@
-"""CLI for Post_Nationals_Continuation analysis."""
+"""CLI for post_nationals_continuation analysis."""
 
 from __future__ import annotations
 

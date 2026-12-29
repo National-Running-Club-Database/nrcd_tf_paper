@@ -1,4 +1,4 @@
-Cross-Event Time Models — 5 Races Per Season (Sprints & Distance)
+Cross-Event Time Models — 5 Races Per Season (sprints & distance)
 ======================================================================
 
 Method:
@@ -171,10 +171,10 @@ Distance — Women
   Ratio 1500m/800m: median 2.069 (IQR 2.007–2.144)
   Median times in sample: 800m 155.83s, 1500m 323.04s
 
-Not reported for Sprints — Women (n < 20 athlete-season pairs):
+Not reported for sprints — Women (n < 20 athlete-season pairs):
   100m -> 400m, 200m -> 400m, 400m -> 100m, 400m -> 200m
 
-Not reported for Distance — Women (n < 20 athlete-season pairs):
+Not reported for distance — Women (n < 20 athlete-season pairs):
   800m -> 5000m, 1500m -> 5000m, 5000m -> 800m, 5000m -> 1500m
 
 Pair summary tables
@@ -210,14 +210,14 @@ Distance — Women (5 races per season)
 
 Accuracy vs all athlete-season models
 -------------------------------------
-  Men Distance 1500m->5000m: all-season 23.114s -> 5 races 18.792s (-4.322s)
-  Men Distance 800m->5000m: all-season 23.740s -> 5 races 20.969s (-2.771s)
-  Men Sprints 200m->400m: all-season 1.170s -> 5 races 0.899s (-0.271s)
-  Men Distance 5000m->1500m: all-season 5.817s -> 5 races 5.671s (-0.146s)
-  Men Sprints 400m->200m: all-season 0.527s -> 5 races 0.398s (-0.129s)
-  Women Sprints 100m->200m: all-season 0.482s -> 5 races 0.368s (-0.114s)
-  Men Sprints 400m->100m: all-season 0.272s -> 5 races 0.223s (-0.049s)
-  Women Sprints 200m->100m: all-season 0.187s -> 5 races 0.177s (-0.010s)
+  Men distance 1500m->5000m: all-season 23.114s -> 5 races 18.792s (-4.322s)
+  Men distance 800m->5000m: all-season 23.740s -> 5 races 20.969s (-2.771s)
+  Men sprints 200m->400m: all-season 1.170s -> 5 races 0.899s (-0.271s)
+  Men distance 5000m->1500m: all-season 5.817s -> 5 races 5.671s (-0.146s)
+  Men sprints 400m->200m: all-season 0.527s -> 5 races 0.398s (-0.129s)
+  Women sprints 100m->200m: all-season 0.482s -> 5 races 0.368s (-0.114s)
+  Men sprints 400m->100m: all-season 0.272s -> 5 races 0.223s (-0.049s)
+  Women sprints 200m->100m: all-season 0.187s -> 5 races 0.177s (-0.010s)
 
 When to use these vs other formula sets
 ---------------------------------------

@@ -1,10 +1,15 @@
+SUPERSEDED — circular routing / earlier paper claim.
+Current outdoor feature-aware formulas use non-circular eligibility.
+See Track Paper Feedback/ and feature_importance_point_band_time_models/
+new_feature_important_time_models_noncircular_band_800_1000.txt.
+
 Feature-Important Time Models — WA Band 800-1000 (Width 200, with Steeplechase)
 ===============================================================================
 
 Method:
   • Data: outdoor CSVs 2024–2026, results on/after March 1.
   • Population: athlete-seasons with ≥1 individual result in WA [800, 1000).
-  • Excludes relays. Sprints (100/200/400) & Distance
+  • Excludes relays. sprints (100/200/400) & distance
     (800/1500/3000m Steeplechase/5000) — corrected steeple WA from
     new_steeplechase_data.
   • Pooled formula: lowest-CV winner among candidate families (same search
@@ -794,8 +799,8 @@ Coverage / notes
   • Cohort formulas require n≥12; thin cells fall back to pooled.
   • Prefer the recommended strategy when its labels are available;
     otherwise use the next-best listed feature or the pooled formula.
-  • Distance includes corrected 3000m Steeplechase WA.
+  • distance includes corrected 3000m Steeplechase WA.
 
 Source:
-  new_steeplechase_data/Feature_Importance_Point_Band_Time_Models/generate_new_format_feature_important_time_models.py
+  new_steeplechase_data/feature_importance_point_band_time_models/generate_new_format_feature_important_time_models.py
   Feature importance CV: pair_strategy_cv_by_band_with_steeple.csv

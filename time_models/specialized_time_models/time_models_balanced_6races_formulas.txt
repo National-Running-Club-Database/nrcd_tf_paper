@@ -1,4 +1,4 @@
-Cross-Event Time Models — Balanced Athletes — 6 Races Per Season (Sprints & Distance)
+Cross-Event Time Models — Balanced Athletes — 6 Races Per Season (sprints & distance)
 ========================================================================================
 
 Method:
@@ -66,7 +66,7 @@ Sprints — Men
   Ratio 100m/200m: median 0.489 (IQR 0.485–0.490)
   Median times in sample: 200m 24.61s, 100m 12.02s
 
-Not reported for Sprints — Men (n < 12 balanced athlete-season pairs):
+Not reported for sprints — Men (n < 12 balanced athlete-season pairs):
   100m -> 400m (n=1), 200m -> 400m (n=5), 400m -> 100m (n=1), 400m -> 200m (n=5)
 
 
@@ -124,7 +124,7 @@ Distance — Men
   Ratio 1500m/800m: median 2.084 (IQR 2.068–2.101)
   Median times in sample: 800m 130.02s, 1500m 270.07s
 
-Not reported for Distance — Men (n < 12 balanced athlete-season pairs):
+Not reported for distance — Men (n < 12 balanced athlete-season pairs):
   800m -> 5000m (n=1), 1500m -> 5000m (n=7), 5000m -> 800m (n=1), 5000m -> 1500m (n=7)
 
 
@@ -152,10 +152,10 @@ Accuracy vs pooled 6-race models (applied to balanced cohort)
 
   Pair                    Pooled on balanced   Balanced CV   Improvement
   ----------------------  ------------------   -----------   -----------
-  Men Distance 800m->1500m              3.625s       1.192s       -2.433s
-  Men Distance 1500m->800m              1.618s       0.749s       -0.869s
-  Men Sprints 100m->200m              0.190s       0.110s       -0.079s
-  Men Sprints 200m->100m              0.092s       0.058s       -0.034s
+  Men distance 800m->1500m              3.625s       1.192s       -2.433s
+  Men distance 1500m->800m              1.618s       0.749s       -0.869s
+  Men sprints 100m->200m              0.190s       0.110s       -0.079s
+  Men sprints 200m->100m              0.092s       0.058s       -0.034s
 
 When to use these vs other formula sets
 ---------------------------------------

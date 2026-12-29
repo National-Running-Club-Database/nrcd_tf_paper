@@ -4,7 +4,7 @@ Point-Band Time Models — Combined Report
 Three waves: band widths 100, 150, and 200 World Athletics points.
 Band starts every 50 points (overlapping windows).
 Athlete-season included in a band if ≥1 individual result falls in that band.
-Relays and 3000m Steeplechase excluded. Sprints & Distance only.
+Relays and 3000m Steeplechase excluded. sprints & distance only.
 
 === Width 100 ===
 Most accurate: 850-950 (mean CV 2.412s, 10 pairs)

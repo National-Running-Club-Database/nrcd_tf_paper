@@ -1,4 +1,4 @@
-All_Divisions — all scraped men's documents · SEASON-PB protocol only
+all_divisions — all scraped men's documents · SEASON-PB protocol only
 Includes NCAA D1 / D3 / NAIA. Same absolute tolerances as main pipeline.
 Chronological evaluation intentionally omitted (matches D1_Only analysis).
 Note: 2026_Outdoor_Marks.pdf is Air Force (GOAIRFORCEFALCONS.COM), not Colorado State; men pages 1–4 only.

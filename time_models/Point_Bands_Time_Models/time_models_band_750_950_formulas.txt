@@ -1,4 +1,4 @@
-Cross-Event Time Models — WA Point Band 750-950 (Width 200) (Sprints & Distance)
+Cross-Event Time Models — WA Point Band 750-950 (Width 200) (sprints & distance)
 =====================================================================================
 
 Method:
@@ -8,7 +8,7 @@ Method:
   • Athlete-season PB: fastest valid mark per event within that season (WA > 0).
   • Model selection: 5-fold cross-validation across 8+ candidate model families;
     the formula below is the lowest-CV-median-|error| winner for each pair.
-  • Relays and 3000m Steeplechase excluded. Sprints and Distance only.
+  • Relays and 3000m Steeplechase excluded. sprints and distance only.
   • Minimum n = 20 athlete-season pairs required to report a model.
   • CV settings: seed=42, folds=5.
 
@@ -233,7 +233,7 @@ Distance — Women
   Ratio 1500m/800m: median 2.007 (IQR 1.981–2.059)
   Median times in sample: 800m 146.41s, 1500m 295.37s
 
-Not reported for Distance — Women (n < 20 athlete-season pairs):
+Not reported for distance — Women (n < 20 athlete-season pairs):
   800m -> 5000m, 5000m -> 800m
 
 Pair summary tables
@@ -280,4 +280,4 @@ When to use these vs other formula sets
     time_models_5_races_formulas.txt (5 races), and
     cross_event_time_models_report.txt (full sample).
 
-Source: Point_Bands_Time_Models/generate_point_band_formulas.py
+Source: point_bands_time_models/generate_point_band_formulas.py

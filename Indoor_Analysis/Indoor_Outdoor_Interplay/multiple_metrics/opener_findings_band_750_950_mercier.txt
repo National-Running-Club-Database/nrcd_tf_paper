@@ -94,4 +94,4 @@ Caveats:
   • This file restricts to outdoor opener WA ∈ [750, 950); indoor opener
     score is unrestricted (may fall outside a comparable band).
 
-Source: indoor_analysis/Indoor_Outdoor_Interplay/analyze_opener_multi_metric.py
+Source: indoor_analysis/indoor_outdoor_interplay/analyze_opener_multi_metric.py

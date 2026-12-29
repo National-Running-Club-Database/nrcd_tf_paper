@@ -7,7 +7,7 @@ season openers (no indoor sections).
 Reads existing multiple_metrics detail CSVs (does not re-scrape). For WA,
 uses the copied detail file.
 
-Outputs → Indoor_Outdoor_Interplay/multiple_metrics/
+Outputs → indoor_outdoor_interplay/multiple_metrics/
   outdoor_first_event_recommendations_band_750_950_{wa,vdot,purdy,mercier}.txt
   outdoor_first_event_band_750_950_detail_{metric}.csv
 """
@@ -23,7 +23,7 @@ PROJECT_ROOT = Path(__file__).resolve().parents[2]
 OUT_DIR = (
     PROJECT_ROOT
     / "indoor_analysis"
-    / "Indoor_Outdoor_Interplay"
+    / "indoor_outdoor_interplay"
     / "multiple_metrics"
 )
 
@@ -251,7 +251,7 @@ Outdoor-only first-event recommendations (band 750–950)
 
   Same dual-season cohort as first_event_recommendations_*; indoor sections omitted.
   Regenerate:
-    python indoor_analysis/Indoor_Outdoor_Interplay/analyze_outdoor_first_event_multi_metric.py
+    python indoor_analysis/indoor_outdoor_interplay/analyze_outdoor_first_event_multi_metric.py
 """.strip()
     if readme.exists():
         text = readme.read_text(encoding="utf-8")

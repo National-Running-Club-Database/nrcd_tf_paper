@@ -1,8 +1,8 @@
 """CLI entrypoint for the time_models module (root-level build scripts).
 
-This module's real content lives in self-contained subfolders (Point_Bands_Time_Models/,
-specialized_time_models/, Short_Long_Specialization_Time_Models/, new_factors/,
-Combined_Specialization_Time_Models/, six_to_ten_races_time_models/, model_search/), each
+This module's real content lives in self-contained subfolders (point_bands_time_models/,
+specialized_time_models/, short_long_specialization_time_models/, new_factors/,
+combined_specialization_time_models/, six_to_ten_races_time_models/, model_search/), each
 with its own analyze_*.py / build_*.py entrypoints — see README.md for the full list.
 main.py wires the two root-level build scripts plus the inferential research layer.
 
@@ -27,7 +27,7 @@ COMMANDS = {
     "cross_event": "build_cross_event_time_models.py",
     "higher_races_report": "generate_higher_races_formula_reports.py",
     "research": "research_stats.py",
-    "indoor_outdoor": "Indoor_to_Outdoor_Predictions/main.py",
+    "indoor_outdoor": "indoor_to_outdoor_predictions/main.py",
 }
 
 

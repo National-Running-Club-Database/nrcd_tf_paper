@@ -27,7 +27,7 @@ Records with ≥2 results: 7,106
 
 ### Men
 
-**Sprints** (n=2,226)
+**sprints** (n=2,226)
   Avg proportion: 0.846 | Median: 1.000
   Avg meets/season: 2.5 | Peaked in final 25% of schedule: 73.1% | Peaked by midpoint (≤50%): 21.4%
   Distribution:
@@ -36,7 +36,7 @@ Records with ≥2 results: 7,106
     second half (51–75%): 178 (8.0%)
     late (76–100%): 1,572 (70.6%)
 
-**Distance** (n=3,298)
+**distance** (n=3,298)
   Avg proportion: 0.835 | Median: 1.000
   Avg meets/season: 2.3 | Peaked in final 25% of schedule: 69.5% | Peaked by midpoint (≤50%): 23.0%
   Distribution:
@@ -45,7 +45,7 @@ Records with ≥2 results: 7,106
     second half (51–75%): 335 (10.2%)
     late (76–100%): 2,203 (66.8%)
 
-**Hurdles** (n=1,426)
+**hurdles** (n=1,426)
   Avg proportion: 0.908 | Median: 1.000
   Avg meets/season: 1.7 | Peaked in final 25% of schedule: 82.5% | Peaked by midpoint (≤50%): 13.8%
   Distribution:
@@ -54,7 +54,7 @@ Records with ≥2 results: 7,106
     second half (51–75%): 64 (4.5%)
     late (76–100%): 1,165 (81.7%)
 
-**Jumps** (n=1,545)
+**jumps** (n=1,545)
   Avg proportion: 0.893 | Median: 1.000
   Avg meets/season: 1.7 | Peaked in final 25% of schedule: 79.8% | Peaked by midpoint (≤50%): 16.7%
   Distribution:
@@ -63,7 +63,7 @@ Records with ≥2 results: 7,106
     second half (51–75%): 66 (4.3%)
     late (76–100%): 1,221 (79.0%)
 
-**Throws** (n=1,512)
+**throws** (n=1,512)
   Avg proportion: 0.889 | Median: 1.000
   Avg meets/season: 1.8 | Peaked in final 25% of schedule: 79.3% | Peaked by midpoint (≤50%): 17.1%
   Distribution:
@@ -74,7 +74,7 @@ Records with ≥2 results: 7,106
 
 ### Women
 
-**Sprints** (n=1,067)
+**sprints** (n=1,067)
   Avg proportion: 0.847 | Median: 1.000
   Avg meets/season: 2.4 | Peaked in final 25% of schedule: 72.7% | Peaked by midpoint (≤50%): 21.0%
   Distribution:
@@ -83,7 +83,7 @@ Records with ≥2 results: 7,106
     second half (51–75%): 100 (9.4%)
     late (76–100%): 743 (69.6%)
 
-**Distance** (n=1,633)
+**distance** (n=1,633)
   Avg proportion: 0.850 | Median: 1.000
   Avg meets/season: 2.1 | Peaked in final 25% of schedule: 72.1% | Peaked by midpoint (≤50%): 21.7%
   Distribution:
@@ -92,7 +92,7 @@ Records with ≥2 results: 7,106
     second half (51–75%): 143 (8.8%)
     late (76–100%): 1,136 (69.6%)
 
-**Hurdles** (n=771)
+**hurdles** (n=771)
   Avg proportion: 0.900 | Median: 1.000
   Avg meets/season: 1.7 | Peaked in final 25% of schedule: 80.9% | Peaked by midpoint (≤50%): 14.4%
   Distribution:
@@ -101,7 +101,7 @@ Records with ≥2 results: 7,106
     second half (51–75%): 45 (5.8%)
     late (76–100%): 615 (79.8%)
 
-**Jumps** (n=837)
+**jumps** (n=837)
   Avg proportion: 0.876 | Median: 1.000
   Avg meets/season: 1.8 | Peaked in final 25% of schedule: 77.3% | Peaked by midpoint (≤50%): 18.8%
   Distribution:
@@ -110,7 +110,7 @@ Records with ≥2 results: 7,106
     second half (51–75%): 48 (5.7%)
     late (76–100%): 632 (75.5%)
 
-**Throws** (n=813)
+**throws** (n=813)
   Avg proportion: 0.872 | Median: 1.000
   Avg meets/season: 1.8 | Peaked in final 25% of schedule: 77.0% | Peaked by midpoint (≤50%): 19.3%
   Distribution:
@@ -123,7 +123,7 @@ Records with ≥2 results: 7,106
 
 ### Men
 
-**Sprints** (n=1,198)
+**sprints** (n=1,198)
   Avg proportion: 0.714 | Median: 0.732
   Peaked in final 25% of schedule: 50.0% | Peaked by midpoint (≤50%): 39.7%
   By number of results in season:
@@ -138,7 +138,7 @@ Records with ≥2 results: 7,106
     10 meets: n=14, avg proportion=0.643, median=0.750, late-peak rate=50.0%
     12 meets: n=15, avg proportion=0.639, median=0.750, late-peak rate=53.3%
 
-**Distance** (n=1,879)
+**distance** (n=1,879)
   Avg proportion: 0.711 | Median: 0.667
   Peaked in final 25% of schedule: 46.5% | Peaked by midpoint (≤50%): 40.4%
   By number of results in season:
@@ -151,7 +151,7 @@ Records with ≥2 results: 7,106
     8 meets: n=28, avg proportion=0.652, median=0.625, late-peak rate=42.9%
     9 meets: n=19, avg proportion=0.608, median=0.667, late-peak rate=47.4%
 
-**Hurdles** (n=501)
+**hurdles** (n=501)
   Avg proportion: 0.738 | Median: 0.750
   Peaked in final 25% of schedule: 50.3% | Peaked by midpoint (≤50%): 39.3%
   By number of results in season:
@@ -162,7 +162,7 @@ Records with ≥2 results: 7,106
     6 meets: n=12, avg proportion=0.722, median=0.833, late-peak rate=66.7%
     7 meets: n=11, avg proportion=0.701, median=0.714, late-peak rate=45.5%
 
-**Jumps** (n=604)
+**jumps** (n=604)
   Avg proportion: 0.727 | Median: 0.667
   Peaked in final 25% of schedule: 48.3% | Peaked by midpoint (≤50%): 42.7%
   By number of results in season:
@@ -172,7 +172,7 @@ Records with ≥2 results: 7,106
     5 meets: n=25, avg proportion=0.544, median=0.400, late-peak rate=36.0%
     6 meets: n=14, avg proportion=0.679, median=0.750, late-peak rate=50.0%
 
-**Throws** (n=583)
+**throws** (n=583)
   Avg proportion: 0.711 | Median: 0.667
   Peaked in final 25% of schedule: 46.3% | Peaked by midpoint (≤50%): 44.4%
   By number of results in season:
@@ -185,7 +185,7 @@ Records with ≥2 results: 7,106
 
 ### Women
 
-**Sprints** (n=581)
+**sprints** (n=581)
   Avg proportion: 0.718 | Median: 0.714
   Peaked in final 25% of schedule: 49.9% | Peaked by midpoint (≤50%): 38.6%
   By number of results in season:
@@ -198,7 +198,7 @@ Records with ≥2 results: 7,106
     8 meets: n=15, avg proportion=0.625, median=0.625, late-peak rate=46.7%
     9 meets: n=14, avg proportion=0.690, median=0.667, late-peak rate=42.9%
 
-**Distance** (n=863)
+**distance** (n=863)
   Avg proportion: 0.717 | Median: 0.667
   Peaked in final 25% of schedule: 47.2% | Peaked by midpoint (≤50%): 41.0%
   By number of results in season:
@@ -210,7 +210,7 @@ Records with ≥2 results: 7,106
     7 meets: n=16, avg proportion=0.688, median=0.714, late-peak rate=31.2%
     8 meets: n=13, avg proportion=0.654, median=0.625, late-peak rate=38.5%
 
-**Hurdles** (n=266)
+**hurdles** (n=266)
   Avg proportion: 0.709 | Median: 0.667
   Peaked in final 25% of schedule: 44.7% | Peaked by midpoint (≤50%): 41.7%
   By number of results in season:
@@ -220,7 +220,7 @@ Records with ≥2 results: 7,106
     5 meets: n=24, avg proportion=0.742, median=0.800, late-peak rate=58.3%
     6 meets: n=15, avg proportion=0.756, median=0.833, late-peak rate=53.3%
 
-**Jumps** (n=327)
+**jumps** (n=327)
   Avg proportion: 0.682 | Median: 0.625
   Peaked in final 25% of schedule: 41.9% | Peaked by midpoint (≤50%): 48.0%
   By number of results in season:
@@ -230,7 +230,7 @@ Records with ≥2 results: 7,106
     5 meets: n=19, avg proportion=0.726, median=0.800, late-peak rate=57.9%
     6 meets: n=12, avg proportion=0.500, median=0.500, late-peak rate=16.7%
 
-**Throws** (n=304)
+**throws** (n=304)
   Avg proportion: 0.657 | Median: 0.500
   Peaked in final 25% of schedule: 38.5% | Peaked by midpoint (≤50%): 51.6%
   By number of results in season:
@@ -243,11 +243,11 @@ Records with ≥2 results: 7,106
 ## C. Cross-group comparison (≥2 results, all genders combined)
 
 Ranked by avg best-event proportion (higher = later seasonal peak):
-  Hurdles    n=  767  avg=0.728  median=0.667  late-peak=48.4%
-  Sprints    n=1,779  avg=0.715  median=0.714  late-peak=50.0%
-  Distance   n=2,742  avg=0.713  median=0.667  late-peak=46.7%
-  Jumps      n=  931  avg=0.712  median=0.667  late-peak=46.1%
-  Throws     n=  887  avg=0.693  median=0.667  late-peak=43.6%
+  hurdles    n=  767  avg=0.728  median=0.667  late-peak=48.4%
+  sprints    n=1,779  avg=0.715  median=0.714  late-peak=50.0%
+  distance   n=2,742  avg=0.713  median=0.667  late-peak=46.7%
+  jumps      n=  931  avg=0.712  median=0.667  late-peak=46.1%
+  throws     n=  887  avg=0.693  median=0.667  late-peak=43.6%
 
 ## D. Implications for race-volume vs championship timing
 

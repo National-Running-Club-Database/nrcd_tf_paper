@@ -1,15 +1,15 @@
-"""Average relay / meet volume by race-count bin (Including_Relays_Plots).
+"""Average relay / meet volume by race-count bin (including_relays_plots).
 
 For each gender × event_group, athletes are binned by how many races they
 contested in that group-season. Within each bin, report:
   • mean number of relay races
-  • mean number of distinct meets (Averaged_Out_Plots companion)
+  • mean number of distinct meets (averaged_out_plots companion)
 
 Two binning axes:
   1. total_result_count  — same definition as the point-jump / Averaged_Out plots
   2. individual_result_count — individual marks only (excludes relays)
 
-Outputs → number_of_events_question/Including_Relays_Plots/
+Outputs → number_of_events_question/including_relays_plots/
 """
 
 from __future__ import annotations
@@ -22,12 +22,12 @@ from pathlib import Path
 
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
 MODULE_ROOT = Path(__file__).resolve().parent
-OUT_DIR = MODULE_ROOT / "Including_Relays_Plots"
+OUT_DIR = MODULE_ROOT / "including_relays_plots"
 
 if str(PROJECT_ROOT) not in sys.path:
     sys.path.insert(0, str(PROJECT_ROOT))
 
-PYLIBS = PROJECT_ROOT / "non_relays_findings" / "Sprints_Events_Counting" / ".pylibs"
+PYLIBS = PROJECT_ROOT / "non_relays_findings" / "sprints_events_counting" / ".pylibs"
 if PYLIBS.exists():
     sys.path.insert(0, str(PYLIBS))
 os.environ.setdefault("MPLCONFIGDIR", str(MODULE_ROOT / ".mplconfig"))
@@ -202,7 +202,7 @@ def plot_avg_meets(
     bin_axis: str,
     title_prefix: str,
 ) -> None:
-    """Companion to Averaged_Out_Plots: avg distinct meets vs race-count bin."""
+    """Companion to averaged_out_plots: avg distinct meets vs race-count bin."""
     out_dir.mkdir(parents=True, exist_ok=True)
     for gender in ("Men", "Women"):
         for group in FOCUS_GROUPS:
@@ -264,7 +264,7 @@ def write_report(
         "  how many of those races are relays on average?",
         "",
         "Context:",
-        "  The main Averaged_Out_Plots / point-jump panels use result_count as the",
+        "  The main averaged_out_plots / point-jump panels use result_count as the",
         "  x-axis but do not break out how much of that volume is relays vs",
         "  individual events — especially salient for Sprints and Distance.",
         "",
@@ -328,7 +328,7 @@ def write_report(
 
     # Highlight Sprints / Distance — relays and meets at high volume
     lines += [
-        "Headline — Sprints & Distance (TOTAL race-count bins; matches Averaged_Out_Plots x-axis)",
+        "Headline — Sprints & Distance (TOTAL race-count bins; matches averaged_out_plots x-axis)",
         "-" * 80,
     ]
     for gender in ("Men", "Women"):
@@ -384,7 +384,7 @@ def write_report(
         "  avg_relays_by_total_result_count.csv          (includes avg_meets)",
         "  avg_relays_by_individual_result_count.csv     (includes avg_meets)",
         "  plots/avg_relays_by_*_*.png",
-        "  plots/avg_meets_by_total_result_count_*.png   (Averaged_Out_Plots companion)",
+        "  plots/avg_meets_by_total_result_count_*.png   (averaged_out_plots companion)",
         "  plots/avg_meets_by_individual_result_count_*.png",
         "",
         "Source: number_of_events_question/analyze_relay_volume_by_race_count.py",
@@ -450,7 +450,7 @@ def main() -> None:
         title_prefix="Individual races in group (excl. relays)",
     )
 
-    # Dedicated CSV focused on Averaged_Out_Plots companion (total-count bins)
+    # Dedicated CSV focused on averaged_out_plots companion (total-count bins)
     meets_focus = [
         {
             "gender": r["gender"],

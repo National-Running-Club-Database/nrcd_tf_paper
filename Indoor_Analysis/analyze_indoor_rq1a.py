@@ -19,8 +19,8 @@ from typing import Callable
 
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
 INDOOR_ROOT = Path(__file__).resolve().parent
-OUTPUT_ROOT = INDOOR_ROOT / "RQ1A_Best_Event"
-PYLIBS = PROJECT_ROOT / "non_relays_findings" / "Sprints_Events_Counting" / ".pylibs"
+OUTPUT_ROOT = INDOOR_ROOT / "rq1a_best_event"
+PYLIBS = PROJECT_ROOT / "non_relays_findings" / "sprints_events_counting" / ".pylibs"
 if PYLIBS.exists():
     sys.path.insert(0, str(PYLIBS))
 
@@ -79,7 +79,7 @@ EVENT_COLORS = {
 @dataclass(frozen=True)
 class IndoorDiscipline:
     label: str
-    data_folder: str  # e.g. Indoor_Sprints
+    data_folder: str  # e.g. indoor_sprints
     file_group: str  # e.g. Sprints (matches CSV name)
     individual_event_order: list[str]
     event_map_for_gender: Callable[[str], dict[int, str]]
@@ -497,7 +497,7 @@ THROWS_INDIVIDUAL = {41: "Shot Put", 42: "Discus", 45: "Javelin Throw"}
 DISCIPLINES: list[IndoorDiscipline] = [
     IndoorDiscipline(
         label="Sprints",
-        data_folder="Indoor_Sprints",
+        data_folder="indoor_sprints",
         file_group="Sprints",
         individual_event_order=["60m", "200m", "400m"],
         event_map_for_gender=lambda _g: merge_event_maps(
@@ -506,7 +506,7 @@ DISCIPLINES: list[IndoorDiscipline] = [
     ),
     IndoorDiscipline(
         label="Distance",
-        data_folder="Indoor_Distance",
+        data_folder="indoor_distance",
         file_group="Distance",
         individual_event_order=["800m", "Mile", "3000m", "5000m"],
         event_map_for_gender=lambda _g: merge_event_maps(
@@ -515,7 +515,7 @@ DISCIPLINES: list[IndoorDiscipline] = [
     ),
     IndoorDiscipline(
         label="Hurdles",
-        data_folder="Indoor_Hurdles",
+        data_folder="indoor_hurdles",
         file_group="Hurdles",
         individual_event_order=["55m Hurdles", "60m Hurdles"],
         event_map_for_gender=lambda _g: merge_event_maps(
@@ -524,7 +524,7 @@ DISCIPLINES: list[IndoorDiscipline] = [
     ),
     IndoorDiscipline(
         label="Jumps",
-        data_folder="Indoor_Jumps",
+        data_folder="indoor_jumps",
         file_group="Jumps",
         individual_event_order=["Long Jump", "Triple Jump", "High Jump"],
         event_map_for_gender=lambda _g: merge_event_maps(
@@ -533,7 +533,7 @@ DISCIPLINES: list[IndoorDiscipline] = [
     ),
     IndoorDiscipline(
         label="Throws",
-        data_folder="Indoor_Throws",
+        data_folder="indoor_throws",
         file_group="Throws",
         individual_event_order=["Shot Put", "Discus", "Javelin Throw"],
         event_map_for_gender=lambda _g: merge_event_maps(
@@ -563,7 +563,7 @@ def write_summary(path: Path) -> None:
         "  Jumps: Long Jump, Triple Jump, High Jump",
         "  Throws: Shot Put, Discus, Javelin Throw",
         "",
-        "Per-discipline outputs are in RQ1A_Best_Event/<Discipline>/.",
+        "Per-discipline outputs are in rq1a_best_event/<Discipline>/.",
         "Prefer *_2plus_individual.txt / pairwise *_individual.txt for specialization",
         "among multi-event athletes (closest to the RQ1A framing).",
         "",

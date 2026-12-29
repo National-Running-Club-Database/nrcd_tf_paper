@@ -9,8 +9,8 @@ from collections import defaultdict
 from pathlib import Path
 
 for lib in (
-    Path(__file__).parent / "Distance_Events_Counting" / ".pylibs",
-    Path(__file__).parent / "Sprints_Events_Counting" / ".pylibs",
+    Path(__file__).parent / "distance_events_counting" / ".pylibs",
+    Path(__file__).parent / "sprints_events_counting" / ".pylibs",
 ):
     if lib.exists():
         sys.path.insert(0, str(lib))
@@ -23,7 +23,7 @@ import matplotlib.pyplot as plt
 import numpy as np
 
 ROOT = Path(__file__).parent
-OUTPUT = ROOT / "RQ1B_Nationals"
+OUTPUT = ROOT / "rq1b_nationals"
 OUTPUT.mkdir(exist_ok=True)
 
 PRELIM_EVENT_IDS = {3, 4}  # 100m, 200m
@@ -31,15 +31,15 @@ FIELD_EVENT_IDS = {38, 39, 40, 41, 42, 43, 44, 45, 46}
 
 EVENT_MAP = {
     int(r["running_event_id"]): r["event_name"]
-    for r in csv.DictReader(open(ROOT / "Distance_Events_Counting" / "running_event.csv"))
+    for r in csv.DictReader(open(ROOT / "distance_events_counting" / "running_event.csv"))
 }
 
 DISCIPLINES = [
-    ("Sprints", "Sprints_Events_Counting", "Sprinters", {3, 4, 6}),
-    ("Distance", "Distance_Events_Counting", "Distance", {9, 11, 17, 20}),
-    ("Hurdles", "Hurdles_Events_Counting", "Hurdles", {35, 37, 34, 36}),
-    ("Jumps", "Jumps_Events_Counting", "Jumps", {38, 39, 40}),
-    ("Throws", "Throws_Events_Counting", "Throws", {41, 42}),
+    ("Sprints", "sprints_events_counting", "Sprinters", {3, 4, 6}),
+    ("Distance", "distance_events_counting", "Distance", {9, 11, 17, 20}),
+    ("Hurdles", "hurdles_events_counting", "Hurdles", {35, 37, 34, 36}),
+    ("Jumps", "jumps_events_counting", "Jumps", {38, 39, 40}),
+    ("Throws", "throws_events_counting", "Throws", {41, 42}),
 ]
 
 SEASONS = ["2024", "2025", "2026"]

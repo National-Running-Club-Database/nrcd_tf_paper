@@ -6,8 +6,8 @@ Men's vs. Women's Teams — Maximize Total Championship Points (Not Scorer Count
 Based on 2024–2026 NIRCA outdoor data (RQ1B thresholds, RQ1C nationals-margin
 comparisons, national clearing-pool sizes). Relay-inclusive; March 1+ per season.
 
-DATA NOTE: Distance / steeplechase use corrected WA from new_steeplechase_data
-(steeple 8th-place ≈740 men / ≈752 women). Sprints, hurdles, jumps, throws
+DATA NOTE: distance / steeplechase use corrected WA from new_steeplechase_data
+(steeple 8th-place ≈740 men / ≈752 women). sprints, hurdles, jumps, throws
 unchanged from relays_findings. All five event groups included.
 
 Assumption: Many athletes per event group (both genders) already clear the
@@ -46,7 +46,7 @@ MEN'S TEAM — EVENT FOCUS BY GROUP
 ================================================================================
 
 --------------------------------------------------------------------------------
-Sprints
+sprints
 --------------------------------------------------------------------------------
 
 PRIMARY STACK: 400m
@@ -80,7 +80,7 @@ development, not a points target.
 
 
 --------------------------------------------------------------------------------
-Distance
+distance
 --------------------------------------------------------------------------------
 
 PRIMARY STACK: 3000m Steeplechase
@@ -114,11 +114,11 @@ Do not spread depth into 800m.
 
 
 --------------------------------------------------------------------------------
-Hurdles
+hurdles
 --------------------------------------------------------------------------------
 
-PRIMARY STACK: 110m Hurdles
-SECONDARY:    400m Hurdles
+PRIMARY STACK: 110m hurdles
+SECONDARY:    400m hurdles
 RELAY:        One 4x100m (speed hurdlers not stacking 110mH)
 
 Why 110mH is the men's hurdle points focus:
@@ -143,7 +143,7 @@ in 110mH.
 
 
 --------------------------------------------------------------------------------
-Jumps
+jumps
 --------------------------------------------------------------------------------
 
 PRIMARY STACK: Triple Jump
@@ -170,7 +170,7 @@ long jump only when an athlete's margin there clearly exceeds triple/high.
 
 
 --------------------------------------------------------------------------------
-Throws
+throws
 --------------------------------------------------------------------------------
 
 PRIMARY STACK: Shot Put
@@ -196,7 +196,7 @@ WOMEN'S TEAM — EVENT FOCUS BY GROUP
 ================================================================================
 
 --------------------------------------------------------------------------------
-Sprints
+sprints
 --------------------------------------------------------------------------------
 
 PRIMARY STACK: 400m
@@ -225,7 +225,7 @@ Points strategy: Stack clearing-capable women in 400m (3–5 entries). One 4x100
 
 
 --------------------------------------------------------------------------------
-Distance
+distance
 --------------------------------------------------------------------------------
 
 PRIMARY STACK: 3000m Steeplechase
@@ -257,11 +257,11 @@ No 800m depth strategy.
 
 
 --------------------------------------------------------------------------------
-Hurdles
+hurdles
 --------------------------------------------------------------------------------
 
-PRIMARY STACK: 400m Hurdles
-SECONDARY:    100m Hurdles
+PRIMARY STACK: 400m hurdles
+SECONDARY:    100m hurdles
 RELAY:        One 4x100m (only if not stacking 400mH)
 
 Why 400mH is the women's hurdle points centerpiece:
@@ -283,7 +283,7 @@ stack for sprint-hurdle specialists. Relay only as overflow.
 
 
 --------------------------------------------------------------------------------
-Jumps
+jumps
 --------------------------------------------------------------------------------
 
 PRIMARY STACK: High Jump
@@ -309,7 +309,7 @@ concentration.
 
 
 --------------------------------------------------------------------------------
-Throws
+throws
 --------------------------------------------------------------------------------
 
 PRIMARY STACK: Discus
@@ -353,12 +353,12 @@ Highest point-potential stacks (thin national clearing pool + strong margin)
     3. 400m (42 clearers, best open sprint margins)
     4. Shot Put (22 clearers, best throw margins)
     5. 5000m (36 clearers)
-    6. 110m Hurdles (38 clearers, low bar)
+    6. 110m hurdles (38 clearers, low bar)
 
   Women:
     1. 3000m Steeplechase (23 clearers, dominant margins)
     2. 400m (23 clearers, best open sprint margins)
-    3. 400m Hurdles (32 clearers, 40% clear rate)
+    3. 400m hurdles (32 clearers, 40% clear rate)
     4. High Jump (28 clearers, best jump margins)
     5. Discus (25 clearers, lowest bar)
     6. 5000m (29 clearers)
@@ -376,11 +376,11 @@ QUICK REFERENCE — POINTS FOCUS (CLEARING ROSTERS)
 
 Group     | Men — stack here                    | Women — stack here
 ----------|-------------------------------------|----------------------------------
-Sprints   | 400m (+ one 4x100)                  | 400m (+ one 4x100)
-Distance  | Steeple → 5K → 1500m                | Steeple → 5K → 1500m (+ one 4x400)
-Hurdles   | 110mH → 400mH                       | 400mH → 100mH
-Jumps     | Triple → High                       | High → Triple
-Throws    | Shot → Discus                       | Discus → Shot
+sprints   | 400m (+ one 4x100)                  | 400m (+ one 4x100)
+distance  | Steeple → 5K → 1500m                | Steeple → 5K → 1500m (+ one 4x400)
+hurdles   | 110mH → 400mH                       | 400mH → 100mH
+jumps     | Triple → High                       | High → Triple
+throws    | Shot → Discus                       | Discus → Shot
 
 
 SHIFT FROM SCORER-COUNT AND MARGIN-ONLY REPORTS
@@ -398,5 +398,5 @@ SHIFT FROM SCORER-COUNT AND MARGIN-ONLY REPORTS
 
 Source: RQ1B 8th-place thresholds, RQ1C nationals-margin head-to-heads,
 national clearing-pool counts — relay-inclusive outdoor 2024–2026 (March 1+).
-Distance/steeple from new_steeplechase_data; other groups from relays_findings.
+distance/steeple from new_steeplechase_data; other groups from relays_findings.
 Scoring assumed standard 10-8-6-5-4-3-2-1 for places 1–8.

@@ -16,10 +16,10 @@ IMPROVED RQ1B — Nationals Top-8 vs Full Season (Statistical Tests)
   Women 1500m: Mann-Whitney U (nat>season) p=1.14e-05, rank-biserial r=-0.875, Cohen's d=1.46 *** | nat median=478, season median=333
   Women 5000m: Mann-Whitney U (nat>season) p=2.37e-05, rank-biserial r=-0.848, Cohen's d=1.55 *** | nat median=538, season median=404
   Women 3000m Steeplechase: Mann-Whitney U (nat>season) p=5.37e-05, rank-biserial r=-0.837, Cohen's d=1.47 *** | nat median=352, season median=222
-  Men 110m Hurdles: Mann-Whitney U (nat>season) p=8.63e-03, rank-biserial r=-0.518, Cohen's d=0.77 ** | nat median=342, season median=246
-  Men 400m Hurdles: Mann-Whitney U (nat>season) p=1.39e-02, rank-biserial r=-0.470, Cohen's d=0.74 * | nat median=498, season median=407
-  Women 100m Hurdles: Mann-Whitney U (nat>season) p=9.12e-01, rank-biserial r=0.318, Cohen's d=-0.41 ns | nat median=31, season median=69
-  Women 400m Hurdles: Mann-Whitney U (nat>season) p=2.31e-02, rank-biserial r=-0.447, Cohen's d=0.63 * | nat median=236, season median=178
+  Men 110m hurdles: Mann-Whitney U (nat>season) p=8.63e-03, rank-biserial r=-0.518, Cohen's d=0.77 ** | nat median=342, season median=246
+  Men 400m hurdles: Mann-Whitney U (nat>season) p=1.39e-02, rank-biserial r=-0.470, Cohen's d=0.74 * | nat median=498, season median=407
+  Women 100m hurdles: Mann-Whitney U (nat>season) p=9.12e-01, rank-biserial r=0.318, Cohen's d=-0.41 ns | nat median=31, season median=69
+  Women 400m hurdles: Mann-Whitney U (nat>season) p=2.31e-02, rank-biserial r=-0.447, Cohen's d=0.63 * | nat median=236, season median=178
 
 ## Season 2025
   Men 100m: Mann-Whitney U (nat>season) p=6.45e-05, rank-biserial r=-0.790, Cohen's d=1.11 *** | nat median=754, season median=630
@@ -35,10 +35,10 @@ IMPROVED RQ1B — Nationals Top-8 vs Full Season (Statistical Tests)
   Women 800m: Mann-Whitney U (nat>season) p=3.32e-06, rank-biserial r=-0.937, Cohen's d=1.59 *** | nat median=504, season median=334
   Women 1500m: Mann-Whitney U (nat>season) p=3.05e-06, rank-biserial r=-0.941, Cohen's d=1.78 *** | nat median=552, season median=348
   Women 3000m Steeplechase: Mann-Whitney U (nat>season) p=4.46e-04, rank-biserial r=-0.736, Cohen's d=1.27 *** | nat median=357, season median=230
-  Men 110m Hurdles: Mann-Whitney U (nat>season) p=6.71e-02, rank-biserial r=-0.327, Cohen's d=0.59 ns | nat median=345, season median=240
-  Men 400m Hurdles: Mann-Whitney U (nat>season) p=3.00e-05, rank-biserial r=-0.870, Cohen's d=1.49 *** | nat median=608, season median=441
-  Women 100m Hurdles: Mann-Whitney U (nat>season) p=8.72e-01, rank-biserial r=0.281, Cohen's d=-0.50 ns | nat median=40, season median=58
-  Women 400m Hurdles: Mann-Whitney U (nat>season) p=2.03e-03, rank-biserial r=-0.654, Cohen's d=0.99 ** | nat median=329, season median=239
+  Men 110m hurdles: Mann-Whitney U (nat>season) p=6.71e-02, rank-biserial r=-0.327, Cohen's d=0.59 ns | nat median=345, season median=240
+  Men 400m hurdles: Mann-Whitney U (nat>season) p=3.00e-05, rank-biserial r=-0.870, Cohen's d=1.49 *** | nat median=608, season median=441
+  Women 100m hurdles: Mann-Whitney U (nat>season) p=8.72e-01, rank-biserial r=0.281, Cohen's d=-0.50 ns | nat median=40, season median=58
+  Women 400m hurdles: Mann-Whitney U (nat>season) p=2.03e-03, rank-biserial r=-0.654, Cohen's d=0.99 ** | nat median=329, season median=239
 
 ## Season 2026
   Men 100m: Mann-Whitney U (nat>season) p=5.31e-06, rank-biserial r=-0.909, Cohen's d=1.44 *** | nat median=792, season median=630
@@ -55,10 +55,10 @@ IMPROVED RQ1B — Nationals Top-8 vs Full Season (Statistical Tests)
   Women 1500m: Mann-Whitney U (nat>season) p=2.15e-06, rank-biserial r=-0.951, Cohen's d=1.89 *** | nat median=560, season median=350
   Women 5000m: Mann-Whitney U (nat>season) p=5.02e-06, rank-biserial r=-0.924, Cohen's d=1.90 *** | nat median=616, season median=425
   Women 3000m Steeplechase: Mann-Whitney U (nat>season) p=3.17e-05, rank-biserial r=-0.873, Cohen's d=1.82 *** | nat median=409, season median=225
-  Men 110m Hurdles: Mann-Whitney U (nat>season) p=3.19e-02, rank-biserial r=-0.404, Cohen's d=0.69 * | nat median=324, season median=252
-  Men 400m Hurdles: Mann-Whitney U (nat>season) p=5.93e-05, rank-biserial r=-0.826, Cohen's d=1.45 *** | nat median=613, season median=428
-  Women 100m Hurdles: Mann-Whitney U (nat>season) p=9.89e-01, rank-biserial r=0.557, Cohen's d=-0.91 ns | nat median=36, season median=106
-  Women 400m Hurdles: Mann-Whitney U (nat>season) p=1.20e-03, rank-biserial r=-0.669, Cohen's d=1.16 ** | nat median=348, season median=176
+  Men 110m hurdles: Mann-Whitney U (nat>season) p=3.19e-02, rank-biserial r=-0.404, Cohen's d=0.69 * | nat median=324, season median=252
+  Men 400m hurdles: Mann-Whitney U (nat>season) p=5.93e-05, rank-biserial r=-0.826, Cohen's d=1.45 *** | nat median=613, season median=428
+  Women 100m hurdles: Mann-Whitney U (nat>season) p=9.89e-01, rank-biserial r=0.557, Cohen's d=-0.91 ns | nat median=36, season median=106
+  Women 400m hurdles: Mann-Whitney U (nat>season) p=1.20e-03, rank-biserial r=-0.669, Cohen's d=1.16 ** | nat median=348, season median=176
 
 BH-FDR: 49 / 53 event-season tests significant
 

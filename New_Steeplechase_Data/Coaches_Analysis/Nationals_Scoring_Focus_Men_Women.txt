@@ -6,9 +6,9 @@ athletes clear that bar (RQ1C clear count + clear rate), and head-to-head
 nationals-margin comparisons. Goal: maximize athletes finishing 8th or higher
 at Nationals.
 
-DATA NOTE: Distance / steeplechase World Athletics points use corrected values
+DATA NOTE: distance / steeplechase World Athletics points use corrected values
 from new_steeplechase_data (steeple 8th-place bars ≈740 men / ≈752 women, not
-the prior ~456 / ~511). Sprints, hurdles, jumps, and throws are unchanged from
+the prior ~456 / ~511). sprints, hurdles, jumps, and throws are unchanged from
 relays_findings RQ1B/RQ1C.
 
 How to read this: "Clear count" = how many athletes in the full dataset cleared
@@ -23,7 +23,7 @@ MEN'S TEAM
 ================================================================================
 
 --------------------------------------------------------------------------------
-Sprints
+sprints
 --------------------------------------------------------------------------------
 
 Priority | Event          | 8th-place bar | Clear rate | Clears
@@ -53,7 +53,7 @@ build volume early, sharpen late.
 
 
 --------------------------------------------------------------------------------
-Distance
+distance
 --------------------------------------------------------------------------------
 
 Priority | Event                    | 8th-place bar | Clear rate | Clears
@@ -66,7 +66,7 @@ Priority | Event                    | 8th-place bar | Clear rate | Clears
          | Deprioritize: 800m (829 WA — hardest bar, 4.6%, 46)
 
 Justification:
-  • Distance rosters are large, but individual clear rates are low (4–5%) for
+  • distance rosters are large, but individual clear rates are low (4–5%) for
     800m, 1500m, and 5000m. Relay crossover is the most efficient way to get
     distance athletes on the scoring sheet: 4x100 again leads on conversion.
   • 1500m gets priority among individual distance events because it has the
@@ -91,22 +91,22 @@ Season structure: Highest volume tolerance of any group — aim for 7–9+ resul
 
 
 --------------------------------------------------------------------------------
-Hurdles
+hurdles
 --------------------------------------------------------------------------------
 
 Priority | Event          | 8th-place bar | Clear rate | Clears
 ---------|----------------|---------------|------------|-------
-1        | 110m Hurdles   | 629 WA        | 32.5%      | 38
-2        | 400m Hurdles   | 728 WA        | 16.8%      | 27
+1        | 110m hurdles   | 629 WA        | 32.5%      | 38
+2        | 400m hurdles   | 728 WA        | 16.8%      | 27
 3        | 4x100m         | 760 WA        | 26.3%      | 133
          | Deprioritize: 4x400m as primary hurdle path (785 WA, 9.9%, 81)
 
 Justification:
-  • 110m Hurdles is the best individual scoring event for men's hurdlers:
+  • 110m hurdles is the best individual scoring event for men's hurdlers:
     highest clear rate of any men's event in the dataset (32.5%) and the bar
     is ~200 WA below open sprints. Among 110mH athletes, 38 clear — comparable
     to 800m/1500m despite a much smaller entry pool.
-  • 400m Hurdles is a solid secondary (16.8% clear rate; beats 110mH in
+  • 400m hurdles is a solid secondary (16.8% clear rate; beats 110mH in
     head-to-head margin 42–27 among dual hurdlers) for long-hurdle types.
   • 4x100 is worth staffing hurdlers on — speed + hurdle skill transfers —
     but 110mH should remain the primary individual scoring target.
@@ -119,7 +119,7 @@ volume→improvement signal. Quality and late sharpness over meet quantity.
 
 
 --------------------------------------------------------------------------------
-Jumps
+jumps
 --------------------------------------------------------------------------------
 
 Priority | Event      | 8th-place bar | Clear rate | Clears
@@ -148,7 +148,7 @@ Technical consistency over volume.
 
 
 --------------------------------------------------------------------------------
-Throws
+throws
 --------------------------------------------------------------------------------
 
 Priority | Event    | 8th-place bar | Clear rate | Clears
@@ -175,7 +175,7 @@ volume→improvement link.
 Men's Team — Overall Scoring Portfolio (ranked)
 ------------------------------------------------
   1. 4x100m — best event for maximizing scorers
-  2. 110m Hurdles — best individual clear rate (32.5%)
+  2. 110m hurdles — best individual clear rate (32.5%)
   3. 200m — best open sprint for individual points
   4. High Jump — best jump clear rate (27.9%)
   5. 4x400m — depth/second relay, not primary strategy
@@ -190,7 +190,7 @@ WOMEN'S TEAM
 ================================================================================
 
 --------------------------------------------------------------------------------
-Sprints
+sprints
 --------------------------------------------------------------------------------
 
 Priority | Event          | 8th-place bar | Clear rate | Clears
@@ -220,7 +220,7 @@ among multi-meet athletes.
 
 
 --------------------------------------------------------------------------------
-Distance
+distance
 --------------------------------------------------------------------------------
 
 Priority | Event                    | 8th-place bar | Clear rate | Clears
@@ -251,21 +251,21 @@ Season structure: 7–9+ results; strongest volume response in women's track
 
 
 --------------------------------------------------------------------------------
-Hurdles
+hurdles
 --------------------------------------------------------------------------------
 
 Priority | Event          | 8th-place bar | Clear rate | Clears
 ---------|----------------|---------------|------------|-------
-1        | 400m Hurdles   | 661 WA        | 40.0%      | 32
-2        | 100m Hurdles   | 608 WA        | 27.2%      | 28
+1        | 400m hurdles   | 661 WA        | 40.0%      | 32
+2        | 100m hurdles   | 608 WA        | 27.2%      | 28
 3        | 4x100m         | 776 WA        | 37.2%      | 105
          | Deprioritize: 4x400m as primary (748 WA, 18.0%, 78)
 
 Justification:
-  • 400m Hurdles is the single best women's hurdle scoring event: 40.0% clear
+  • 400m hurdles is the single best women's hurdle scoring event: 40.0% clear
     rate (highest of any women's hurdle/sprint event in the dataset) with a bar
     ~150 WA below open 400m. Beats 4x400 in margin 25–9 among dual athletes.
-  • 100m Hurdles is an excellent secondary: bar only 608 WA, 27.2% clear rate.
+  • 100m hurdles is an excellent secondary: bar only 608 WA, 27.2% clear rate.
     Slightly fewer clearers than 400mH but very accessible.
   • 4x100 for hurdlers with speed is viable, but 400mH should be the primary
     individual target for long hurdlers; 100mH for sprint hurdlers.
@@ -277,7 +277,7 @@ response (~+22 WA per race) — more than men's hurdles.
 
 
 --------------------------------------------------------------------------------
-Jumps
+jumps
 --------------------------------------------------------------------------------
 
 Priority | Event      | 8th-place bar | Clear rate | Clears
@@ -306,7 +306,7 @@ Season structure: 3–5 results; women jumpers show modest volume benefit
 
 
 --------------------------------------------------------------------------------
-Throws
+throws
 --------------------------------------------------------------------------------
 
 Priority | Event    | 8th-place bar | Clear rate | Clears
@@ -331,7 +331,7 @@ race).
 Women's Team — Overall Scoring Portfolio (ranked)
 --------------------------------------------------
   1. 4x100m — #1 across nearly every group (105 clearers, 37.2%)
-  2. 400m Hurdles — best individual clear rate among specialists (40.0%)
+  2. 400m hurdles — best individual clear rate among specialists (40.0%)
   3. High Jump — best jump conversion (37.3%)
   4. Steeplechase / 1500m — steeple best distance conversion (17%); 1500m depth
   5. Discus — best throw (504 WA bar, 29.1%)
@@ -354,10 +354,10 @@ Best hurdle score  | 110mH (32.5% clear)              | 400mH (40.0% clear)
 Best jump score    | High Jump (27.9%)                | High Jump (37.3%)
 Best distance score| 1500m depth + steeple niche      | Steeple conversion + 1500m depth
 Hardest to score   | 800m (829 bar)                   | 100m / 5000m (814 / 809 bar)
-Volume matters most| Distance (+12 WA/race)           | Distance (+17 WA/race)
+Volume matters most| distance (+12 WA/race)           | distance (+17 WA/race)
 
 
 Source: RQ1B nationals 8th-place thresholds, RQ1C clear counts/rates, pairwise
 margin comparisons — relay-inclusive outdoor data 2024–2026 (March 1+).
-Distance/steeple from new_steeplechase_data; other groups from relays_findings.
+distance/steeple from new_steeplechase_data; other groups from relays_findings.
 Relay WA credited to leg athletes; only 4x100m and 4x400m have valid relay WA.

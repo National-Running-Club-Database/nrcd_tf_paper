@@ -1,4 +1,4 @@
-Cross-Event Time Models — 6 Races Per Season (Sprints & Distance)
+Cross-Event Time Models — 6 Races Per Season (sprints & distance)
 ===================================================================
 
 Method:
@@ -23,7 +23,7 @@ Use:
 
 Coverage note:
   Only 10 of 24 event pairs met n ≥ 20 at exactly 6 races. All qualifying pairs
-  are men's Sprints and men's Distance. No women's pairs qualified (insufficient
+  are men's sprints and men's distance. No women's pairs qualified (insufficient
   athlete-seasons with 6 results and both events run).
 
 

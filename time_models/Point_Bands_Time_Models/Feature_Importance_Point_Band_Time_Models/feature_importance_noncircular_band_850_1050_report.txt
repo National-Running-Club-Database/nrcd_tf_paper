@@ -1,0 +1,29 @@
+Non-Circular Feature Importance — Band 850-1050
+====================================================
+
+Eligibility: indoor multi-event preferred; else outdoor multi-event
+excluding the prediction target; else pooled only.
+Pairs: 10  mean pooled=2.6537s  mean best=2.6116s
+
+Strategy leaderboard
+----------------------------------------
+  best_is_from             3/10  mean Δ -0.038s  best=2
+  bal_spec                 1/10  mean Δ -0.017s  best=1
+  bal_x_best_event         1/10  mean Δ -0.022s  best=0
+  pair_wa_gap_50           0/10  mean Δ +0.000s  best=0
+  from_stronger_wa         0/10  mean Δ +0.000s  best=0
+  best_event               0/10  mean Δ -0.002s  best=0
+  pooled                        —  best=7
+
+Per-pair results
+----------------------------------------
+  Men distance 1500m->5000m n=27 elig=70.4% (in=13, outX=6, pool=8)  pooled=18.189s  best=pooled (18.189s, Δ=+0.000s)
+  Men distance 1500m->800m n=44 elig=50.0% (in=16, outX=6, pool=22)  pooled=1.849s  best=best_is_from (1.494s, Δ=+0.355s)
+  Men distance 5000m->1500m n=27 elig=70.4% (in=13, outX=6, pool=8)  pooled=2.030s  best=pooled (2.030s, Δ=+0.000s)
+  Men distance 800m->1500m n=44 elig=50.0% (in=16, outX=6, pool=22)  pooled=2.465s  best=pooled (2.465s, Δ=+0.000s)
+  Men sprints 100m->200m n=70 elig=67.1% (in=43, outX=4, pool=23)  pooled=0.258s  best=bal_spec (0.218s, Δ=+0.040s)
+  Men sprints 200m->100m n=70 elig=67.1% (in=43, outX=4, pool=23)  pooled=0.133s  best=pooled (0.133s, Δ=+0.000s)
+  Men sprints 200m->400m n=28 elig=64.3% (in=14, outX=4, pool=10)  pooled=0.657s  best=pooled (0.657s, Δ=+0.000s)
+  Men sprints 400m->200m n=28 elig=64.3% (in=14, outX=4, pool=10)  pooled=0.275s  best=pooled (0.275s, Δ=+0.000s)
+  Women sprints 100m->200m n=25 elig=76.0% (in=17, outX=2, pool=6)  pooled=0.457s  best=best_is_from (0.430s, Δ=+0.028s)
+  Women sprints 200m->100m n=25 elig=76.0% (in=17, outX=2, pool=6)  pooled=0.225s  best=pooled (0.225s, Δ=+0.000s)

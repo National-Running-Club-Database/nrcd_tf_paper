@@ -1,4 +1,4 @@
-All_Divisions Men's Test Dataset — Time Models
+all_divisions Men's Test Dataset — Time Models
 ==============================================
 
 Filter: none (NCAA D1 / D3 / NAIA and all scraped men's documents).

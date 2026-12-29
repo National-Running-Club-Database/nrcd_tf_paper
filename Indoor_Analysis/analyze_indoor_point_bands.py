@@ -3,7 +3,7 @@
 Finds which 200-point World Athletics band yields the most accurate cross-event
 time models using indoor track data only (2024–2026 seasons in indoor_analysis).
 
-Method mirrors outdoor Point_Bands_Time_Models/analyze_point_bands_time_models.py:
+Method mirrors outdoor point_bands_time_models/analyze_point_bands_time_models.py:
   • Inclusion: athlete-season in band if ≥1 individual result WA falls in [lo, hi)
   • Bands slide every 50 points
   • Season PBs; CV median |error| in seconds
@@ -25,7 +25,7 @@ from typing import Any
 
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
 INDOOR_ROOT = Path(__file__).resolve().parent
-OUTPUT_ROOT = INDOOR_ROOT / "Point_Bands_Time_Models"
+OUTPUT_ROOT = INDOOR_ROOT / "point_bands_time_models"
 TIME_MODELS_ROOT = PROJECT_ROOT / "time_models"
 MODEL_SEARCH_ROOT = TIME_MODELS_ROOT / "model_search"
 
@@ -56,8 +56,8 @@ EVENT_ORDER = {
     "Distance": ["800m", "Mile", "3000m"],
 }
 GROUP_FOLDERS = {
-    "Sprints": ("Indoor_Sprints", "Sprints", SPRINT_EVENTS),
-    "Distance": ("Indoor_Distance", "Distance", DISTANCE_EVENTS),
+    "Sprints": ("indoor_sprints", "Sprints", SPRINT_EVENTS),
+    "Distance": ("indoor_distance", "Distance", DISTANCE_EVENTS),
 }
 
 

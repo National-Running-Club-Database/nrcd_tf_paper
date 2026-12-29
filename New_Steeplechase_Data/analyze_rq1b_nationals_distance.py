@@ -28,8 +28,8 @@ from relay_rq1_data import (  # noqa: E402
 )
 
 ROOT = Path(__file__).resolve().parent
-DATA_DIR = ROOT / "Distance_Relays_Findings"
-OUTPUT = ROOT / "RQ1B_Nationals"
+DATA_DIR = ROOT / "distance_relays_findings"
+OUTPUT = ROOT / "rq1b_nationals"
 OUTPUT.mkdir(parents=True, exist_ok=True)
 
 # Distance individual + relays that appear in the distance relay-inclusive CSVs

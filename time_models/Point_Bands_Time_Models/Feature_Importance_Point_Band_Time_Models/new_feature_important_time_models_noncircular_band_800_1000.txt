@@ -1,0 +1,114 @@
+Non-Circular Feature-Aware Formulas — WA Band [800, 1000)
+============================================================
+
+Features use indoor multi-event marks when available; otherwise outdoor
+marks excluding the prediction target. pair_wa_gap / from_stronger only
+when both endpoints exist indoors.
+
+Men distance: 1500m → 5000m  (n=57)
+  CV pooled=12.9133s  best=pooled (Δ=0.0s)
+  Eligible: indoor=26, outdoor_excl_target=12, pooled_only=19
+  Pooled (binned_ratio): 9 bins (see JSON)
+
+Men distance: 1500m → 800m  (n=79)
+  CV pooled=2.1853s  best=pooled (Δ=0.0s)
+  Eligible: indoor=32, outdoor_excl_target=12, pooled_only=35
+  Pooled (robust_trimmed_linear): {"intercept": 125.82592370940513, "slope": -0.03516160928274862}
+
+Men distance: 5000m → 1500m  (n=57)
+  CV pooled=3.0411s  best=pooled (Δ=0.0s)
+  Eligible: indoor=26, outdoor_excl_target=12, pooled_only=19
+  Pooled (knn_median): k=20 nearest neighbors
+
+Men distance: 5000m → 800m  (n=24)
+  CV pooled=2.2891s  best=best_is_from (Δ=0.2683s)
+  Eligible: indoor=11, outdoor_excl_target=12, pooled_only=1
+  Pooled (knn_median): k=20 nearest neighbors
+  Route cohorts (best_is_from):
+    [best_not_from] n=21: knn_median k=20 nearest neighbors
+    [best_is_from] n=2: too small for dedicated fit
+
+Men distance: 800m → 1500m  (n=79)
+  CV pooled=3.0109s  best=best_is_from (Δ=0.2528s)
+  Eligible: indoor=32, outdoor_excl_target=12, pooled_only=35
+  Pooled (robust_trimmed_linear): {"intercept": 239.6985602445176, "slope": 0.01943975941693595}
+  Route cohorts (best_is_from):
+    [best_not_from] n=25: robust_trimmed_linear {"intercept": 184.17081608517128, "slope": 0.4640574130959068}
+    [best_is_from] n=19: robust_trimmed_linear {"intercept": 232.5610757190237, "slope": 0.08469823992267797}
+
+Men distance: 800m → 5000m  (n=24)
+  CV pooled=19.215s  best=pooled (Δ=0.0s)
+  Eligible: indoor=11, outdoor_excl_target=12, pooled_only=1
+  Pooled (knn_median): k=20 nearest neighbors
+
+Women distance: 1500m → 800m  (n=25)
+  CV pooled=1.9855s  best=pooled (Δ=0.0s)
+  Eligible: indoor=11, outdoor_excl_target=1, pooled_only=13
+  Pooled (median_ratio): x × 0.4990
+
+Women distance: 800m → 1500m  (n=25)
+  CV pooled=4.9854s  best=pooled (Δ=0.0s)
+  Eligible: indoor=11, outdoor_excl_target=1, pooled_only=13
+  Pooled (binned_ratio): 9 bins (see JSON)
+
+Men sprints: 100m → 200m  (n=114)
+  CV pooled=0.2075s  best=pooled (Δ=0.0s)
+  Eligible: indoor=65, outdoor_excl_target=7, pooled_only=42
+  Pooled (binned_ratio): 9 bins (see JSON)
+
+Men sprints: 100m → 400m  (n=23)
+  CV pooled=1.3202s  best=best_is_from (Δ=0.1002s)
+  Eligible: indoor=14, outdoor_excl_target=7, pooled_only=2
+  Pooled (knn_median): k=20 nearest neighbors
+  Route cohorts (best_is_from):
+    [best_not_from] n=19: quadratic -215.5339 + 46.0800×x + -1.990023×x²
+    [best_is_from] n=2: too small for dedicated fit
+
+Men sprints: 200m → 100m  (n=114)
+  CV pooled=0.1271s  best=bal_x_best_event (Δ=0.009s)
+  Eligible: indoor=65, outdoor_excl_target=7, pooled_only=42
+  Pooled (binned_ratio): 9 bins (see JSON)
+
+Men sprints: 200m → 400m  (n=46)
+  CV pooled=0.9923s  best=bal_spec (Δ=0.0399s)
+  Eligible: indoor=22, outdoor_excl_target=7, pooled_only=17
+  Pooled (binned_ratio): 10 bins (see JSON)
+  Route cohorts (bal_spec):
+    [specialized] n=21: binned_ratio 11 bins (see JSON)
+    [balanced] n=8: too small for dedicated fit
+
+Men sprints: 400m → 100m  (n=23)
+  CV pooled=0.23s  best=pooled (Δ=0.0s)
+  Eligible: indoor=14, outdoor_excl_target=7, pooled_only=2
+  Pooled (robust_trimmed_linear): {"intercept": 10.20759259835174, "slope": 0.02122099552514717}
+
+Men sprints: 400m → 200m  (n=46)
+  CV pooled=0.2595s  best=pooled (Δ=0.0s)
+  Eligible: indoor=22, outdoor_excl_target=7, pooled_only=17
+  Pooled (robust_trimmed_linear): {"intercept": 18.74228113495829, "slope": 0.07773132348844436}
+
+Women sprints: 100m → 200m  (n=47)
+  CV pooled=0.3897s  best=bal_spec (Δ=0.095s)
+  Eligible: indoor=31, outdoor_excl_target=3, pooled_only=13
+  Pooled (quadratic): -449.1765 + 73.9250×x + -2.870978×x²
+  Route cohorts (bal_spec):
+    [balanced] n=18: median_ratio x × 2.0742
+    [specialized] n=16: knn_median k=16 nearest neighbors
+
+Women sprints: 200m → 100m  (n=47)
+  CV pooled=0.185s  best=bal_spec (Δ=0.09s)
+  Eligible: indoor=31, outdoor_excl_target=3, pooled_only=13
+  Pooled (linear_ols): 8.6743 + 0.1542×x
+  Route cohorts (bal_spec):
+    [balanced] n=18: robust_trimmed_linear {"intercept": 3.2192675031404736, "slope": 0.3604970527677231}
+    [specialized] n=16: robust_trimmed_linear {"intercept": 13.360844975729123, "slope": -0.015412335785071316}
+
+Women sprints: 200m → 400m  (n=20)
+  CV pooled=0.7557s  best=pooled (Δ=0.0s)
+  Eligible: indoor=16, outdoor_excl_target=3, pooled_only=1
+  Pooled (binned_ratio): 10 bins (see JSON)
+
+Women sprints: 400m → 200m  (n=20)
+  CV pooled=0.2209s  best=pooled (Δ=0.0s)
+  Eligible: indoor=16, outdoor_excl_target=3, pooled_only=1
+  Pooled (binned_ratio): 10 bins (see JSON)

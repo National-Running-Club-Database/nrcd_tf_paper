@@ -10,14 +10,14 @@ without re-scraping any source data:
   2. RQ1A pairwise head-to-head counts — exact two-sided binomial test vs.
      a 50/50 null (mirrors non_relays_findings' improved-RQ1A approach),
      with Cohen's h effect size.
-  3. Indoor -> outdoor season-opener WA transition (Indoor_Outdoor_Interplay/
+  3. Indoor -> outdoor season-opener WA transition (indoor_outdoor_interplay/
      opener_wa_pair_comparisons_band_750_950.csv, the band-restricted sample
-     already summarized in Summary_findings.md): paired Wilcoxon signed-rank
+     already summarized in summaryFindings.md): paired Wilcoxon signed-rank
      test, a Wilson 95% CI on P(outdoor higher), and Spearman rho between
      indoor and outdoor opener WA — overall and by event pair (n >= 10).
 
 All counts/CSVs are read from files already produced by analyze_indoor_rq1a.py
-and Indoor_Outdoor_Interplay/analyze_indoor_outdoor_opener_wa.py.
+and indoor_outdoor_interplay/analyze_indoor_outdoor_opener_wa.py.
 """
 
 from __future__ import annotations
@@ -39,8 +39,8 @@ from scipy import stats
 
 OUT_DIR = ROOT / "research"
 PLOT_DIR = OUT_DIR / "plots"
-RQ1A_DIR = ROOT / "RQ1A_Best_Event"
-OPENER_CSV = ROOT / "Indoor_Outdoor_Interplay" / "opener_wa_pair_comparisons_band_750_950.csv"
+RQ1A_DIR = ROOT / "rq1a_best_event"
+OPENER_CSV = ROOT / "indoor_outdoor_interplay" / "opener_wa_pair_comparisons_band_750_950.csv"
 
 DISCIPLINES = ["Sprints", "Distance", "Hurdles", "Jumps", "Throws"]
 GENDERS = ["men", "women"]
@@ -418,7 +418,7 @@ def write_report(share_rows, pair_rows, opener_overall, opener_by_pair) -> None:
         "RQ1A best-event counts and the indoor->outdoor season-opener WA comparison.",
         "No raw data was re-scraped; all numbers derive from the *.txt / *.csv already",
         "produced by analyze_indoor_rq1a.py and",
-        "Indoor_Outdoor_Interplay/analyze_indoor_outdoor_opener_wa.py.",
+        "indoor_outdoor_interplay/analyze_indoor_outdoor_opener_wa.py.",
         "",
         "## 1. RQ1A best-event shares (chi-square vs. uniform + Wilson 95% CI)",
         "-----------------------------------------------------------------------",
@@ -469,7 +469,7 @@ def write_report(share_rows, pair_rows, opener_overall, opener_by_pair) -> None:
         [
             "## 3. Indoor -> outdoor season-opener WA transition",
             "-----------------------------------------------------",
-            "Sample: outdoor-opener-WA-in-[750,950) band (matches Summary_findings.md).",
+            "Sample: outdoor-opener-WA-in-[750,950) band (matches summaryFindings.md).",
             "H0 (Wilcoxon): median(outdoor_wa - indoor_wa) = 0 across comparable opener pairs.",
             "H0 (binomial): P(outdoor higher) = 0.5, ties excluded.",
             "",
@@ -503,8 +503,8 @@ def write_report(share_rows, pair_rows, opener_overall, opener_by_pair) -> None:
             "## Bottom line",
             "--------------",
             "Best-event chi-square tests confirm the RQ1A specialization patterns already",
-            "described in Summary_findings.md are not uniform-random artifacts (most cohorts",
-            "reject the uniform null at p<0.05, small-n disciplines like indoor Hurdles/Throws",
+            "described in summaryFindings.md are not uniform-random artifacts (most cohorts",
+            "reject the uniform null at p<0.05, small-n disciplines like indoor Hurdles/throws",
             "aside). The opener Wilcoxon/binomial tests quantify how reliably outdoor season",
             "openers beat indoor openers for the same athlete and comparable event.",
             "",

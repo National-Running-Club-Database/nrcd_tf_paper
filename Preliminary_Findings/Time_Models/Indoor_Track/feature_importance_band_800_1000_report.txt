@@ -7,7 +7,7 @@ the indoor band 800-1000 time models more accurate than the pooled band model?
 
 Method:
   • Indoor CSVs 2024–2026 (all dates in files); no relays.
-  • Events: Sprints 60/200/400; Distance 800/Mile/3000.
+  • Events: sprints 60/200/400; distance 800/Mile/3000.
   • Inclusion: ≥1 result with WA in [800, 1000).
   • For each event pair (n≥20): 5-fold CV routes predictions by feature
     labels; sub-cohorts need n≥12 to fit a dedicated model,
@@ -58,25 +58,25 @@ Feature-alone vs pooled (secondary table)
 
 Per-pair best strategy
 ----------------------------------------
-  Men Distance 3000m->800m n=20  pooled=3.232s  best=pooled (3.232s, Δ=+0.000s)
-  Men Distance 3000m->Mile n=48  pooled=5.058s  best=best_event (2.355s, Δ=+2.702s)
-  Men Distance 800m->3000m n=20  pooled=6.985s  best=pooled (6.985s, Δ=+0.000s)
-  Men Distance 800m->Mile n=47  pooled=5.017s  best=pooled (5.017s, Δ=+0.000s)
-  Men Distance Mile->3000m n=48  pooled=11.481s  best=bal_x_best_event (6.905s, Δ=+4.576s)
-  Men Distance Mile->800m n=47  pooled=1.551s  best=best_is_from (1.135s, Δ=+0.416s)
-  Men Sprints 200m->400m n=37  pooled=1.528s  best=from_stronger_wa (0.642s, Δ=+0.886s)
-  Men Sprints 200m->60m n=129  pooled=0.078s  best=bal_x_best_event (0.030s, Δ=+0.049s)
-  Men Sprints 400m->200m n=37  pooled=0.336s  best=bal_x_best_event (0.152s, Δ=+0.184s)
-  Men Sprints 400m->60m n=28  pooled=0.088s  best=pooled (0.088s, Δ=+0.000s)
-  Men Sprints 60m->200m n=129  pooled=0.314s  best=bal_x_best_event (0.142s, Δ=+0.172s)
-  Men Sprints 60m->400m n=28  pooled=1.775s  best=best_is_from (1.383s, Δ=+0.392s)
-  Women Sprints 200m->400m n=24  pooled=2.244s  best=bal_x_best_event (1.461s, Δ=+0.783s)
-  Women Sprints 200m->60m n=52  pooled=0.065s  best=bal_spec (0.061s, Δ=+0.004s)
-  Women Sprints 400m->200m n=24  pooled=0.574s  best=best_event (0.474s, Δ=+0.100s)
-  Women Sprints 60m->200m n=52  pooled=0.501s  best=pair_wa_gap_50 (0.218s, Δ=+0.283s)
+  Men distance 3000m->800m n=20  pooled=3.232s  best=pooled (3.232s, Δ=+0.000s)
+  Men distance 3000m->Mile n=48  pooled=5.058s  best=best_event (2.355s, Δ=+2.702s)
+  Men distance 800m->3000m n=20  pooled=6.985s  best=pooled (6.985s, Δ=+0.000s)
+  Men distance 800m->Mile n=47  pooled=5.017s  best=pooled (5.017s, Δ=+0.000s)
+  Men distance Mile->3000m n=48  pooled=11.481s  best=bal_x_best_event (6.905s, Δ=+4.576s)
+  Men distance Mile->800m n=47  pooled=1.551s  best=best_is_from (1.135s, Δ=+0.416s)
+  Men sprints 200m->400m n=37  pooled=1.528s  best=from_stronger_wa (0.642s, Δ=+0.886s)
+  Men sprints 200m->60m n=129  pooled=0.078s  best=bal_x_best_event (0.030s, Δ=+0.049s)
+  Men sprints 400m->200m n=37  pooled=0.336s  best=bal_x_best_event (0.152s, Δ=+0.184s)
+  Men sprints 400m->60m n=28  pooled=0.088s  best=pooled (0.088s, Δ=+0.000s)
+  Men sprints 60m->200m n=129  pooled=0.314s  best=bal_x_best_event (0.142s, Δ=+0.172s)
+  Men sprints 60m->400m n=28  pooled=1.775s  best=best_is_from (1.383s, Δ=+0.392s)
+  Women sprints 200m->400m n=24  pooled=2.244s  best=bal_x_best_event (1.461s, Δ=+0.783s)
+  Women sprints 200m->60m n=52  pooled=0.065s  best=bal_spec (0.061s, Δ=+0.004s)
+  Women sprints 400m->200m n=24  pooled=0.574s  best=best_event (0.474s, Δ=+0.100s)
+  Women sprints 60m->200m n=52  pooled=0.501s  best=pair_wa_gap_50 (0.218s, Δ=+0.283s)
 
 Band verdict
 ------------
   YES — bal_x_best_event, best_is_from, from_stronger_wa, best_event, pair_wa_gap_50 beat the pooled 800-1000 model on ≥50% of pairs with mean improvement >0.01s.
 
-Source: indoor_analysis/Feature_Importance_Point_Band_Time_Models/analyze_indoor_feature_importance_point_bands.py
+Source: indoor_analysis/feature_importance_point_band_time_models/analyze_indoor_feature_importance_point_bands.py

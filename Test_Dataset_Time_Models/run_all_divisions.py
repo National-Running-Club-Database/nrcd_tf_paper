@@ -1,8 +1,8 @@
-"""All_Divisions preprocess + validate + research pipeline.
+"""all_divisions preprocess + validate + research pipeline.
 
 Uses every men's document scraper (NCAA D1/D3 + NAIA): original test-set
 schools plus newly added D1 documents. Season-PB protocol only; same absolute
-tolerances as the main validation. All artifacts live under output/All_Divisions/.
+tolerances as the main validation. All artifacts live under output/all_divisions/.
 """
 
 from __future__ import annotations
@@ -32,7 +32,7 @@ from preprocess import (
     scrape_usi_supplementary,
 )
 
-FOLDER = "All_Divisions"
+FOLDER = "all_divisions"
 OUT_DIR = ROOT_OUT / FOLDER
 
 
@@ -60,23 +60,23 @@ def run_preprocess_all_divisions() -> Path:
         part = fn(coeffs)
         counts[label] = len(part)
         all_rows.extend(part)
-        print(f"[All_Divisions] Scraped {label}: {len(part)} dated results")
+        print(f"[all_divisions] Scraped {label}: {len(part)} dated results")
 
     for label, fn in supplementary_scrapers:
         part = fn(coeffs)
         counts[label] = len(part)
         all_rows.extend(part)
-        print(f"[All_Divisions] Scraped {label}: {len(part)} season-best rows")
+        print(f"[all_divisions] Scraped {label}: {len(part)} season-best rows")
 
     raw = pd.DataFrame(all_rows)
     if raw.empty:
-        raise SystemExit("All_Divisions: no rows scraped")
+        raise SystemExit("all_divisions: no rows scraped")
 
     before = len(raw)
     raw = raw.drop_duplicates(
         subset=["College", "Athlete", "Event", "Result", "Competition_Date", "Meet"]
     )
-    print(f"[All_Divisions] Deduped {before - len(raw)} rows; {len(raw)} remain")
+    print(f"[all_divisions] Deduped {before - len(raw)} rows; {len(raw)} remain")
 
     # Drop known Air Force PDF mislabel if any residual Colorado State rows appear
     raw = raw[raw["College"].astype(str).str.lower() != "colorado state"].copy()
@@ -141,7 +141,7 @@ def run_preprocess_all_divisions() -> Path:
     )
 
     lines = [
-        "All_Divisions Men's Test Dataset — Time Models",
+        "all_divisions Men's Test Dataset — Time Models",
         "==============================================",
         "",
         "Filter: none (NCAA D1 / D3 / NAIA and all scraped men's documents).",
@@ -166,10 +166,10 @@ def run_preprocess_all_divisions() -> Path:
         f"Outputs: {results_path.name}, {features_path.name}, {suppl_path.name}",
     ]
     readme_path.write_text("\n".join(lines) + "\n")
-    print(f"[All_Divisions] Wrote {results_path}")
-    print(f"[All_Divisions] Wrote {features_path}")
-    print(f"[All_Divisions] Wrote {suppl_path}")
-    print(f"[All_Divisions] Wrote {readme_path}")
+    print(f"[all_divisions] Wrote {results_path}")
+    print(f"[all_divisions] Wrote {features_path}")
+    print(f"[all_divisions] Wrote {suppl_path}")
+    print(f"[all_divisions] Wrote {readme_path}")
     return results_path
 
 
@@ -179,12 +179,12 @@ def run_validate_all_divisions(
     min_results_per_event: int = 1,
     min_results_from: int | None = None,
     min_results_to: int | None = None,
-    findings_filename: str = "Summary_findings.md",
+    findings_filename: str = "summaryFindings.md",
 ) -> None:
     """Season-PB validation on all-division men's data.
 
-    artifact_subdir: optional folder under All_Divisions/ for outputs
-      (e.g. \"2+_Results\"). When None, writes to All_Divisions/model_validation/.
+    artifact_subdir: optional folder under all_divisions/ for outputs
+      (e.g. \"two_plus_results\"). When None, writes to all_divisions/model_validation/.
     min_results_per_event: legacy shorthand for both sides when from/to unset.
     min_results_from / min_results_to: require ≥N results in A and/or B.
     findings_filename: markdown findings file name under artifact_root.
@@ -201,7 +201,7 @@ def run_validate_all_divisions(
     artifact_root = OUT_DIR / artifact_subdir if artifact_subdir else OUT_DIR
     out_dir = artifact_root / "model_validation"
     out_dir.mkdir(parents=True, exist_ok=True)
-    tag = f"All_Divisions/{artifact_subdir}" if artifact_subdir else "All_Divisions"
+    tag = f"all_divisions/{artifact_subdir}" if artifact_subdir else "all_divisions"
 
     old_test, old_out = V.TEST_CSV, V.OUT_DIR
     V.TEST_CSV = test_csv
@@ -296,7 +296,7 @@ def _run_research(
     pred: pd.DataFrame,
     *,
     artifact_root: Path | None = None,
-    tag: str = "All_Divisions",
+    tag: str = "all_divisions",
 ) -> None:
     import research_stats as R
 
@@ -322,7 +322,7 @@ def _write_success_tables(
     pred: pd.DataFrame,
     *,
     artifact_root: Path | None = None,
-    tag: str = "All_Divisions",
+    tag: str = "all_divisions",
 ) -> None:
     """Band×pair and athlete-level success rates (feature route)."""
     root = artifact_root or OUT_DIR
@@ -385,10 +385,10 @@ def _write_summary_findings(
     df: pd.DataFrame,
     *,
     artifact_root: Path | None = None,
-    tag: str = "All_Divisions",
+    tag: str = "all_divisions",
     min_results_from: int = 1,
     min_results_to: int = 1,
-    findings_filename: str = "Summary_findings.md",
+    findings_filename: str = "summaryFindings.md",
     artifact_subdir: str | None = None,
 ) -> None:
     root = artifact_root or OUT_DIR
@@ -427,36 +427,36 @@ def _write_summary_findings(
 
     filter_line = "**Filter:** none — all scraped men's documents (NCAA D1 / D3 / NAIA)."
     run_line = "**Run:** `python main.py all_divisions`"
-    title = "# All_Divisions External Validation Findings"
+    title = "# all_divisions External Validation Findings"
     art_path = artifact_subdir or ""
     artifacts_header = (
-        f"## Artifacts (`output/All_Divisions/{art_path}/`)"
+        f"## Artifacts (`output/all_divisions/{art_path}/`)"
         if art_path
-        else "## Artifacts (`output/All_Divisions/`)"
+        else "## Artifacts (`output/all_divisions/`)"
     )
 
     if min_results_from > 1 and min_results_to > 1 and min_results_from == min_results_to:
         filter_line = (
             f"**Filter:** ≥{min_results_from} results in **both** from-event (A) and "
             f"to-event (B) within the athlete-season before predicting A→B. "
-            "Same All_Divisions men's scrape (NCAA D1 / D3 / NAIA)."
+            "Same all_divisions men's scrape (NCAA D1 / D3 / NAIA)."
         )
         run_line = "**Run:** `python main.py all_divisions_2plus`"
-        title = "# All_Divisions · 2+_Results External Validation Findings"
+        title = "# all_divisions · two_plus_results External Validation Findings"
     elif min_results_from > 1 and min_results_to <= 1:
         filter_line = (
             f"**Filter:** ≥{min_results_from} results in from-event (A) only; "
-            "no minimum on to-event (B). Same All_Divisions men's scrape "
+            "no minimum on to-event (B). Same all_divisions men's scrape "
             "(NCAA D1 / D3 / NAIA)."
         )
         run_line = "**Run:** `python main.py all_divisions_2plus_from`"
-        title = "# All_Divisions · 2+_From_Only External Validation Findings"
+        title = "# all_divisions · two_plus_from_only External Validation Findings"
     elif min_results_from > 1 or min_results_to > 1:
         filter_line = (
             f"**Filter:** ≥{min_results_from} results in A and ≥{min_results_to} in B "
-            "(athlete-season). Same All_Divisions men's scrape."
+            "(athlete-season). Same all_divisions men's scrape."
         )
-        title = f"# All_Divisions · A≥{min_results_from} B≥{min_results_to} Findings"
+        title = f"# all_divisions · A≥{min_results_from} B≥{min_results_to} Findings"
 
     lines = [
         title,
@@ -511,7 +511,7 @@ def _write_summary_findings(
         ]
         # unrestricted
         un_ov = OUT_DIR / "model_validation" / "summary_overall.csv"
-        both_ov = OUT_DIR / "2+_Results" / "model_validation" / "summary_overall.csv"
+        both_ov = OUT_DIR / "two_plus_results" / "model_validation" / "summary_overall.csv"
         for label, path in (
             ("Unrestricted (A≥1, B≥1)", un_ov),
             ("A≥2 only (this file)", overall),
@@ -624,7 +624,7 @@ def _write_summary_findings(
         ]
     else:
         lines += [
-            "- Source scrape reused from parent `All_Divisions/men_test_dataset_results.csv`",
+            "- Source scrape reused from parent `all_divisions/men_test_dataset_results.csv`",
         ]
     lines += [
         "- `model_validation/predictions.csv`",
@@ -645,7 +645,7 @@ def _write_summary_findings(
 
 def main(argv: list[str] | None = None) -> None:
     parser = argparse.ArgumentParser(
-        description="All_Divisions time-model validation pipeline"
+        description="all_divisions time-model validation pipeline"
     )
     parser.add_argument(
         "command",
@@ -669,17 +669,17 @@ def main(argv: list[str] | None = None) -> None:
     if args.command in ("validate_2plus", "2plus"):
         # Reuse existing scrape; only re-validate with 2+ filter on A and B
         run_validate_all_divisions(
-            artifact_subdir="2+_Results",
+            artifact_subdir="two_plus_results",
             min_results_from=2,
             min_results_to=2,
         )
     if args.command in ("validate_2plus_from", "2plus_from"):
         # ≥2 in A only; B unrestricted (≥1)
         run_validate_all_divisions(
-            artifact_subdir="2+_From_Only",
+            artifact_subdir="two_plus_from_only",
             min_results_from=2,
             min_results_to=1,
-            findings_filename="Summary_findings.md",
+            findings_filename="summaryFindings.md",
         )
 
 

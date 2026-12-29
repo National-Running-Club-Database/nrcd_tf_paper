@@ -34,9 +34,9 @@ from relay_rq1_data import (  # noqa: E402
 )
 
 ROOT = Path(__file__).resolve().parent
-DATA_DIR = ROOT / "Distance_Relays_Findings"
-OUTPUT = ROOT / "RQ1C_Competitiveness"
-THRESHOLD_PATH = ROOT / "RQ1B_Nationals" / "rq1c_thresholds.json"
+DATA_DIR = ROOT / "distance_relays_findings"
+OUTPUT = ROOT / "rq1c_competitiveness"
+THRESHOLD_PATH = ROOT / "rq1b_nationals" / "rq1c_thresholds.json"
 
 DISTANCE_INDIVIDUAL = {
     9: "800m",

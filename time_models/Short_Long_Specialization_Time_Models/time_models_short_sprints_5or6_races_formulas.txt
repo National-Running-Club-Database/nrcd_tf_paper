@@ -1,11 +1,11 @@
-Cross-Event Time Models — Short Sprints — 5 Or 6 Races
+Cross-Event Time Models — Short sprints — 5 Or 6 Races
 ==========================================================
 
 Population: 5 or 6 races athlete-seasons with season PBs in all 3 group events.
-Specialization cohort: Short Sprints
+Specialization cohort: Short sprints
 
-Sprints: Short = |WA100−WA200| < |WA200−WA400|; Long = reverse.
-Distance: Mid = |WA800−WA1500| < |WA1500−WA5000|; Long = reverse.
+sprints: Short = |WA100−WA200| < |WA200−WA400|; Long = reverse.
+distance: Mid = |WA800−WA1500| < |WA1500−WA5000|; Long = reverse.
 
 Use when short/long (or mid/long) status is known.
 Predict time, then convert to WA in the target event table.
@@ -71,4 +71,4 @@ Pair summary
   400m     100m       21    0.261s  100m = 4.430 + 0.133 × 400m
   400m     200m       21    0.595s  200m = 0.433 × 400m
 
-Source: Short_Long_Specialization_Time_Models/analyze_short_long_specialization.py
+Source: short_long_specialization_time_models/analyze_short_long_specialization.py

@@ -1,4 +1,4 @@
-Cross-Event Time Models — 5 or 6 Races Per Season (Sprints & Distance)
+Cross-Event Time Models — 5 or 6 Races Per Season (sprints & distance)
 ===========================================================================
 
 Method:
@@ -170,10 +170,10 @@ Distance — Women
   Ratio 1500m/800m: median 2.055 (IQR 2.003–2.101)
   Median times in sample: 800m 155.83s, 1500m 323.04s
 
-Not reported for Sprints — Women (n < 20 athlete-season pairs):
+Not reported for sprints — Women (n < 20 athlete-season pairs):
   100m -> 400m, 200m -> 400m, 400m -> 100m, 400m -> 200m
 
-Not reported for Distance — Women (n < 20 athlete-season pairs):
+Not reported for distance — Women (n < 20 athlete-season pairs):
   800m -> 5000m, 1500m -> 5000m, 5000m -> 800m, 5000m -> 1500m
 
 Pair summary tables
@@ -209,14 +209,14 @@ Distance — Women (5 or 6 races per season)
 
 Accuracy vs all athlete-season models
 -------------------------------------
-  Men Distance 1500m->5000m: all-season 23.114s -> 5 or 6 races 17.688s (-5.426s)
-  Men Distance 800m->5000m: all-season 23.740s -> 5 or 6 races 20.397s (-3.343s)
-  Men Distance 5000m->1500m: all-season 5.817s -> 5 or 6 races 4.929s (-0.888s)
-  Men Distance 800m->1500m: all-season 6.304s -> 5 or 6 races 5.885s (-0.419s)
-  Men Distance 5000m->800m: all-season 4.100s -> 5 or 6 races 3.872s (-0.228s)
-  Men Distance 1500m->800m: all-season 2.991s -> 5 or 6 races 2.803s (-0.187s)
-  Men Sprints 200m->400m: all-season 1.170s -> 5 or 6 races 1.019s (-0.151s)
-  Men Sprints 400m->200m: all-season 0.527s -> 5 or 6 races 0.432s (-0.095s)
+  Men distance 1500m->5000m: all-season 23.114s -> 5 or 6 races 17.688s (-5.426s)
+  Men distance 800m->5000m: all-season 23.740s -> 5 or 6 races 20.397s (-3.343s)
+  Men distance 5000m->1500m: all-season 5.817s -> 5 or 6 races 4.929s (-0.888s)
+  Men distance 800m->1500m: all-season 6.304s -> 5 or 6 races 5.885s (-0.419s)
+  Men distance 5000m->800m: all-season 4.100s -> 5 or 6 races 3.872s (-0.228s)
+  Men distance 1500m->800m: all-season 2.991s -> 5 or 6 races 2.803s (-0.187s)
+  Men sprints 200m->400m: all-season 1.170s -> 5 or 6 races 1.019s (-0.151s)
+  Men sprints 400m->200m: all-season 0.527s -> 5 or 6 races 0.432s (-0.095s)
 
 When to use these vs other formula sets
 ---------------------------------------

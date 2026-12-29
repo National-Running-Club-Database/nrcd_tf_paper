@@ -1,10 +1,9 @@
 # Causal Analysis — Competition Volume and Seasonal Improvement
 
-Does racing more within a season cause (or at least associate with) a bigger World
-Athletics (WA) score improvement for the *same* athlete? This module answers that with
-within-athlete fixed-effects regressions, paired season deltas, and within-season
-dose–response curves — a step up in rigor from the purely descriptive bin plots in
-`number_of_events_question/`.
+This module estimates the within-athlete association between result count and seasonal
+WA change. The published outcome is season-max WA minus first-date WA, so the
+**+9.889** slope is descriptive: more results raise the expected maximum even without
+improvement. Order-statistic checks live in `order_statistic_checks/`.
 
 ## What this folder does
 
@@ -49,6 +48,7 @@ writable in your environment; both scripts default to this automatically.
 causal_analysis/
 ├── main.py                              # CLI entrypoint (this module)
 ├── analyze_causal_competition_volume.py # 4-model causal/associative analysis
+├── order_statistic_checks/              # shuffle, last−first, and same-event excess checks
 ├── research_stats.py                    # hypothesis tests + bootstrap CIs (research/)
 ├── causal_analysis_report.txt           # generated findings report
 ├── fe_regression_global.csv             # Model A coefficients
@@ -81,7 +81,7 @@ causal_analysis/
   randomized assignment of race volume exists in this dataset. See "Causal credibility
   assessment" in the generated report, the design notes at the top of
   `research/inferential_report.txt`, and the Limitations section of
-  [Summary_findings.md](Summary_findings.md).
+  [summaryFindings.md](summaryFindings.md).
 
 ## Dependencies on other folders
 
@@ -89,12 +89,12 @@ causal_analysis/
   (athlete × season × event_group point-jump and result-count rows). This file is
   produced by `number_of_events_question/analyze_point_jump_by_competition_count.py`,
   which must be run first if the CSV is missing.
-- **`non_relays_findings/Sprints_Events_Counting/.pylibs/`** — vendored `numpy`/`matplotlib`
+- **`non_relays_findings/sprints_events_counting/.pylibs/`** — vendored `numpy`/`matplotlib`
   wheels are added to `sys.path` as a fallback if those packages aren't already
   importable in the active environment.
 
 ## Related documents
 
-- [Summary_findings.md](Summary_findings.md) — key coefficients, dose-response results, and limitations
+- [summaryFindings.md](summaryFindings.md) — key coefficients, dose-response results, and limitations
 - `causal_analysis_report.txt` — full generated text report (FE/OLS/delta models)
 - `research/inferential_report.txt` — Wilcoxon + Spearman hypothesis tests, bootstrap CIs

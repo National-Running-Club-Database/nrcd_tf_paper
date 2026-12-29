@@ -3,7 +3,7 @@ new_steeplechase_data — Inferential Statistics Report
 
 IMPORTANT: this folder holds the CANONICAL, steeplechase-corrected distance
 dataset for this project. Legacy pre-fix steeplechase numbers live in
-relays_findings/Distance_Relays_Findings/ and non_relays_findings/ — see
+relays_findings/distance_relays_findings/ and non_relays_findings/ — see
 DATA_NOTES.txt for the correction magnitude (steeple WA means roughly doubled).
 Any paper text citing distance best-event shares, nationals thresholds, or
 steeplechase WA scores should use the numbers in THIS folder.

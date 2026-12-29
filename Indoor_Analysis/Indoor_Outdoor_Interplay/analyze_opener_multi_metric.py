@@ -8,7 +8,7 @@ Same protocol as analyze_indoor_outdoor_opener_wa.py band analysis:
 World Athletics band artifacts are copied from the parent folder (not regenerated).
 VDOT / Purdy / Mercier are recomputed.
 
-Outputs → Indoor_Outdoor_Interplay/multiple_metrics/
+Outputs → indoor_outdoor_interplay/multiple_metrics/
 """
 
 from __future__ import annotations
@@ -29,7 +29,7 @@ from scoring.columns import metric_framing, points_col
 from scoring.marks import is_field_event
 
 # Reuse pair definitions and path helpers from the WA opener script
-from indoor_analysis.Indoor_Outdoor_Interplay.analyze_indoor_outdoor_opener_wa import (  # noqa: E402
+from indoor_analysis.indoor_outdoor_interplay.analyze_indoor_outdoor_opener_wa import (  # noqa: E402
     EVENT_NAMES,
     RELAY_IDS,
     SEASONS,
@@ -45,7 +45,7 @@ from indoor_analysis.Indoor_Outdoor_Interplay.analyze_indoor_outdoor_opener_wa i
 )
 
 INDOOR_ROOT = PROJECT_ROOT / "indoor_analysis"
-PARENT = INDOOR_ROOT / "Indoor_Outdoor_Interplay"
+PARENT = INDOOR_ROOT / "indoor_outdoor_interplay"
 OUT_DIR = PARENT / "multiple_metrics"
 BAND = (750, 950)
 
@@ -431,7 +431,7 @@ def write_report(
         f"  • This file restricts to outdoor opener WA ∈ [{lo}, {hi}); indoor opener",
         "    score is unrestricted (may fall outside a comparable band).",
         "",
-        "Source: indoor_analysis/Indoor_Outdoor_Interplay/analyze_opener_multi_metric.py",
+        "Source: indoor_analysis/indoor_outdoor_interplay/analyze_opener_multi_metric.py",
         "",
     ]
     path.write_text("\n".join(lines), encoding="utf-8")
@@ -465,7 +465,7 @@ def copy_wa_artifacts() -> None:
                 out = [
                     lines[0],
                     "Metric: World Athletics Points [sports]",
-                    "(Copied from parent Indoor_Outdoor_Interplay/; not regenerated.)",
+                    "(Copied from parent indoor_outdoor_interplay/; not regenerated.)",
                 ]
                 # skip duplicate blank after title underline
                 rest = lines[1:]
@@ -559,7 +559,7 @@ Season-opener indoor vs outdoor (band 750–950)
   opener_summary_slices_band_750_950_{metric}.csv
 
   Regenerate opener non-WA metrics:
-    python indoor_analysis/Indoor_Outdoor_Interplay/analyze_opener_multi_metric.py
+    python indoor_analysis/indoor_outdoor_interplay/analyze_opener_multi_metric.py
 """.strip()
     if readme.exists():
         text = readme.read_text(encoding="utf-8")

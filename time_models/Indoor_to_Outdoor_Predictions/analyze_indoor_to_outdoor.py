@@ -95,11 +95,11 @@ PAIRS: list[tuple[str, int, int, str | None]] = [
 ]
 
 DISCIPLINE_INDOOR_FOLDER = {
-    "Sprints": "Indoor_Sprints",
-    "Distance": "Indoor_Distance",
-    "Hurdles": "Indoor_Hurdles",
-    "Jumps": "Indoor_Jumps",
-    "Throws": "Indoor_Throws",
+    "Sprints": "indoor_sprints",
+    "Distance": "indoor_distance",
+    "Hurdles": "indoor_hurdles",
+    "Jumps": "indoor_jumps",
+    "Throws": "indoor_throws",
 }
 
 
@@ -109,39 +109,39 @@ def outdoor_paths(group: str, gender: str, year: int) -> list[Path]:
         return [
             REPO
             / "non_relays_findings"
-            / "Sprints_Events_Counting"
+            / "sprints_events_counting"
             / f"Sprinters_{g}_Outdoor_{year}_Data.csv"
         ]
     if group == "Distance":
         return [
             REPO
             / "new_steeplechase_data"
-            / "Distance_Relays_Findings"
+            / "distance_relays_findings"
             / f"Relays_Distance_{g}_Outdoor_{year}_Data.csv",
             REPO
             / "non_relays_findings"
-            / "Distance_Events_Counting"
+            / "distance_events_counting"
             / f"Distance_{g}_Outdoor_{year}_Data.csv",
         ]
     if group == "Hurdles":
         return [
             REPO
             / "non_relays_findings"
-            / "Hurdles_Events_Counting"
+            / "hurdles_events_counting"
             / f"Hurdles_{g}_Outdoor_{year}_Data.csv"
         ]
     if group == "Jumps":
         return [
             REPO
             / "non_relays_findings"
-            / "Jumps_Events_Counting"
+            / "jumps_events_counting"
             / f"Jumps_{g}_Outdoor_{year}_Data.csv"
         ]
     if group == "Throws":
         return [
             REPO
             / "non_relays_findings"
-            / "Throws_Events_Counting"
+            / "throws_events_counting"
             / f"Throws_{g}_Outdoor_{year}_Data.csv"
         ]
     return []
@@ -581,9 +581,9 @@ def write_findings(
         "  output/indoor_to_outdoor_predictions.csv — athlete-level predictions",
         "  output/indoor_to_outdoor_summary.csv     — fit quality summary",
         "  output/indoor_to_outdoor_findings.txt",
-        "  output/Summary_findings.md",
+        "  output/summaryFindings.md",
         "",
-        "Run: python time_models/Indoor_to_Outdoor_Predictions/main.py",
+        "Run: python time_models/indoor_to_outdoor_predictions/main.py",
         "",
     ]
     (OUT / "indoor_to_outdoor_findings.txt").write_text("\n".join(lines) + "\n")
@@ -621,9 +621,9 @@ def write_findings(
         "- `output/indoor_to_outdoor_findings.txt`",
         "",
     ]
-    (OUT / "Summary_findings.md").write_text("\n".join(md) + "\n")
+    (OUT / "summaryFindings.md").write_text("\n".join(md) + "\n")
     print(f"Wrote {OUT / 'indoor_to_outdoor_findings.txt'}")
-    print(f"Wrote {OUT / 'Summary_findings.md'}")
+    print(f"Wrote {OUT / 'summaryFindings.md'}")
 
 
 def main() -> None:

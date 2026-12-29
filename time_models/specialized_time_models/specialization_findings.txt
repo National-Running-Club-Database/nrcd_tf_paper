@@ -12,8 +12,8 @@ from than balanced athletes in the same 6-race cohort.
 
 Method
 ------
-  • Population: athlete-seasons with exactly 6 valid results in Sprints or
-    Distance discipline CSVs (2024–2026, March 1+).
+  • Population: athlete-seasons with exactly 6 valid results in sprints or
+    distance discipline CSVs (2024–2026, March 1+).
   • Specialization: wa_spread = max(season PB WA) − min(season PB WA) across
     events in the group with a PB that season.
   • Specialized: wa_spread ≥ 50 WA points
@@ -24,10 +24,10 @@ Method
 
 Who is in the 6-race cohort?
 ------------------------------
-  Men Sprints:    39 athlete-seasons  (54% specialized, median spread 63 WA)
-  Men Distance:   58 athlete-seasons  (69% specialized, median spread 63 WA)
-  Women Sprints:  12 athlete-seasons  (58% specialized — small n)
-  Women Distance: 11 athlete-seasons  (55% specialized — small n)
+  Men sprints:    39 athlete-seasons  (54% specialized, median spread 63 WA)
+  Men distance:   58 athlete-seasons  (69% specialized, median spread 63 WA)
+  Women sprints:  12 athlete-seasons  (58% specialized — small n)
+  Women distance: 11 athlete-seasons  (55% specialized — small n)
 
 Most high-volume athletes are **specialized** by the 50-WA rule, not balanced.
 

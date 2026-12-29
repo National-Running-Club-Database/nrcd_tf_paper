@@ -1,0 +1,18 @@
+RACE-VOLUME ORDER-STATISTIC CHECKS
+Outcome family: outdoor 2024–2026, relay-inclusive event groups unless noted.
+Panel: ≥2 results and ≥2 seasons per athlete×event-group.
+Model: athlete×event-group FE, first-date WA, season FE.
+Bootstrap: 500 cluster draws.
+
+Published season-max FE slope: 9.889 WA per result
+Panel rows: 2273; units: 1029; athletes: 775
+Shuffle result order, mean FE slope over 20 shuffles: 10.245
+Last result − first-date WA: 1.843  bootstrap mean 1.773 [-1.613, 5.313]
+Same-event jump − shuffled expectation, relays excluded: 7.118  bootstrap mean 7.230 [3.762, 11.307]
+Same-event panel rows: 1122
+Mean season-max jump at 2 results: 21.9
+Mean season-max jump at 5 results: 62.9
+
+Feedback draft reference values: shuffle ≈ +10.1; last−first +1.67 [−3.0, +6.3];
+same-event excess +6.3 [1.8, 10.8]; mean jump ≈ 22 at n=2 and ≈ 63 at n=5.
+Those draft figures were one-off recalculations. This script is the replication source.

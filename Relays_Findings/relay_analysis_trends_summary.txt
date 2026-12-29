@@ -5,8 +5,8 @@ Outdoor track, results on or after March 1 each year. Relay team World Athletics
 maximum across relay appearances.
 
 Source outputs: RQ1A (best event), RQ1B (nationals 8th-place thresholds),
-RQ1C (competitiveness vs. nationals bar) across Sprinters, Distance, Hurdles,
-Jumps, and Throws folders in relays_findings/.
+RQ1C (competitiveness vs. nationals bar) across Sprinters, distance, hurdles,
+jumps, and throws folders in relays_findings/.
 
 
 1. DATA SCOPE AND LIMITATIONS
@@ -25,12 +25,12 @@ every discipline and gender — often by a wide margin.
 Examples (athletes whose highest WA mark is in that event):
   Men sprinters:   4x400m 611 | 100m 351 | 4x100m 308
   Women sprinters: 4x400m 322 | 4x100m 216 | 100m 142
-  Men hurdles:     4x400m 688 | 4x100m 395 | 400m Hurdles 95
+  Men hurdles:     4x400m 688 | 4x100m 395 | 400m hurdles 95
   Men jumps:       4x400m 699 | 4x100m 372 | Long Jump 155
   Men throws:      4x400m 707 | 4x100m 394 | Shot Put 113
   Women jumps:     4x400m 354 | 4x100m 221 | Long Jump 87
 
-Distance is the main exception on RQ1A: men's 1500m (723) and 800m (487) still
+distance is the main exception on RQ1A: men's 1500m (723) and 800m (487) still
 outrank 4x400m (475) for best-event counts, though relays remain substantial.
 
 Trend: Team relay WA scores are often higher than individual marks, so many
@@ -72,7 +72,7 @@ RQ1A vs. RQ1C agreement (same athlete, same discipline):
   Highest: Men throws 91.5%, Women sprints 91.0%, Men sprints 89.8%
   Lowest:  Women distance 75.8%, Women throws 76.5%, Women hurdles 77.3%
 
-Distance shows the most RQ1A/RQ1C disagreement — individual middle-distance
+distance shows the most RQ1A/RQ1C disagreement — individual middle-distance
 events (1500m, 5000m) remain top RQ1C choices even when relays dominate
 best-event counts for other groups.
 
@@ -87,15 +87,15 @@ Strong relay advantage (examples):
   Men 200m vs. 4x100m (248):               4x100m wins 188 | 200m wins 60
   Women 100m vs. 4x100m (136):             4x100m wins 124 | 100m wins 12
 
-Distance retains more individual strength:
+distance retains more individual strength:
   Men 5000m vs. 4x400m (157): 5000m wins 81 | 4x400m wins 76 (near split)
   Men 3000m SC vs. 4x400m (86): steeple wins 46 | 4x400m wins 40
 
-Throws can favor individuals when overlap is small:
+throws can favor individuals when overlap is small:
   Men shot put vs. 4x100m (25): shot put wins 20 | 4x100m wins 5
   Men discus vs. 4x100m (15):   discus wins 13 | 4x100m wins 2
 
-Hurdles are mixed at small sample sizes; women's 400m Hurdles vs. 4x400m
+hurdles are mixed at small sample sizes; women's 400m hurdles vs. 4x400m
 (35 dual): 400mH wins 25 | 4x400m wins 9.
 
 
@@ -107,11 +107,11 @@ than individual events (roughly 48 of 63 pair types favor relays vs. 15
 favoring individuals).
 
 By discipline (individual wins / total pair types):
-  Distance: 6/16 — strongest for individuals (1500m, 5000m vs. relays)
-  Throws:   5/15
-  Jumps:    3/12
+  distance: 6/16 — strongest for individuals (1500m, 5000m vs. relays)
+  throws:   5/15
+  jumps:    3/12
   Sprinters: 1/12 (men's 200m vs. 4x400m only)
-  Hurdles:  0/8 — relays always win pairwise best-event comparisons
+  hurdles:  0/8 — relays always win pairwise best-event comparisons
 
 
 7. MULTI-EVENT PARTICIPATION IS COMMON
@@ -148,7 +148,7 @@ nationals-level WA scores; for women, 4x100m leads clearly.
 Because relay CSVs are shared across discipline folders, hurdle, jump, and
 throw athletes appear heavily in 4x400m and 4x100m RQ1C rankings even though
 their primary discipline is not sprints. Example — men hurdles RQ1C: 672
-athletes "most competitive" at 4x400m vs. 86 at 400m Hurdles. This reflects
+athletes "most competitive" at 4x400m vs. 86 at 400m hurdles. This reflects
 roster crossover (many distance/hurdle/field athletes leg relays), not that
 hurdles specialists should pivot to relays.
 
@@ -182,5 +182,5 @@ f) Coaches and athletes should treat RQ1A (best WA) and RQ1C (vs. nationals
 
 
 Generated from relays_findings analysis outputs (RQ1A, RQ1B, RQ1C).
-See individual discipline folders and RQ1B_Nationals/, RQ1C_Competitiveness/
+See individual discipline folders and rq1b_nationals/, rq1c_competitiveness/
 for full tables and figures.

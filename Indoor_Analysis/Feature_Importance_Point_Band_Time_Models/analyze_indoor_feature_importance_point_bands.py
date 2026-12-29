@@ -1,11 +1,11 @@
 """Indoor feature-importance point-band time models (750–950, 800–1000).
 
 Produces reports modeled on:
-  time_models/Point_Bands_Time_Models/Feature_Importance_Point_Band_Time_Models/
+  time_models/point_bands_time_models/feature_importance_point_band_time_models/
   new_feature_important_time_models_band_800_1000.txt
 
 Outputs under:
-  indoor_analysis/Feature_Importance_Point_Band_Time_Models/
+  indoor_analysis/feature_importance_point_band_time_models/
 """
 
 from __future__ import annotations
@@ -72,8 +72,8 @@ EVENT_ORDER = {
     "Distance": ["800m", "Mile", "3000m"],
 }
 GROUP_FOLDERS = {
-    "Sprints": ("Indoor_Sprints", "Sprints", SPRINT_EVENTS),
-    "Distance": ("Indoor_Distance", "Distance", DISTANCE_EVENTS),
+    "Sprints": ("indoor_sprints", "Sprints", SPRINT_EVENTS),
+    "Distance": ("indoor_distance", "Distance", DISTANCE_EVENTS),
 }
 
 COMBO_STRATEGIES = (
@@ -893,7 +893,7 @@ def write_band_report(result: dict, n_as: int, path: Path) -> None:
         )
     lines.append("")
     lines.append(
-        "Source: indoor_analysis/Feature_Importance_Point_Band_Time_Models/"
+        "Source: indoor_analysis/feature_importance_point_band_time_models/"
         "analyze_indoor_feature_importance_point_bands.py"
     )
     path.write_text("\n".join(lines).rstrip() + "\n")
@@ -1108,7 +1108,7 @@ def write_feature_important_file(
             "    otherwise use the next-best listed feature or the pooled formula.",
             "",
             "Source:",
-            "  indoor_analysis/Feature_Importance_Point_Band_Time_Models/"
+            "  indoor_analysis/feature_importance_point_band_time_models/"
             "analyze_indoor_feature_importance_point_bands.py",
             "  Feature importance CV: pair_strategy_cv_by_band.csv",
         ]

@@ -1,14 +1,14 @@
 """Count balanced vs specialized athletes within WA point bands.
 
 Bands: 750–950, 800–1000, 850–1050 (width 200).
-Inclusion: ≥1 individual result WA in the band (same as Point_Bands_Time_Models).
+Inclusion: ≥1 individual result WA in the band (same as point_bands_time_models).
 
 Balanced (wa_spread < 50):
   • sprints_balanced / distance_balanced by event group
 
 Specialized (wa_spread ≥ 50):
   • short_sprints / long_sprints / mid_distance / long_distance
-    (same Short/Long definitions as Short_Long_Specialization_Time_Models;
+    (same Short/Long definitions as short_long_specialization_time_models;
      requires season PBs in all 3 group events)
   • specialized_unclassified if fewer than 3 events or a tie
 
@@ -28,8 +28,8 @@ BAND_ROOT = Path(__file__).resolve().parents[1]
 OUTPUT_ROOT = Path(__file__).resolve().parent
 MODEL_SEARCH_ROOT = TIME_MODELS_ROOT / "model_search"
 SPEC_ROOT = TIME_MODELS_ROOT / "specialized_time_models"
-SHORT_LONG_ROOT = TIME_MODELS_ROOT / "Short_Long_Specialization_Time_Models"
-FEAT_ROOT = BAND_ROOT / "Feature_Importance_Point_Band_Time_Models"
+SHORT_LONG_ROOT = TIME_MODELS_ROOT / "short_long_specialization_time_models"
+FEAT_ROOT = BAND_ROOT / "feature_importance_point_band_time_models"
 
 sys.path.insert(0, str(PROJECT_ROOT / "relays_findings"))
 sys.path.insert(0, str(TIME_MODELS_ROOT))
@@ -251,9 +251,9 @@ def main() -> None:
 
     lines.extend(
         [
-            "Source: Balanced_Specialization_Counts/"
+            "Source: balanced_specialization_counts/"
             "count_balanced_specialization_by_band.py",
-            "Short/Long definitions: Short_Long_Specialization_Time_Models/",
+            "Short/Long definitions: short_long_specialization_time_models/",
             "analyze_short_long_specialization.py",
         ]
     )

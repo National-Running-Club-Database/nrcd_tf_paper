@@ -48,7 +48,7 @@ Executive verdict
 • Prospective band = from-event WA (or marks ≤ prediction time) only.
 • Report pooled-only metrics separately from "oracle" feature routing.
 
-QUANTITATIVE SCAN — All_Divisions
+QUANTITATIVE SCAN — all_divisions
 =================================
 
 Feature-route season-PB rows: 1100

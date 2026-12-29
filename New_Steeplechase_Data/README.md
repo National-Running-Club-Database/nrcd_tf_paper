@@ -1,6 +1,6 @@
 # new_steeplechase_data
 
-Re-runs the Distance research questions (RQ1 best-event, RQ1B nationals, RQ1C
+Re-runs the distance research questions (RQ1 best-event, RQ1B nationals, RQ1C
 competitiveness) with **corrected 3000m Steeplechase World Athletics (WA) point
 scoring**, mirroring the structure of `../relays_findings/` outputs. It also rebuilds
 the point-band time models with steeplechase included as a distance event.
@@ -10,7 +10,7 @@ the point-band time models with steeplechase included as a distance event.
 
 ## Why this folder exists
 
-The legacy steeplechase WA scoring in `relays_findings/Distance_Relays_Findings/` and
+The legacy steeplechase WA scoring in `relays_findings/distance_relays_findings/` and
 `non_relays_findings/` undercounted steeplechase points (see `DATA_NOTES.txt`). After
 the gender/scoring fix, steeplechase means roughly **doubled** relative to the legacy
 copies. This folder re-derives every distance-dependent analysis from the corrected data
@@ -18,19 +18,19 @@ so results can be compared against the legacy (pre-fix) numbers.
 
 ## What this folder does
 
-1. **`prepare_distance_data.py`** — validates gender and builds corrected Distance
-   relay-inclusive working CSVs (`Distance_Relays_Findings/`) from the source
+1. **`prepare_distance_data.py`** — validates gender and builds corrected distance
+   relay-inclusive working CSVs (`distance_relays_findings/`) from the source
    `Relays_Distance_*_Outdoor_*_Data.csv` files in this folder.
 2. **`analyze_rq1_best_event_distance.py`** — RQ1 best-event counts + pairwise
    comparisons for distance (relay-inclusive), using corrected steeple WA.
 3. **`analyze_rq1b_nationals_distance.py`** — nationals top-8 WA distributions and
    8th-place thresholds for distance events, corrected steeple WA. Outputs to
-   `RQ1B_Nationals/`.
+   `rq1b_nationals/`.
 4. **`analyze_rq1c_competitiveness_distance.py`** — most-competitive-event
-   recommendation for distance, corrected steeple WA. Outputs to `RQ1C_Competitiveness/`.
+   recommendation for distance, corrected steeple WA. Outputs to `rq1c_competitiveness/`.
 5. **`update_rq1b_all_events_rankings.py`** — compares legacy vs. corrected 8th-place
    thresholds across **all** events (not just distance) to quantify the ranking impact.
-6. **`Feature_Importance_Point_Band_Time_Models/analyze_feature_importance_with_steeple.py`**
+6. **`feature_importance_point_band_time_models/analyze_feature_importance_with_steeple.py`**
    — rebuilds the point-band feature-importance time models (WA bands 750–950,
    800–1000, 850–1050) with steeplechase included as a distance event, and checks
    whether steeplechase inclusion adds athlete-seasons to each band (a "gate check").
@@ -69,10 +69,10 @@ new_steeplechase_data/
 ├── README.txt                            # legacy quick-reference (superseded by this file)
 ├── DATA_NOTES.txt                        # gender/scoring validation notes per source CSV
 ├── Relays_Distance_{Men,Women}_Outdoor_{2024,2025,2026}_Data.csv   # source data
-├── Distance_Relays_Findings/             # working copies + best-event outputs
-├── RQ1B_Nationals/                       # nationals top-8 distributions + thresholds
-├── RQ1C_Competitiveness/                 # most-competitive-event recommendations
-├── Feature_Importance_Point_Band_Time_Models/  # steeplechase-inclusive point-band models
+├── distance_relays_findings/             # working copies + best-event outputs
+├── rq1b_nationals/                       # nationals top-8 distributions + thresholds
+├── rq1c_competitiveness/                 # most-competitive-event recommendations
+├── feature_importance_point_band_time_models/  # steeplechase-inclusive point-band models
 └── coaches_analysis/                     # coaching reports with corrected steeple numbers
 ```
 
@@ -87,13 +87,13 @@ mean 458.2).
 
 - **Reads from**: nothing outside this folder for the core pipeline — source CSVs and
   intermediate working files are self-contained here.
-- **Compared against**: `relays_findings/RQ1B_Nationals/` and `RQ1C_Competitiveness/`
+- **Compared against**: `relays_findings/rq1b_nationals/` and `rq1c_competitiveness/`
   (legacy, pre-fix thresholds) via `update_rq1b_all_events_rankings.py`.
 - **Downstream**: `coaches_analysis/` (top-level) is the original, pre-fix coaching
   report; `new_steeplechase_data/coaches_analysis/` is the corrected mirror.
 
 ## Related documents
 
-- [Summary_findings.md](Summary_findings.md) — key numbers and limitations
+- [summaryFindings.md](summaryFindings.md) — key numbers and limitations
 - `coaches_analysis/README.txt` — what changed in the coaching recommendations
-- `Feature_Importance_Point_Band_Time_Models/steeple_band_gate_findings.txt` — band gate-check results
+- `feature_importance_point_band_time_models/steeple_band_gate_findings.txt` — band gate-check results

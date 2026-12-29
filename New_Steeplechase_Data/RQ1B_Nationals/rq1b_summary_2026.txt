@@ -1,10 +1,10 @@
 RQ1B — Nationals Top-8 World Athletics Distributions (2026)
-[Distance only — new_steeplechase_data / corrected steeplechase WA]
+[distance only — new_steeplechase_data / corrected steeplechase WA]
 Ranking: Finals (or unlabeled nationals rows). Relays by team result_time.
 
 ## Men
 
-### Distance — Men — 800m
+### distance — Men — 800m
 Nationals pool: 214 | Season total: 554
 Nationals top-8 WA points — n=8, mean=887.0, median=873.5, std=33.9, min=856.0, max=942.0
 Full season WA points — n=545, mean=503.0, median=520.0, std=202.7, min=12.0, max=1018.0
@@ -17,7 +17,7 @@ Full season WA points — n=545, mean=503.0, median=520.0, std=202.7, min=12.0, 
   7. 1:55.98 | WA=862 | athlete=28312
   8. 1:56.22 | WA=856 | athlete=3442
 
-### Distance — Men — 1500m
+### distance — Men — 1500m
 Nationals pool: 303 | Season total: 677
 Nationals top-8 WA points — n=8, mean=905.2, median=893.5, std=29.4, min=869.0, max=951.0
 Full season WA points — n=672, mean=520.7, median=535.0, std=196.2, min=7.0, max=951.0
@@ -30,7 +30,7 @@ Full season WA points — n=672, mean=520.7, median=535.0, std=196.2, min=7.0, m
   7. 3:57.43 | WA=885 | athlete=5500
   8. 3:58.79 | WA=869 | athlete=2896
 
-### Distance — Men — 3000m Steeplechase
+### distance — Men — 3000m Steeplechase
 Nationals pool: 83 | Season total: 141
 Nationals top-8 WA points — n=8, mean=775.2, median=778.0, std=19.7, min=748.0, max=807.0
 Full season WA points — n=141, mean=508.0, median=522.0, std=179.7, min=134.0, max=901.0
@@ -43,7 +43,7 @@ Full season WA points — n=141, mean=508.0, median=522.0, std=179.7, min=134.0,
   7. 10:02.00 | WA=754 | athlete=130
   8. 10:03.66 | WA=748 | athlete=27216
 
-### Distance — Men — 5000m
+### distance — Men — 5000m
 Nationals pool: 171 | Season total: 442
 Nationals top-8 WA points — n=8, mean=823.9, median=823.5, std=13.9, min=806.0, max=851.0
 Full season WA points — n=439, mean=493.4, median=504.0, std=178.1, min=10.0, max=851.0
@@ -107,7 +107,7 @@ Full season WA points — n=0, mean=None, median=None, std=None, min=None, max=N
 
 ## Women
 
-### Distance — Women — 800m
+### distance — Women — 800m
 Nationals pool: 118 | Season total: 290
 Nationals top-8 WA points — n=8, mean=821.0, median=824.0, std=29.0, min=782.0, max=856.0
 Full season WA points — n=287, mean=517.3, median=517.0, std=187.4, min=3.0, max=919.0
@@ -120,7 +120,7 @@ Full season WA points — n=287, mean=517.3, median=517.0, std=187.4, min=3.0, m
   7. 2:23.13 | WA=785 | athlete=23384
   8. 2:23.35 | WA=782 | athlete=20764
 
-### Distance — Women — 1500m
+### distance — Women — 1500m
 Nationals pool: 138 | Season total: 329
 Nationals top-8 WA points — n=8, mean=874.6, median=864.5, std=34.2, min=838.0, max=924.0
 Full season WA points — n=329, mean=549.0, median=551.0, std=176.3, min=48.0, max=924.0
@@ -133,7 +133,7 @@ Full season WA points — n=329, mean=549.0, median=551.0, std=176.3, min=48.0, 
   7. 4:49.30 | WA=842 | athlete=18922
   8. 4:49.89 | WA=838 | athlete=1686
 
-### Distance — Women — 3000m Steeplechase
+### distance — Women — 3000m Steeplechase
 Nationals pool: 43 | Season total: 65
 Nationals top-8 WA points — n=8, mean=843.5, median=858.5, std=46.4, min=766.0, max=889.0
 Full season WA points — n=65, mean=612.4, median=603.0, std=131.0, min=371.0, max=889.0
@@ -146,7 +146,7 @@ Full season WA points — n=65, mean=612.4, median=603.0, std=131.0, min=371.0, 
   7. 12:14.44 | WA=795 | athlete=31504
   8. 12:28.61 | WA=766 | athlete=1954
 
-### Distance — Women — 5000m
+### distance — Women — 5000m
 Nationals pool: 80 | Season total: 184
 Nationals top-8 WA points — n=8, mean=914.2, median=903.0, std=63.2, min=846.0, max=1033.0
 Full season WA points — n=184, mean=622.9, median=637.0, std=159.9, min=224.0, max=1048.0

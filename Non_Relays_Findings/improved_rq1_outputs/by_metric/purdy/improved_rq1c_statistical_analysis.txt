@@ -1,7 +1,7 @@
 IMPROVED RQ1C — Competitiveness vs Best Event (Statistical Tests)
 ========================================================================
 
-## Sprints
+## sprints
 
 ### Men
 RQ1A=RQ1C agreement: 591/644 (91.8%), 95% CI [89.8%, 93.8%] | binomial p vs 50%: 5.79e-116
@@ -17,7 +17,7 @@ RQ1A=RQ1C agreement: 243/286 (85.0%), 95% CI [80.8%, 88.8%] | binomial p vs 50%:
     200m: 0/340 (0.0%) | Wilson CI [0.0%, 1.1%]
     400m: 0/241 (0.0%) | Wilson CI [0.0%, 1.6%]
 
-## Distance
+## distance
 
 ### Men
 RQ1A=RQ1C agreement: 657/961 (68.4%), 95% CI [65.3%, 71.4%] | binomial p vs 50%: 1.53e-30
@@ -37,29 +37,21 @@ RQ1A=RQ1C agreement: 265/423 (62.6%), 95% CI [57.9%, 66.9%] | binomial p vs 50%:
     800m: 0/464 (0.0%) | Wilson CI [0.0%, 0.8%]
   1500m vs 5000m competitiveness margin: 1500m 51, 5000m 93 (ties 0) | p=5.85e-04
 
-## Hurdles
+## hurdles
 
 ### Men
 RQ1A=RQ1C agreement: 50/53 (94.3%), 95% CI [86.8%, 100.0%] | binomial p vs 50%: 5.52e-12
   Nationals clear-rate (Wilson 95% CI; ordered by count clearing bar):
-    110m Hurdles: 0/90 (0.0%) | Wilson CI [0.0%, 4.1%]
-    400m Hurdles: 0/160 (0.0%) | Wilson CI [0.0%, 2.3%]
+    110m hurdles: 0/90 (0.0%) | Wilson CI [0.0%, 4.1%]
+    400m hurdles: 0/160 (0.0%) | Wilson CI [0.0%, 2.3%]
 
 ### Women
 RQ1A=RQ1C agreement: 15/16 (93.8%), 95% CI [81.2%, 100.0%] | binomial p vs 50%: 5.19e-04
   Nationals clear-rate (Wilson 95% CI; ordered by count clearing bar):
-    100m Hurdles: 0/28 (0.0%) | Wilson CI [0.0%, 12.1%]
-    400m Hurdles: 0/75 (0.0%) | Wilson CI [0.0%, 4.9%]
+    100m hurdles: 0/28 (0.0%) | Wilson CI [0.0%, 12.1%]
+    400m hurdles: 0/75 (0.0%) | Wilson CI [0.0%, 4.9%]
 
-## Jumps
-
-### Men
-  Nationals clear-rate (Wilson 95% CI; ordered by count clearing bar):
-
-### Women
-  Nationals clear-rate (Wilson 95% CI; ordered by count clearing bar):
-
-## Throws
+## jumps
 
 ### Men
   Nationals clear-rate (Wilson 95% CI; ordered by count clearing bar):
@@ -67,7 +59,15 @@ RQ1A=RQ1C agreement: 15/16 (93.8%), 95% CI [81.2%, 100.0%] | binomial p vs 50%: 
 ### Women
   Nationals clear-rate (Wilson 95% CI; ordered by count clearing bar):
 
-## Distance — Clear-rate comparisons (Fisher's exact)
+## throws
+
+### Men
+  Nationals clear-rate (Wilson 95% CI; ordered by count clearing bar):
+
+### Women
+  Nationals clear-rate (Wilson 95% CI; ordered by count clearing bar):
+
+## distance — Clear-rate comparisons (Fisher's exact)
   Men 3000m Steeplechase vs 1500m (n=171): contingency [[6, 76], [0, 89]] | Fisher p=1.10e-02
   Men 5000m vs 1500m (n=437): contingency [[14, 35], [2, 386]] | Fisher p=8.01e-13
   Women 3000m Steeplechase vs 1500m (n=81): contingency [[0, 0], [0, 81]] | Fisher p=1.00e+00

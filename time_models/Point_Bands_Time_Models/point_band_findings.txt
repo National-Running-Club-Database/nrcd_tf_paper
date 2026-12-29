@@ -5,7 +5,7 @@ Question: Which WA point band produces the most accurate time models?
 
 Inclusion: ≥1 individual result (non-relay, non-steeple) in the band.
 Bands: width W with starts every 50 points (overlapping).
-Groups: Sprints and Distance only.
+Groups: sprints and distance only.
 
 Band width 100:
   Best band: 850-950  mean CV 2.412s (10 pairs, 184 athlete-seasons)
@@ -42,4 +42,9 @@ Across widths, most accurate bands:
 Lowest mean CV among width-winners: width 150 band 850-1000 at 2.412s (compare within width; pair sets differ).
 
 See point_band_report_width_*.txt for full leaderboards.
+
+Matched comparison used by the paper (same 18 outdoor pairs):
+  unbanded mean CV MedAE 4.642s → band [800, 1000) 2.838s.
+  The older 6.768s → 2.838s contrast used 24 unbanded pairs and 18 band pairs.
+  See matched_banding_comparison.txt.
 Source: analyze_point_bands_time_models.py

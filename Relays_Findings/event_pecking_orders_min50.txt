@@ -10,7 +10,7 @@ Pecking order ranks events by head-to-head wins; when pairwise results
 are cyclic or incomplete, Copeland score (total head-to-head wins)
 breaks ties.
 
-## Sprints
+## sprints
 
 ### Men — Individual
 (Individual events only)
@@ -117,7 +117,7 @@ Minimum sample size: 50+ athletes competed in both events.
   • 400m: 1
   • 200m: 0
 
-## Distance
+## distance
 
 ### Men — Individual
 (Individual events only)
@@ -256,50 +256,50 @@ Minimum sample size: 50+ athletes competed in both events.
   • 3000m Steeplechase vs. 4x100m: 12 athletes in both
   • 5000m vs. 4x100m: 11 athletes in both
 
-## Hurdles
+## hurdles
 
 ### Men — Individual
 (Individual events only)
 Minimum sample size: 50+ athletes competed in both events.
 
-**Pecking order:** 400m Hurdles → 110m Hurdles
+**Pecking order:** 400m hurdles → 110m hurdles
 
 **Pairwise wins (higher best-event count wins):**
-  • 400m Hurdles beats 110m Hurdles (57 vs. 12; 69 athletes in both)
+  • 400m hurdles beats 110m hurdles (57 vs. 12; 69 athletes in both)
 
 **Justification chain (each event beats all below it in the order):**
-  • 400m Hurdles: wins over 110m Hurdles
+  • 400m hurdles: wins over 110m hurdles
 
 **Copeland scores (number of other events beaten head-to-head):**
-  • 400m Hurdles: 1
-  • 110m Hurdles: 0
+  • 400m hurdles: 1
+  • 110m hurdles: 0
 
 ### Men — All Events
 (Individual + relay events)
 Minimum sample size: 50+ athletes competed in both events.
 
-**Pecking order:** 4x100m → 4x400m → 400m Hurdles → 110m Hurdles
+**Pecking order:** 4x100m → 4x400m → 400m hurdles → 110m hurdles
 
 **Pairwise wins (higher best-event count wins):**
-  • 400m Hurdles beats 110m Hurdles (57 vs. 12; 69 athletes in both)
-  • 4x100m beats 400m Hurdles (29 vs. 20; ties: 1; 50 athletes in both)
-  • 4x400m beats 400m Hurdles (45 vs. 36; 81 athletes in both)
+  • 400m hurdles beats 110m hurdles (57 vs. 12; 69 athletes in both)
+  • 4x100m beats 400m hurdles (29 vs. 20; ties: 1; 50 athletes in both)
+  • 4x400m beats 400m hurdles (45 vs. 36; 81 athletes in both)
   • 4x100m beats 4x400m (108 vs. 96; ties: 1; 205 athletes in both)
 
 **Justification chain (each event beats all below it in the order):**
-  • 4x100m: wins over 4x400m, 400m Hurdles
-  • 4x400m: wins over 400m Hurdles
-  • 400m Hurdles: wins over 110m Hurdles
+  • 4x100m: wins over 4x400m, 400m hurdles
+  • 4x400m: wins over 400m hurdles
+  • 400m hurdles: wins over 110m hurdles
 
 **Copeland scores (number of other events beaten head-to-head):**
   • 4x100m: 2
-  • 400m Hurdles: 1
+  • 400m hurdles: 1
   • 4x400m: 1
-  • 110m Hurdles: 0
+  • 110m hurdles: 0
 
 **Excluded pairings (fewer than 50 athletes in both):**
-  • 110m Hurdles vs. 4x100m: 39 athletes in both
-  • 110m Hurdles vs. 4x400m: 42 athletes in both
+  • 110m hurdles vs. 4x100m: 39 athletes in both
+  • 110m hurdles vs. 4x400m: 42 athletes in both
 
 ### Women — Individual
 (Individual events only)
@@ -308,7 +308,7 @@ Minimum sample size: 50+ athletes competed in both events.
 (no qualifying pairwise comparisons)
 
 **Excluded pairings (fewer than 50 athletes in both):**
-  • 100m Hurdles vs. 400m Hurdles: 44 athletes in both
+  • 100m hurdles vs. 400m hurdles: 44 athletes in both
 
 ### Women — All Events
 (Individual + relay events)
@@ -327,13 +327,13 @@ Minimum sample size: 50+ athletes competed in both events.
   • 4x400m: 0
 
 **Excluded pairings (fewer than 50 athletes in both):**
-  • 100m Hurdles vs. 400m Hurdles: 44 athletes in both
-  • 100m Hurdles vs. 4x100m: 46 athletes in both
-  • 100m Hurdles vs. 4x400m: 31 athletes in both
-  • 400m Hurdles vs. 4x100m: 30 athletes in both
-  • 400m Hurdles vs. 4x400m: 35 athletes in both
+  • 100m hurdles vs. 400m hurdles: 44 athletes in both
+  • 100m hurdles vs. 4x100m: 46 athletes in both
+  • 100m hurdles vs. 4x400m: 31 athletes in both
+  • 400m hurdles vs. 4x100m: 30 athletes in both
+  • 400m hurdles vs. 4x400m: 35 athletes in both
 
-## Jumps
+## jumps
 
 ### Men — Individual
 (Individual events only)
@@ -430,7 +430,7 @@ Minimum sample size: 50+ athletes competed in both events.
   • High Jump vs. 4x100m: 27 athletes in both
   • High Jump vs. 4x400m: 20 athletes in both
 
-## Throws
+## throws
 
 ### Men — Individual
 (Individual events only)

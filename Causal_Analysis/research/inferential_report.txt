@@ -40,16 +40,16 @@ Overall: n=1,089 season pairs (1,029 athlete x event-group units)
   Significant at alpha=0.05: True
 
 By gender x event group (n >= 10 season pairs):
-  Men    Sprints   n= 204 units= 179  median diff=  +0.0 [  +0.0,   +3.0]  p=0.00101  sig=True
-  Men    Distance  n= 365 units= 339  median diff= +16.0 [  +0.5,  +25.0]  p=5.15e-09  sig=True
-  Men    Hurdles   n=  56 units=  51  median diff=  +0.0 [ -11.5,  +32.0]  p=0.367  sig=False
-  Men    Jumps     n=  60 units=  70  median diff=  +0.0 [  +0.0,  +22.0]  p=0.326  sig=False
-  Men    Throws    n=  71 units=  76  median diff=  +0.0 [  -4.0,  +10.0]  p=0.679  sig=False
-  Women  Sprints   n=  91 units=  89  median diff= +14.0 [  +0.0,  +35.0]  p=4.21e-05  sig=True
-  Women  Distance  n= 126 units= 124  median diff= +28.5 [ +14.0,  +39.0]  p=5.24e-07  sig=True
-  Women  Hurdles   n=  37 units=  30  median diff= +14.0 [  +0.0,  +47.0]  p=0.00343  sig=True
-  Women  Jumps     n=  43 units=  39  median diff=  +0.0 [  -2.5,  +29.0]  p=0.0897  sig=False
-  Women  Throws    n=  36 units=  32  median diff= +11.5 [  +0.0,  +25.0]  p=0.00851  sig=True
+  Men    sprints   n= 204 units= 179  median diff=  +0.0 [  +0.0,   +3.0]  p=0.00101  sig=True
+  Men    distance  n= 365 units= 339  median diff= +16.0 [  +0.5,  +25.0]  p=5.15e-09  sig=True
+  Men    hurdles   n=  56 units=  51  median diff=  +0.0 [ -11.5,  +32.0]  p=0.367  sig=False
+  Men    jumps     n=  60 units=  70  median diff=  +0.0 [  +0.0,  +22.0]  p=0.326  sig=False
+  Men    throws    n=  71 units=  76  median diff=  +0.0 [  -4.0,  +10.0]  p=0.679  sig=False
+  Women  sprints   n=  91 units=  89  median diff= +14.0 [  +0.0,  +35.0]  p=4.21e-05  sig=True
+  Women  distance  n= 126 units= 124  median diff= +28.5 [ +14.0,  +39.0]  p=5.24e-07  sig=True
+  Women  hurdles   n=  37 units=  30  median diff= +14.0 [  +0.0,  +47.0]  p=0.00343  sig=True
+  Women  jumps     n=  43 units=  39  median diff=  +0.0 [  -2.5,  +29.0]  p=0.0897  sig=False
+  Women  throws    n=  36 units=  32  median diff= +11.5 [  +0.0,  +25.0]  p=0.00851  sig=True
 
 ## 2. Spearman correlation on within-athlete deltas (dose-response)
 ---------------------------------------------------------------------
@@ -61,32 +61,32 @@ Overall: n=1,459 season pairs (1,029 athlete x event-group units)
   p (two-sided) = 1.94e-22, significant at alpha=0.05: True
 
 By gender x event group (n >= 10 season pairs):
-  Men    Sprints   n= 253 units= 179  rho=+0.194 [+0.053, +0.339]  p=0.00196  sig=True
-  Men    Distance  n= 501 units= 339  rho=+0.279 [+0.183, +0.378]  p=2.07e-10  sig=True
-  Men    Hurdles   n=  77 units=  51  rho=-0.029 [-0.249, +0.197]  p=0.8  sig=False
-  Men    Jumps     n=  88 units=  70  rho=+0.017 [-0.204, +0.247]  p=0.878  sig=False
-  Men    Throws    n= 100 units=  76  rho=-0.102 [-0.318, +0.146]  p=0.312  sig=False
-  Women  Sprints   n= 119 units=  89  rho=+0.510 [+0.357, +0.644]  p=3.19e-09  sig=True
-  Women  Distance  n= 174 units= 124  rho=+0.486 [+0.345, +0.611]  p=1.11e-11  sig=True
-  Women  Hurdles   n=  44 units=  30  rho=+0.364 [+0.063, +0.626]  p=0.0152  sig=True
-  Women  Jumps     n=  55 units=  39  rho=+0.180 [-0.178, +0.510]  p=0.187  sig=False
-  Women  Throws    n=  48 units=  32  rho=+0.435 [+0.120, +0.712]  p=0.00201  sig=True
+  Men    sprints   n= 253 units= 179  rho=+0.194 [+0.053, +0.339]  p=0.00196  sig=True
+  Men    distance  n= 501 units= 339  rho=+0.279 [+0.183, +0.378]  p=2.07e-10  sig=True
+  Men    hurdles   n=  77 units=  51  rho=-0.029 [-0.249, +0.197]  p=0.8  sig=False
+  Men    jumps     n=  88 units=  70  rho=+0.017 [-0.204, +0.247]  p=0.878  sig=False
+  Men    throws    n= 100 units=  76  rho=-0.102 [-0.318, +0.146]  p=0.312  sig=False
+  Women  sprints   n= 119 units=  89  rho=+0.510 [+0.357, +0.644]  p=3.19e-09  sig=True
+  Women  distance  n= 174 units= 124  rho=+0.486 [+0.345, +0.611]  p=1.11e-11  sig=True
+  Women  hurdles   n=  44 units=  30  rho=+0.364 [+0.063, +0.626]  p=0.0152  sig=True
+  Women  jumps     n=  55 units=  39  rho=+0.180 [-0.178, +0.510]  p=0.187  sig=False
+  Women  throws    n=  48 units=  32  rho=+0.435 [+0.120, +0.712]  p=0.00201  sig=True
 
 ## 3. FE regression coefficients recap (from analyze_causal_competition_volume.py)
 --------------------------------------------------------------------------------------
 beta(result_count): WA points of seasonal jump per +1 result, holding athlete FE,
 opening WA, and season constant. 95% CI is the cluster bootstrap from Model D.
 
-  Men    Sprints   beta= +7.71  [ +4.04, +11.31]  n=395  units=179   CI excludes 0
-  Men    Distance  beta=+12.15  [ +8.71, +16.27]  n=759  units=339   CI excludes 0
-  Men    Hurdles   beta= +4.43  [ -7.47, +15.03]  n=115  units=51    CI includes 0
-  Men    Jumps     beta= -0.52  [ -8.41,  +6.26]  n=149  units=70    CI includes 0
-  Men    Throws    beta= +0.59  [ -5.07,  +5.13]  n=164  units=76    CI includes 0
-  Women  Sprints   beta= +9.42  [ +6.11, +13.71]  n=193  units=89    CI excludes 0
-  Women  Distance  beta=+16.96  [+11.62, +22.09]  n=273  units=124   CI excludes 0
-  Women  Hurdles   beta=+22.02  [ +9.38, +35.00]  n=67   units=30    CI excludes 0
-  Women  Jumps     beta= +7.29  [ +2.03, +13.75]  n=86   units=39    CI excludes 0
-  Women  Throws    beta= +6.80  [ -2.75, +19.57]  n=72   units=32    CI includes 0
+  Men    sprints   beta= +7.71  [ +4.04, +11.31]  n=395  units=179   CI excludes 0
+  Men    distance  beta=+12.15  [ +8.71, +16.27]  n=759  units=339   CI excludes 0
+  Men    hurdles   beta= +4.43  [ -7.47, +15.03]  n=115  units=51    CI includes 0
+  Men    jumps     beta= -0.52  [ -8.41,  +6.26]  n=149  units=70    CI includes 0
+  Men    throws    beta= +0.59  [ -5.07,  +5.13]  n=164  units=76    CI includes 0
+  Women  sprints   beta= +9.42  [ +6.11, +13.71]  n=193  units=89    CI excludes 0
+  Women  distance  beta=+16.96  [+11.62, +22.09]  n=273  units=124   CI excludes 0
+  Women  hurdles   beta=+22.02  [ +9.38, +35.00]  n=67   units=30    CI excludes 0
+  Women  jumps     beta= +7.29  [ +2.03, +13.75]  n=86   units=39    CI excludes 0
+  Women  throws    beta= +6.80  [ -2.75, +19.57]  n=72   units=32    CI includes 0
 
 ## 4. Within-season dose-response — cluster-bootstrap 95% CI
 ----------------------------------------------------------------
@@ -94,16 +94,16 @@ Mean cumulative WA-point jump from first-day mark by chronological meet index,
 with a 95% CI from resampling athlete x season x event-group panel units.
 See dose_response_bootstrap_ci.csv and plots/dose_response_*.png.
 
-  Men    Sprints   meet  1 -> 13:    0.0 [   0.0,    0.0] ->   50.4 [  24.1,   80.2] WA points
-  Men    Distance  meet  1 ->  9:    0.0 [   0.0,    0.0] ->   83.6 [  60.8,  108.1] WA points
-  Men    Hurdles   meet  1 ->  7:    0.0 [   0.0,    0.0] ->   99.6 [  63.8,  138.6] WA points
-  Men    Jumps     meet  1 ->  8:    0.0 [   0.0,    0.0] ->   44.7 [  17.9,   76.0] WA points
-  Men    Throws    meet  1 ->  9:    0.0 [   0.0,    0.0] ->   21.6 [  10.9,   32.5] WA points
-  Women  Sprints   meet  1 -> 11:    0.0 [   0.0,    0.0] ->   64.8 [  32.8,   92.7] WA points
-  Women  Distance  meet  1 ->  9:    0.0 [   0.0,    0.0] ->  143.1 [  83.0,  219.9] WA points
-  Women  Hurdles   meet  1 ->  6:    0.0 [   0.0,    0.0] ->   90.8 [  62.5,  124.9] WA points
-  Women  Jumps     meet  1 ->  8:    0.0 [   0.0,    0.0] ->   36.7 [  22.0,   53.1] WA points
-  Women  Throws    meet  1 ->  8:    0.0 [   0.0,    0.0] ->   28.1 [  15.4,   45.9] WA points
+  Men    sprints   meet  1 -> 13:    0.0 [   0.0,    0.0] ->   50.4 [  24.1,   80.2] WA points
+  Men    distance  meet  1 ->  9:    0.0 [   0.0,    0.0] ->   83.6 [  60.8,  108.1] WA points
+  Men    hurdles   meet  1 ->  7:    0.0 [   0.0,    0.0] ->   99.6 [  63.8,  138.6] WA points
+  Men    jumps     meet  1 ->  8:    0.0 [   0.0,    0.0] ->   44.7 [  17.9,   76.0] WA points
+  Men    throws    meet  1 ->  9:    0.0 [   0.0,    0.0] ->   21.6 [  10.9,   32.5] WA points
+  Women  sprints   meet  1 -> 11:    0.0 [   0.0,    0.0] ->   64.8 [  32.8,   92.7] WA points
+  Women  distance  meet  1 ->  9:    0.0 [   0.0,    0.0] ->  143.1 [  83.0,  219.9] WA points
+  Women  hurdles   meet  1 ->  6:    0.0 [   0.0,    0.0] ->   90.8 [  62.5,  124.9] WA points
+  Women  jumps     meet  1 ->  8:    0.0 [   0.0,    0.0] ->   36.7 [  22.0,   53.1] WA points
+  Women  throws    meet  1 ->  8:    0.0 [   0.0,    0.0] ->   28.1 [  15.4,   45.9] WA points
 
 ## Bottom line
 --------------

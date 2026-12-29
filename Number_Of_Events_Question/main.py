@@ -5,7 +5,7 @@ Usage:
   python main.py point_jump      # point jump vs. competition volume (chains research_stats.py)
   python main.py best_event      # best-event (season-peak) timing
   python main.py research        # re-run only the inferential-stats layer (research/)
-  python main.py relay_volume    # avg relays by race-count bin → Including_Relays_Plots/
+  python main.py relay_volume    # avg relays by race-count bin → including_relays_plots/
   python main.py all
 """
 

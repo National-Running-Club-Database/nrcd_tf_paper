@@ -3,8 +3,8 @@
 Only builds models if including steeplechase adds athlete-seasons to the WA bands
 750–950, 800–1000, and/or 850–1050 (vs the prior no-steeple point-band definition).
 
-Distance data: new_steeplechase_data/Distance_Relays_Findings (corrected steeple WA).
-Sprints: relays_findings/Sprinters_Relays_Findings.
+Distance data: new_steeplechase_data/distance_relays_findings (corrected steeple WA).
+Sprints: relays_findings/sprinters_relays_findings.
 """
 
 from __future__ import annotations
@@ -24,16 +24,16 @@ STEEPLE_ROOT = Path(__file__).resolve().parents[1]
 OUTPUT_ROOT = Path(__file__).resolve().parent
 TIME_MODELS = PROJECT_ROOT / "time_models"
 RELAYS = PROJECT_ROOT / "relays_findings"
-BAND_FI = TIME_MODELS / "Point_Bands_Time_Models" / "Feature_Importance_Point_Band_Time_Models"
+BAND_FI = TIME_MODELS / "point_bands_time_models" / "feature_importance_point_band_time_models"
 MODEL_SEARCH = TIME_MODELS / "model_search"
 SPEC_ROOT = TIME_MODELS / "specialized_time_models"
-DIST_DATA = STEEPLE_ROOT / "Distance_Relays_Findings"
+DIST_DATA = STEEPLE_ROOT / "distance_relays_findings"
 
 sys.path.insert(0, str(RELAYS))
 sys.path.insert(0, str(TIME_MODELS))
 sys.path.insert(0, str(MODEL_SEARCH))
 sys.path.insert(0, str(SPEC_ROOT))
-sys.path.insert(0, str(TIME_MODELS / "Point_Bands_Time_Models"))
+sys.path.insert(0, str(TIME_MODELS / "point_bands_time_models"))
 sys.path.insert(0, str(BAND_FI))
 
 from relay_rq1_data import (  # noqa: E402
@@ -118,7 +118,7 @@ def load_season_rows(event_group: str, gender: str, year: str) -> list[dict]:
             return []
         with open(path, newline="") as f:
             return list(csv.DictReader(f))
-    return season_rows("Sprinters_Relays_Findings", "Sprinters", gender, year)
+    return season_rows("sprinters_relays_findings", "Sprinters", gender, year)
 
 
 def load_profiles(
@@ -413,7 +413,7 @@ def write_band_formulas(
                 lines.append("")
 
     lines.append(
-        "Source: new_steeplechase_data/Feature_Importance_Point_Band_Time_Models/"
+        "Source: new_steeplechase_data/feature_importance_point_band_time_models/"
         "analyze_feature_importance_with_steeple.py"
     )
     (

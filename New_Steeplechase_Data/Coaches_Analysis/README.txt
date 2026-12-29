@@ -1,11 +1,11 @@
-coaches_analysis — Rerun with Corrected Steeplechase / Distance Data
+coaches_analysis — Rerun with Corrected Steeplechase / distance Data
 ====================================================================
 
 This folder mirrors coaches_analysis/ using:
 
-  • Distance + 3000m Steeplechase: new_steeplechase_data RQ1B/RQ1C
+  • distance + 3000m Steeplechase: new_steeplechase_data RQ1B/RQ1C
     (corrected World Athletics points)
-  • Sprints, Hurdles, Jumps, Throws: relays_findings RQ1B/RQ1C
+  • sprints, hurdles, jumps, throws: relays_findings RQ1B/RQ1C
     (unchanged from the original coaches reports)
 
 All five event groups are included in each report, same structure as

@@ -1,6 +1,6 @@
 """Inferential layer for time_models feature-importance / point-band CV tables.
 
-Reads existing CSVs under Point_Bands_Time_Models/Feature_Importance_* — does not
+Reads existing CSVs under point_bands_time_models/feature_importance_point_band_time_models — does not
 re-fit models. Produces bootstrap CIs, sign/Wilcoxon tests on strategy gains,
 and research figures under research/plots/.
 """
@@ -23,8 +23,8 @@ from scipy import stats
 ROOT = Path(__file__).resolve().parent
 FI_DIR = (
     ROOT
-    / "Point_Bands_Time_Models"
-    / "Feature_Importance_Point_Band_Time_Models"
+    / "point_bands_time_models"
+    / "feature_importance_point_band_time_models"
 )
 OUT = ROOT / "research"
 PLOT_DIR = OUT / "plots"
@@ -237,11 +237,14 @@ def plot_pair_deltas(pair: pd.DataFrame, path: Path) -> None:
 
 def write_report(tests: pd.DataFrame, wins: pd.DataFrame, pair: pd.DataFrame, path: Path) -> None:
     lines = [
-        "time_models — Inferential Statistics Report (Feature Importance CV)",
-        "===================================================================",
+        "time_models — Inferential Statistics Report (Non-circular Feature Routing)",
+        "===========================================================================",
         "",
-        "Source: Point_Bands_Time_Models/Feature_Importance_Point_Band_Time_Models/",
-        "        pair_strategy_cv_by_band.csv (5-fold CV median |error|, seconds).",
+        "Source: point_bands_time_models/feature_importance_point_band_time_models/",
+        "        pair_strategy_cv_noncircular_by_band.csv (5-fold CV median |error|, seconds).",
+        "Eligibility: indoor multi-event profile preferred; else outdoor marks excluding",
+        "the prediction target; else pooled. pair_wa_gap_50 / from_stronger_wa require",
+        "both endpoints indoors. Circular catalogs are archived and are not the source.",
         "Tests: Wilcoxon signed-rank on Δ = cv_pooled − cv_best (H1: Δ > 0);",
         "       exact binomial on beat-rate vs 50%; bootstrap 95% CI (B=2000, seed=2026).",
         "Note: CV MedAE values are already cross-validated point estimates; bootstrap here",
@@ -285,9 +288,12 @@ def run_research_stats() -> dict[str, Path]:
     OUT.mkdir(parents=True, exist_ok=True)
     PLOT_DIR.mkdir(parents=True, exist_ok=True)
 
-    pair_path = FI_DIR / "pair_strategy_cv_by_band.csv"
+    pair_path = FI_DIR / "pair_strategy_cv_noncircular_by_band.csv"
     if not pair_path.is_file():
-        raise SystemExit(f"Missing {pair_path}")
+        raise SystemExit(
+            f"Missing {pair_path}. Current inference uses non-circular routing; "
+            "the circular table is archived under archive_circular_routing/."
+        )
 
     pair = pd.read_csv(pair_path)
     tests = strategy_gain_tests(pair)

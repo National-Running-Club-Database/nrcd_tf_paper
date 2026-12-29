@@ -5,12 +5,12 @@ Sports / coaching: World Athletics Points + VDOT
 Athletes with season bests in ≥2 events in a discipline; best event = max score.
 Field events omitted for Purdy/VDOT (undefined).
 
-Distance data: new_steeplechase_data/Distance_Relays_Findings
-  (corrected steeplechase WA; supersedes non_relays Distance_Events_Counting).
+distance data: new_steeplechase_data/distance_relays_findings
+  (corrected steeplechase WA; supersedes non_relays distance_events_counting).
 Other disciplines: non_relays_findings/*_Events_Counting.
 
 ## Men
-### Sprints
+### sprints
   [sports] wa (n=644 multi-event athletes)
     200m: 252 (39.1%)
     100m: 244 (37.9%)
@@ -38,7 +38,7 @@ Other disciplines: non_relays_findings/*_Events_Counting.
   Agreement vdot vs mercier: 247/639 (38.7%)
   Agreement purdy vs mercier: 528/639 (82.6%)
 
-### Distance
+### distance
   [sports] wa (n=952 multi-event athletes)
     1500m: 447 (47.0%)
     800m: 255 (26.8%)
@@ -70,22 +70,22 @@ Other disciplines: non_relays_findings/*_Events_Counting.
   Agreement vdot vs mercier: 675/945 (71.4%)
   Agreement purdy vs mercier: 716/945 (75.8%)
 
-### Hurdles
+### hurdles
   [sports] wa (n=69 multi-event athletes)
-    400m Hurdles: 57 (82.6%)
-    110m Hurdles: 12 (17.4%)
+    400m hurdles: 57 (82.6%)
+    110m hurdles: 12 (17.4%)
 
   [sports] vdot (n=71 multi-event athletes)
-    400m Hurdles: 62 (87.3%)
-    110m Hurdles: 9 (12.7%)
+    400m hurdles: 62 (87.3%)
+    110m hurdles: 9 (12.7%)
 
   [scientific] purdy (n=53 multi-event athletes)
-    400m Hurdles: 51 (96.2%)
-    110m Hurdles: 2 (3.8%)
+    400m hurdles: 51 (96.2%)
+    110m hurdles: 2 (3.8%)
 
   [scientific] mercier (n=69 multi-event athletes)
-    400m Hurdles: 55 (79.7%)
-    110m Hurdles: 14 (20.3%)
+    400m hurdles: 55 (79.7%)
+    110m hurdles: 14 (20.3%)
 
   Agreement wa vs vdot: 66/69 (95.7%)
   Agreement wa vs purdy: 43/53 (81.1%)
@@ -94,7 +94,7 @@ Other disciplines: non_relays_findings/*_Events_Counting.
   Agreement vdot vs mercier: 64/69 (92.8%)
   Agreement purdy vs mercier: 41/53 (77.4%)
 
-### Jumps
+### jumps
   [sports] wa (n=106 multi-event athletes)
     Long Jump: 52 (49.1%)
     Triple Jump: 33 (31.1%)
@@ -107,7 +107,7 @@ Other disciplines: non_relays_findings/*_Events_Counting.
 
   Agreement wa vs mercier: 89/100 (89.0%)
 
-### Throws
+### throws
   [sports] wa (n=120 multi-event athletes)
     Shot Put: 71 (59.2%)
     Discus: 39 (32.5%)
@@ -123,7 +123,7 @@ Other disciplines: non_relays_findings/*_Events_Counting.
   Agreement wa vs mercier: 112/116 (96.6%)
 
 ## Women
-### Sprints
+### sprints
   [sports] wa (n=290 multi-event athletes)
     100m: 167 (57.6%)
     400m: 84 (29.0%)
@@ -151,7 +151,7 @@ Other disciplines: non_relays_findings/*_Events_Counting.
   Agreement vdot vs mercier: 82/288 (28.5%)
   Agreement purdy vs mercier: 197/286 (68.9%)
 
-### Distance
+### distance
   [sports] wa (n=424 multi-event athletes)
     1500m: 189 (44.6%)
     5000m: 96 (22.6%)
@@ -182,21 +182,21 @@ Other disciplines: non_relays_findings/*_Events_Counting.
   Agreement vdot vs mercier: 192/424 (45.3%)
   Agreement purdy vs mercier: 294/423 (69.5%)
 
-### Hurdles
+### hurdles
   [sports] wa (n=44 multi-event athletes)
-    400m Hurdles: 34 (77.3%)
-    100m Hurdles: 10 (22.7%)
+    400m hurdles: 34 (77.3%)
+    100m hurdles: 10 (22.7%)
 
   [sports] vdot (n=44 multi-event athletes)
-    400m Hurdles: 23 (52.3%)
-    100m Hurdles: 21 (47.7%)
+    400m hurdles: 23 (52.3%)
+    100m hurdles: 21 (47.7%)
 
   [scientific] purdy (n=16 multi-event athletes)
-    400m Hurdles: 16 (100.0%)
+    400m hurdles: 16 (100.0%)
 
   [scientific] mercier (n=44 multi-event athletes)
-    400m Hurdles: 37 (84.1%)
-    100m Hurdles: 7 (15.9%)
+    400m hurdles: 37 (84.1%)
+    100m hurdles: 7 (15.9%)
 
   Agreement wa vs vdot: 33/44 (75.0%)
   Agreement wa vs purdy: 12/16 (75.0%)
@@ -205,7 +205,7 @@ Other disciplines: non_relays_findings/*_Events_Counting.
   Agreement vdot vs mercier: 30/44 (68.2%)
   Agreement purdy vs mercier: 12/16 (75.0%)
 
-### Jumps
+### jumps
   [sports] wa (n=73 multi-event athletes)
     Long Jump: 31 (42.5%)
     Triple Jump: 27 (37.0%)
@@ -218,7 +218,7 @@ Other disciplines: non_relays_findings/*_Events_Counting.
 
   Agreement wa vs mercier: 55/73 (75.3%)
 
-### Throws
+### throws
   [sports] wa (n=77 multi-event athletes)
     Shot Put: 59 (76.6%)
     Discus: 15 (19.5%)

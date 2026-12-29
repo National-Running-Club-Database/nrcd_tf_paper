@@ -374,7 +374,7 @@ def main() -> None:
     write_csv(OUTPUT_ROOT / "doubling_wa_buffer_summary.csv", summary_rows)
     write_csv(OUTPUT_ROOT / "doubling_wa_buffer_athlete_deltas.csv", detail_rows)
 
-    # Primary recommendations from all_seasons Sprints/Distance
+    # Primary recommendations from all_seasons Sprints/distance
     sprint = next(
         (
             r

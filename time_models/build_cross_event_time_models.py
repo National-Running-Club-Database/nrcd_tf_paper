@@ -40,8 +40,8 @@ DISTANCE_EVENTS = {
 }
 
 GROUP_CONFIG = {
-    "Sprints": ("Sprinters_Relays_Findings", "Sprinters", SPRINT_EVENTS),
-    "Distance": ("Distance_Relays_Findings", "Distance", DISTANCE_EVENTS),
+    "Sprints": ("sprinters_relays_findings", "Sprinters", SPRINT_EVENTS),
+    "Distance": ("distance_relays_findings", "Distance", DISTANCE_EVENTS),
 }
 
 

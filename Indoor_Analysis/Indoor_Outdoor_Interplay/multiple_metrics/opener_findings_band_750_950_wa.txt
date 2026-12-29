@@ -1,6 +1,6 @@
 Indoor vs Outdoor Season-Opener World Athletics Scores (outdoor opener WA in [750, 950))
 Metric: World Athletics Points [sports]
-(Copied from parent Indoor_Outdoor_Interplay/; not regenerated.)
+(Copied from parent indoor_outdoor_interplay/; not regenerated.)
 ========================================================================================
 
 Question:
@@ -104,4 +104,4 @@ Caveats
   • This file restricts to outdoor opener WA ∈ [750, 950); indoor opener
     WA is unrestricted (may fall outside the band).
 
-Source: indoor_analysis/Indoor_Outdoor_Interplay/analyze_indoor_outdoor_opener_wa.py
+Source: indoor_analysis/indoor_outdoor_interplay/analyze_indoor_outdoor_opener_wa.py

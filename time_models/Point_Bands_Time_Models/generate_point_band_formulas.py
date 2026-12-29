@@ -56,6 +56,13 @@ TARGET_BANDS = (
     (750, 950),
 )
 
+# Band membership is "any event in band", which flattens men's 800↔1500 slopes.
+# The feedback-revised paper omits those closed forms and uses the full-population line.
+OMITTED_FLAT_BAND_PAIRS = {
+    (800, 1000, "Men", "Distance", "800m", "1500m"),
+    (800, 1000, "Men", "Distance", "1500m", "800m"),
+}
+
 PRED = {
     "linear_ols": (fit_linear, pred_linear),
     "log_linear": (fit_log_linear, pred_log_linear),
@@ -212,6 +219,9 @@ def write_band_formulas(
         "  • Relays and 3000m Steeplechase excluded. Sprints and Distance only.",
         f"  • Minimum n = {MIN_PAIR_N} athlete-season pairs required to report a model.",
         f"  • CV settings: seed={CV_SEED}, folds={CV_FOLDS}.",
+        "  • Men's 800m↔1500m band [800, 1000) fits are omitted: band membership",
+        "    flattens those slopes. Use the full-population line",
+        "    1500m = 27.594 + 1.856 × 800m (cross_event_time_models_report.txt).",
         "",
         "Use:",
         f"  • Apply when the athlete has at least one season result in WA band {label}.",
@@ -247,10 +257,15 @@ def write_band_formulas(
                 lines.append("")
                 continue
             bests = bests_by_gg[(gender, group)]
+            omitted_here = []
             for row in sorted(
                 section_rows, key=lambda r: (r["from_event"], r["to_event"])
             ):
                 from_ev, to_ev = row["from_event"], row["to_event"]
+                if (lo, hi, gender, group, from_ev, to_ev) in OMITTED_FLAT_BAND_PAIRS:
+                    omitted_here.append(f"{from_ev} -> {to_ev}")
+                    reported_keys.add((gender, group, from_ev, to_ev))
+                    continue
                 reported_keys.add((gender, group, from_ev, to_ev))
                 stats = pair_detail(bests, from_ev, to_ev, row)
                 summary_rows.append((gender, group, from_ev, to_ev, stats))
@@ -279,6 +294,16 @@ def write_band_formulas(
                     f"{to_ev} {stats['to_med']:.2f}s"
                 )
                 lines.append("")
+            if omitted_here:
+                lines.extend(
+                    [
+                        "Omitted usable band formulas (flat slopes from any-event band membership):",
+                        "  " + ", ".join(omitted_here),
+                        "  Use full-population 1500m = 27.594 + 1.856 × 800m",
+                        "  (and the reverse full-population 800m line) instead.",
+                        "",
+                    ]
+                )
 
     for group in ("Sprints", "Distance"):
         for gender in ("Men", "Women"):
@@ -323,7 +348,7 @@ def write_band_formulas(
             "    time_models_5_races_formulas.txt (5 races), and",
             "    cross_event_time_models_report.txt (full sample).",
             "",
-            "Source: Point_Bands_Time_Models/generate_point_band_formulas.py",
+            "Source: point_bands_time_models/generate_point_band_formulas.py",
         ]
     )
     path.write_text("\n".join(lines).rstrip() + "\n")

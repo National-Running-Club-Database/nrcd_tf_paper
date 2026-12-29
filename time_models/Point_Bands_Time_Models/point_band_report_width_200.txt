@@ -6,7 +6,7 @@ time models when band width = 200 points?
 
 Method:
   • Data: outdoor CSVs 2024–2026, results on/after March 1.
-  • Events: Sprints (100/200/400) and Distance (800/1500/5000) only.
+  • Events: sprints (100/200/400) and distance (800/1500/5000) only.
   • Excludes relay results and 3000m Steeplechase.
   • Inclusion: athlete-season enters a band if ≥1 individual result has
     WA points in [lo, lo+200).
@@ -50,16 +50,16 @@ Most accurate band
 
 Pair results — band 850-1050
 ----------------------------------------
-  Men Distance 1500m->5000m n=27  log_linear  CV=16.548s
-  Men Distance 1500m->800m n=44  log_linear  CV=1.552s
-  Men Distance 5000m->1500m n=27  quadratic  CV=1.859s
-  Men Distance 800m->1500m n=44  knn_median  CV=2.465s
-  Men Sprints 100m->200m n=70  knn_median  CV=0.207s
-  Men Sprints 200m->100m n=70  knn_median  CV=0.100s
-  Men Sprints 200m->400m n=28  robust_trimmed_linear  CV=0.550s
-  Men Sprints 400m->200m n=28  knn_median  CV=0.275s
-  Women Sprints 100m->200m n=25  binned_ratio  CV=0.412s
-  Women Sprints 200m->100m n=25  binned_ratio  CV=0.147s
+  Men distance 1500m->5000m n=27  log_linear  CV=16.548s
+  Men distance 1500m->800m n=44  log_linear  CV=1.552s
+  Men distance 5000m->1500m n=27  quadratic  CV=1.859s
+  Men distance 800m->1500m n=44  knn_median  CV=2.465s
+  Men sprints 100m->200m n=70  knn_median  CV=0.207s
+  Men sprints 200m->100m n=70  knn_median  CV=0.100s
+  Men sprints 200m->400m n=28  robust_trimmed_linear  CV=0.550s
+  Men sprints 400m->200m n=28  knn_median  CV=0.275s
+  Women sprints 100m->200m n=25  binned_ratio  CV=0.412s
+  Women sprints 200m->100m n=25  binned_ratio  CV=0.147s
 
 Top 3 bands by mean best CV
 ---------------------------
@@ -73,4 +73,4 @@ Caveats:
   • Mean CV across unequal pair sets favors bands that retain easy pairs;
     prefer bands with ≥4 pairs and stable coverage.
 
-Source: Point_Bands_Time_Models/analyze_point_bands_time_models.py (width=200)
+Source: point_bands_time_models/analyze_point_bands_time_models.py (width=200)

@@ -2,13 +2,13 @@
 
 Replicates the analysis in first_event_recommendations_band_750_950.txt for
 VDOT, Gardner–Purdy, and Mercier. World Athletics artifacts are copied from the
-parent Indoor_Outdoor_Interplay folder (not regenerated).
+parent indoor_outdoor_interplay folder (not regenerated).
 
 Inclusion (all metrics): same athlete-years as the WA report — outdoor first-event
 WA ∈ [750, 950), dual indoor+outdoor season. First-event pick for ranking under
 metric M = highest M score on the chronologically earliest meet date.
 
-Outputs → Indoor_Outdoor_Interplay/multiple_metrics/
+Outputs → indoor_outdoor_interplay/multiple_metrics/
 """
 
 from __future__ import annotations
@@ -29,7 +29,7 @@ from scoring.columns import metric_framing, points_col
 from scoring.marks import is_field_event
 
 INDOOR_ROOT = PROJECT_ROOT / "indoor_analysis"
-PARENT = INDOOR_ROOT / "Indoor_Outdoor_Interplay"
+PARENT = INDOOR_ROOT / "indoor_outdoor_interplay"
 OUT_DIR = PARENT / "multiple_metrics"
 
 SEASONS = ("2024", "2025", "2026")
@@ -203,7 +203,7 @@ def iter_indoor_paths(year: str) -> list[tuple[Path, str, str]]:
     for folder in sorted(INDOOR_ROOT.iterdir()):
         if not folder.is_dir() or not folder.name.startswith("Indoor_"):
             continue
-        if folder.name == "Indoor_Outdoor_Interplay":
+        if folder.name == "indoor_outdoor_interplay":
             continue
         group = folder.name.replace("Indoor_", "")
         for gender in ("Men", "Women"):
@@ -215,12 +215,12 @@ def iter_indoor_paths(year: str) -> list[tuple[Path, str, str]]:
 
 def iter_outdoor_paths(year: str) -> list[tuple[Path, str, str]]:
     sources = [
-        (PROJECT_ROOT / "relays_findings" / "Sprinters_Relays_Findings", "Sprinters", "Sprints"),
-        (PROJECT_ROOT / "relays_findings" / "Hurdles_Relays_Findings", "Hurdles", "Hurdles"),
-        (PROJECT_ROOT / "relays_findings" / "Jumps_Relays_Findings", "Jumps", "Jumps"),
-        (PROJECT_ROOT / "relays_findings" / "Throws_Relays_Findings", "Throws", "Throws"),
+        (PROJECT_ROOT / "relays_findings" / "sprinters_relays_findings", "Sprinters", "Sprints"),
+        (PROJECT_ROOT / "relays_findings" / "hurdles_relays_findings", "Hurdles", "Hurdles"),
+        (PROJECT_ROOT / "relays_findings" / "jumps_relays_findings", "Jumps", "Jumps"),
+        (PROJECT_ROOT / "relays_findings" / "throws_relays_findings", "Throws", "Throws"),
         (
-            PROJECT_ROOT / "new_steeplechase_data" / "Distance_Relays_Findings",
+            PROJECT_ROOT / "new_steeplechase_data" / "distance_relays_findings",
             "Distance",
             "Distance",
         ),
@@ -592,7 +592,7 @@ def copy_wa_artifacts() -> None:
         # After title + underline, insert metric note
         out_lines = [lines[0], "Metric: World Athletics Points [sports]", lines[1]]
         out_lines.append(
-            "(Copied from parent Indoor_Outdoor_Interplay/; not regenerated.)"
+            "(Copied from parent indoor_outdoor_interplay/; not regenerated.)"
         )
         out_lines.extend(lines[2:])
         text = "\n".join(out_lines) + "\n"
@@ -651,7 +651,7 @@ def write_index() -> None:
         "  first_event_band_750_950_detail_{wa,vdot,purdy,mercier}.csv",
         "",
         "Regenerate non-WA metrics:",
-        "  python indoor_analysis/Indoor_Outdoor_Interplay/analyze_first_event_multi_metric.py",
+        "  python indoor_analysis/indoor_outdoor_interplay/analyze_first_event_multi_metric.py",
         "",
     ]
     (OUT_DIR / "README.txt").write_text("\n".join(lines), encoding="utf-8")

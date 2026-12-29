@@ -3,7 +3,7 @@ Doubling WA Buffer for Time-Model Predictions
 
 Question: If a time-model prediction is for an event that will be the
 athlete's 2nd (or later) race of the day, what World Athletics point
-buffer should we apply? Does it differ for Sprints vs Distance?
+buffer should we apply? Does it differ for sprints vs distance?
 
 Why a buffer is needed:
   Feature-important / point-band time models predict season-PB-like
@@ -21,52 +21,52 @@ Method / caveat:
 
 Primary evidence (all athlete-seasons with both solo and same-day double days)
 ------------------------------------------------------------------------------
-  Sprints    n=122   median Δ=  -8.2 WA  mean Δ=  +0.3  % lower at doubles=54.1%  → typical buffer −8, conservative −57
-  Distance   n=124   median Δ= -33.5 WA  mean Δ= -28.9  % lower at doubles=63.7%  → typical buffer −34, conservative −74
+  sprints    n=122   median Δ=  -8.2 WA  mean Δ=  +0.3  % lower at doubles=54.1%  → typical buffer −8, conservative −57
+  distance   n=124   median Δ= -33.5 WA  mean Δ= -28.9  % lower at doubles=63.7%  → typical buffer −34, conservative −74
   All        n=246   median Δ= -18.6 WA  mean Δ= -14.4  % lower at doubles=58.9%  → typical buffer −19, conservative −64
 
 By gender (all seasons):
-  Men Sprints: n=85 median Δ=-6.0 → buffer −6 (conservative −63)
-  Men Distance: n=92 median Δ=-32.0 → buffer −32 (conservative −81)
-  Women Sprints: n=37 median Δ=-13.8 → buffer −14 (conservative −54)
-  Women Distance: n=32 median Δ=-36.1 → buffer −36 (conservative −54)
+  Men sprints: n=85 median Δ=-6.0 → buffer −6 (conservative −63)
+  Men distance: n=92 median Δ=-32.0 → buffer −32 (conservative −81)
+  Women sprints: n=37 median Δ=-13.8 → buffer −14 (conservative −54)
+  Women distance: n=32 median Δ=-36.1 → buffer −36 (conservative −54)
 
 High-WA band appendix (aligned with point-band time models)
 -------------------------------------------------------
   Band 750-950:
-    Sprints: n=48 median Δ=+0.0 → buffer −0 (conservative −40)
-    Distance: n=30 median Δ=-63.2 → buffer −63 (conservative −112)
+    sprints: n=48 median Δ=+0.0 → buffer −0 (conservative −40)
+    distance: n=30 median Δ=-63.2 → buffer −63 (conservative −112)
   Band 800-1000:
-    Sprints: n=33 median Δ=-10.5 → buffer −10 (conservative −48)
-    Distance: n=21 median Δ=-101.0 → buffer −101 (conservative −121)
+    sprints: n=33 median Δ=-10.5 → buffer −10 (conservative −48)
+    distance: n=21 median Δ=-101.0 → buffer −101 (conservative −121)
   Band 850-1050:
-    Sprints: n=20 median Δ=-22.3 → buffer −22 (conservative −49)
-    Distance: n=12 median Δ=-110.4 → buffer −110 (conservative −158)
+    sprints: n=20 median Δ=-22.3 → buffer −22 (conservative −49)
+    distance: n=12 median Δ=-110.4 → buffer −110 (conservative −158)
 
 Recommended WA buffers (apply AFTER converting model-predicted time to WA
 in the TARGET event, then convert buffered WA back to a time if needed):
 
-  Sprints (100 / 200 / 400):
+  sprints (100 / 200 / 400):
     Typical buffer:      −8 WA points
     Conservative buffer: −57 WA points (~75th percentile drop)
     Evidence: n=122 athlete-seasons with both same-day doubles and solo days; 54.1% score lower WA at doubles; median Δ (double−solo) = -8.25 WA.
 
-  Distance (800 / 1500 / 5000):
+  distance (800 / 1500 / 5000):
     Typical buffer:      −34 WA points
     Conservative buffer: −74 WA points (~75th percentile drop)
     Evidence: n=124 athlete-seasons; 63.7% score lower WA at doubles; median Δ (double−solo) = -33.5 WA.
 
-  Difference: Distance shows a larger typical doubling cost (sprints −8 vs distance −34 WA).
+  Difference: distance shows a larger typical doubling cost (sprints −8 vs distance −34 WA).
 
 Opinion — buffers to use with feature-important band time models
 ----------------------------------------------------------------
   When the predicted event is known to be 2nd+ of the day:
-    • Sprints: subtract about 10 WA points from the
+    • sprints: subtract about 10 WA points from the
       model-implied target WA (conservative: ~55).
-    • Distance: subtract about 35 WA points
+    • distance: subtract about 35 WA points
       (conservative: ~75).
 
-  Yes — use separate buffers for Sprints and Distance; do not use one
+  Yes — use separate buffers for sprints and distance; do not use one
   global number if both groups matter.
 
   High-WA bands (750–1050): sprint costs stay near the ~10-point typical

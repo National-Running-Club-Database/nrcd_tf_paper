@@ -12,11 +12,11 @@ source of truth.
 
 | Subfolder | Content | Superseded by |
 |-----------|---------|----------------|
-| `NIRCA_Nationals_Strategy/` | 3-year average nationals 8th-place WA rankings, all event groups combined (relay-inclusive; steeplechase from `new_steeplechase_data`) | `../relays_findings/RQ1B_Nationals/`, `../new_steeplechase_data/RQ1B_Nationals/` |
-| `Number_Of_Events/` | Early point-jump-by-competition-volume plots/reports and an early causal-analysis report | `../number_of_events_question/`, `../causal_analysis/` |
-| `Pairwise_Events/` | Indoor and outdoor pairwise best-event histograms by discipline/gender | `../non_relays_findings/*_Events_Counting/`, `../indoor_analysis/RQ1A_Best_Event/` |
-| `Indoor_Outdoor_Interplay/` | Early first-event-of-season (indoor vs outdoor) recommendations | `../indoor_analysis/Indoor_Outdoor_Interplay/` |
-| `Time_Models/` | Early indoor/outdoor point-band feature-importance reports | `../time_models/`, `../indoor_analysis/Feature_Importance_Point_Band_Time_Models/` |
+| `nirca_nationals_strategy/` | 3-year average nationals 8th-place WA rankings, all event groups combined (relay-inclusive; steeplechase from `new_steeplechase_data`) | `../relays_findings/rq1b_nationals/`, `../new_steeplechase_data/rq1b_nationals/` |
+| `number_of_events/` | Early point-jump-by-competition-volume plots/reports and an early causal-analysis report | `../number_of_events_question/`, `../causal_analysis/` |
+| `pairwise_events/` | Indoor and outdoor pairwise best-event histograms by discipline/gender | `../non_relays_findings/*_Events_Counting/`, `../indoor_analysis/rq1a_best_event/` |
+| `indoor_outdoor_interplay/` | Early first-event-of-season (indoor vs outdoor) recommendations | `../indoor_analysis/indoor_outdoor_interplay/` |
+| `time_models/` | Early indoor/outdoor point-band feature-importance reports, including superseded circular outdoor catalogs | `../time_models/point_bands_time_models/feature_importance_point_band_time_models/`, `../indoor_analysis/feature_importance_point_band_time_models/` |
 
 ## How to run
 
@@ -33,19 +33,19 @@ the repo-wide convention and to redirect readers to the maintained modules.
 ```
 preliminary_findings/
 ├── main.py                            # document-only stub
-├── NIRCA_Nationals_Strategy/
+├── nirca_nationals_strategy/
 │   └── rq1b_nationals_8th_place_rankings_3yr_avg_by_gender.txt
-├── Number_Of_Events/
-│   ├── Averaged_Out_Plots/
+├── number_of_events/
+│   ├── averaged_out_plots/
 │   ├── best_event_proportion_report*.txt
 │   ├── causal_analysis_report.txt
 │   └── doubling_wa_buffer_report.txt
-├── Pairwise_Events/
-│   ├── Indoor_Pairwise/
-│   └── Outdoor_Pairwise/
-└── Time_Models/
-    ├── Indoor_Track/
-    └── Outdoor_Track/
+├── pairwise_events/
+│   ├── indoor_pairwise/
+│   └── outdoor_pairwise/
+└── time_models/
+    ├── indoor_track/
+    └── outdoor_track/
 ```
 
 ## Dependencies on other folders
@@ -56,4 +56,4 @@ direction: the successor modules listed above regenerate and supersede this cont
 
 ## Related documents
 
-- [Summary_findings.md](Summary_findings.md) — what changed between this snapshot and the current modules
+- [summaryFindings.md](summaryFindings.md) — what changed between this snapshot and the current modules

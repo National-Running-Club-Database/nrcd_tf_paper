@@ -1,4 +1,4 @@
-Cross-Event Time Models — 6 to 10 Races Per Season (Sprints & Distance)
+Cross-Event Time Models — 6 to 10 Races Per Season (sprints & distance)
 ========================================================================
 
 Method:

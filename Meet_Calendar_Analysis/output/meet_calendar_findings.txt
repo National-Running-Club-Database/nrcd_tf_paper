@@ -81,27 +81,27 @@ Lift vs observed calendar (mean margin, multi-event)
 
 By discipline (N=3, mean margin) — top policies
 --------------------------------------------------
-  Distance:
+  distance:
     Hindsight greedy oracle (upper bound): -161.6
     Greedy expected-margin each slot: -176.3
     Specialize on RQ1C (nationals-margin event): -179.3
     Specialize on RQ1A (absolute best WA): -180.8
-  Sprints:
+  sprints:
     Hindsight greedy oracle (upper bound): -120.9
     Greedy expected-margin each slot: -134.9
     Specialize on RQ1A (absolute best WA): -135.2
     Specialize on RQ1C (nationals-margin event): -140.9
-  Hurdles:
+  hurdles:
     Hindsight greedy oracle (upper bound): -160.9
     Greedy expected-margin each slot: -164.5
     Specialize on RQ1C (nationals-margin event): -164.5
     Specialize on RQ1A (absolute best WA): -172.0
-  Jumps:
+  jumps:
     Hindsight greedy oracle (upper bound): -13.8
     Greedy expected-margin each slot: -26.5
     Specialize on RQ1C (nationals-margin event): -26.5
     Specialize on RQ1A (absolute best WA): -32.9
-  Throws:
+  throws:
     Hindsight greedy oracle (upper bound): -39.9
     Greedy expected-margin each slot: -65.7
     Specialize on RQ1C (nationals-margin event): -65.7
@@ -169,5 +169,5 @@ Artifacts
   output/policy_comparison_overall.csv
   output/recommendations_by_profile.csv
   output/meet_calendar_findings.txt
-  output/Summary_findings.md
+  output/summaryFindings.md
 

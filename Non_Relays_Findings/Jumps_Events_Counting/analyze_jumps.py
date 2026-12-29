@@ -9,8 +9,8 @@ from pathlib import Path
 
 for lib in (
     Path(__file__).parent / ".pylibs",
-    Path(__file__).parent.parent / "Sprints_Events_Counting" / ".pylibs",
-    Path(__file__).parent.parent / "Distance_Events_Counting" / ".pylibs",
+    Path(__file__).parent.parent / "sprints_events_counting" / ".pylibs",
+    Path(__file__).parent.parent / "distance_events_counting" / ".pylibs",
 ):
     if lib.exists():
         sys.path.insert(0, str(lib))

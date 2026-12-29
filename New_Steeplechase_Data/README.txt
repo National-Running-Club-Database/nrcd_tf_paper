@@ -3,17 +3,17 @@ NOTE: See README.md in this folder for the full, up-to-date documentation
 backward compatibility / history and remains accurate for the quick-start
 commands below.
 
-new_steeplechase_data — Distance RQ1 / RQ1B / RQ1C
+new_steeplechase_data — distance RQ1 / RQ1B / RQ1C
 =================================================
 
 Purpose
 -------
-Re-run Distance research questions with updated 3000m Steeplechase World Athletics
+Re-run distance research questions with updated 3000m Steeplechase World Athletics
 point scoring, mirroring relays_findings outputs:
 
-  Distance_Relays_Findings/   → RQ1 best-event (relay-inclusive)
-  RQ1B_Nationals/             → nationals top-8 WA distributions + 8th-place thresholds
-  RQ1C_Competitiveness/       → which event is most competitive vs nationals bar
+  distance_relays_findings/   → RQ1 best-event (relay-inclusive)
+  rq1b_nationals/             → nationals top-8 WA distributions + 8th-place thresholds
+  rq1c_competitiveness/       → which event is most competitive vs nationals bar
 
 How to re-run
 -------------

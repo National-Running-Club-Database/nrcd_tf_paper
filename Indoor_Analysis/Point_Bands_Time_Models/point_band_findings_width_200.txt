@@ -3,7 +3,7 @@ Indoor Point-Band Time Models — Findings (Width 200)
 
 Question: Which WA point bands of width 200 are best for indoor time models?
 
-Events: Sprints 60/200/400; Distance 800/Mile/3000. Relays excluded.
+Events: sprints 60/200/400; distance 800/Mile/3000. Relays excluded.
 Bands: width 200, starts every 50 points.
 
 Most accurate (≥4 pairs): 800-1000  mean CV 2.129s (16 pairs, 319 athlete-seasons)

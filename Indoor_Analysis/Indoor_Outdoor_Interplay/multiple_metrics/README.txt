@@ -12,7 +12,7 @@ Files:
   first_event_band_750_950_detail_{wa,vdot,purdy,mercier}.csv
 
 Regenerate non-WA metrics:
-  python indoor_analysis/Indoor_Outdoor_Interplay/analyze_first_event_multi_metric.py
+  python indoor_analysis/indoor_outdoor_interplay/analyze_first_event_multi_metric.py
 
 Season-opener indoor vs outdoor (band 750–950)
 ----------------------------------------------
@@ -24,7 +24,7 @@ Season-opener indoor vs outdoor (band 750–950)
   opener_summary_slices_band_750_950_{metric}.csv
 
   Regenerate opener non-WA metrics:
-    python indoor_analysis/Indoor_Outdoor_Interplay/analyze_opener_multi_metric.py
+    python indoor_analysis/indoor_outdoor_interplay/analyze_opener_multi_metric.py
 
 Outdoor-only first-event recommendations (band 750–950)
 -------------------------------------------------------
@@ -33,4 +33,4 @@ Outdoor-only first-event recommendations (band 750–950)
 
   Same dual-season cohort as first_event_recommendations_*; indoor sections omitted.
   Regenerate:
-    python indoor_analysis/Indoor_Outdoor_Interplay/analyze_outdoor_first_event_multi_metric.py
+    python indoor_analysis/indoor_outdoor_interplay/analyze_outdoor_first_event_multi_metric.py

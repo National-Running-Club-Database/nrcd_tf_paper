@@ -22,6 +22,8 @@ PROJECT_ROOT = Path(__file__).resolve().parents[3]
 TIME_MODELS_ROOT = Path(__file__).resolve().parents[2]
 BAND_ROOT = Path(__file__).resolve().parents[1]
 OUTPUT_ROOT = Path(__file__).resolve().parent
+# Circular catalogs are archived; current paper formulas are non-circular.
+ARCHIVE_ROOT = OUTPUT_ROOT / "archive_circular_routing"
 MODEL_SEARCH_ROOT = TIME_MODELS_ROOT / "model_search"
 SPEC_ROOT = TIME_MODELS_ROOT / "specialized_time_models"
 
@@ -334,7 +336,7 @@ def alter_explanation(
 
 
 def load_cv_rows() -> dict[tuple, dict]:
-    path = OUTPUT_ROOT / "pair_strategy_cv_by_band.csv"
+    path = ARCHIVE_ROOT / "pair_strategy_cv_by_band.csv"
     out = {}
     for row in csv.DictReader(open(path)):
         key = (
@@ -537,14 +539,23 @@ def write_band_file(
             "    otherwise use the next-best listed feature or the pooled formula.",
             "",
             "Source:",
-            "  Feature_Importance_Point_Band_Time_Models/"
+            "  feature_importance_point_band_time_models/"
             "generate_new_feature_important_time_models.py",
             "  Feature importance CV: pair_strategy_cv_by_band.csv",
         ]
     )
 
-    out = OUTPUT_ROOT / f"new_feature_important_time_models_band_{lo}_{hi}.txt"
-    out.write_text("\n".join(lines).rstrip() + "\n")
+    ARCHIVE_ROOT.mkdir(parents=True, exist_ok=True)
+    banner = [
+        "SUPERSEDED — circular routing catalog.",
+        "These formulas allowed outdoor WA of the prediction target and used a CV",
+        "path that dropped binned_ratio / knn_median. Do not cite them as current.",
+        "Current non-circular formulas:",
+        "  new_feature_important_time_models_noncircular_band_800_1000.txt",
+        "",
+    ]
+    out = ARCHIVE_ROOT / f"new_feature_important_time_models_band_{lo}_{hi}.txt"
+    out.write_text("\n".join(banner + lines).rstrip() + "\n")
     return out
 
 
@@ -552,7 +563,7 @@ def main() -> None:
     cv_index = load_cv_rows()
     if not cv_index:
         raise SystemExit(
-            "Missing pair_strategy_cv_by_band.csv — run "
+            "Missing archive_circular_routing/pair_strategy_cv_by_band.csv — run "
             "analyze_feature_importance_point_bands.py first."
         )
 

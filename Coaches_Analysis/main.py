@@ -44,7 +44,7 @@ def main(argv: list[str] | None = None) -> None:
         path = MODULE_ROOT / name
         marker = "found" if path.exists() else "MISSING"
         print(f"  - {name} ({marker})")
-    print("\nSee README.md and Summary_findings.md for a synthesis of these reports.")
+    print("\nSee README.md and summaryFindings.md for a synthesis of these reports.")
 
 
 if __name__ == "__main__":

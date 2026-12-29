@@ -9,8 +9,8 @@ analysis — it asks how much the RQ1 conclusions change once relays are counted
 
 ### Discipline-level "best event" counting (per-discipline subfolders)
 
-`Distance_Relays_Findings/`, `Sprinters_Relays_Findings/`, `Hurdles_Relays_Findings/`,
-`Jumps_Relays_Findings/`, `Throws_Relays_Findings/` each hold an
+`distance_relays_findings/`, `sprinters_relays_findings/`, `hurdles_relays_findings/`,
+`jumps_relays_findings/`, `throws_relays_findings/` each hold an
 `analyze_best_event_relays_*.py` script (built on the shared `relay_best_event_analysis.py`
 library) that recomputes best-event counts and pairwise comparisons **including** the
 4x100m/4x400m relays alongside that discipline's individual events.
@@ -19,10 +19,10 @@ library) that recomputes best-event counts and pairwise comparisons **including*
 
 1. **`analyze_rq1b_nationals_relays.py`** — nationals top-8 WA distributions and 3-year
    average 8th-place thresholds, individual events **plus** 4x100m/4x400m. Outputs to
-   `RQ1B_Nationals/`.
+   `rq1b_nationals/`.
 2. **`analyze_rq1c_competitiveness_relays.py`** — most-competitive-event recommendation
    (RQ1C) using the relay-inclusive threshold set, including new individual×relay
-   head-to-head margin comparisons. Outputs to `RQ1C_Competitiveness/`.
+   head-to-head margin comparisons. Outputs to `rq1c_competitiveness/`.
 3. **`build_pecking_orders.py`** — for every discipline, ranks events (individual-only
    and individual+relay) by head-to-head pairwise best-event wins, using a Copeland
    score to break cyclic/incomplete comparisons. Outputs `event_pecking_orders.txt`
@@ -45,7 +45,7 @@ python main.py all
 ```
 
 To regenerate one discipline's relay-inclusive best-event counts, run its script
-directly, e.g. `python Sprinters_Relays_Findings/analyze_best_event_relays_sprinters.py`.
+directly, e.g. `python sprinters_relays_findings/analyze_best_event_relays_sprinters.py`.
 
 ## Layout
 
@@ -60,13 +60,13 @@ relays_findings/
 ├── relay_analysis_trends_summary.txt    # narrative synthesis of relay-only trends
 ├── relay_inclusion_rq_differences.txt   # with-vs-without-relays comparison (RQ4)
 ├── event_pecking_orders.txt / _min50.txt
-├── RQ1B_Nationals/                      # nationals top-8 distributions + thresholds
-├── RQ1C_Competitiveness/                # most-competitive-event recommendations
-├── Distance_Relays_Findings/            # per-discipline scripts, data, plots
-├── Sprinters_Relays_Findings/
-├── Hurdles_Relays_Findings/
-├── Jumps_Relays_Findings/
-└── Throws_Relays_Findings/
+├── rq1b_nationals/                      # nationals top-8 distributions + thresholds
+├── rq1c_competitiveness/                # most-competitive-event recommendations
+├── distance_relays_findings/            # per-discipline scripts, data, plots
+├── sprinters_relays_findings/
+├── hurdles_relays_findings/
+├── jumps_relays_findings/
+└── throws_relays_findings/
 ```
 
 ## Methods
@@ -83,17 +83,18 @@ incomplete pairwise results are broken by Copeland score (total head-to-head win
 
 ## Dependencies on other folders
 
-- **`non_relays_findings/Distance_Events_Counting/running_event.csv`** — event ID → name
+- **`non_relays_findings/distance_events_counting/running_event.csv`** — event ID → name
   lookup, read by `relay_rq1_data.py`.
-- **`non_relays_findings/Sprints_Events_Counting/.pylibs/`** — vendored `matplotlib`
+- **`non_relays_findings/sprints_events_counting/.pylibs/`** — vendored `matplotlib`
   wheels used as a `sys.path` fallback by `relay_best_event_analysis.py`.
-- **`non_relays_findings/RQ1B_Nationals/`** and **`RQ1C_Competitiveness/`** — the
+- **`non_relays_findings/rq1b_nationals/`** and **`rq1c_competitiveness/`** — the
   individual-events-only baseline that `relay_inclusion_rq_differences.txt` compares against.
 - Downstream: **`number_of_events_question/`** combines this folder's per-discipline
-  relay CSVs (`*_relays_findings/*.csv`) into its deduplicated point-jump dataset.
+  relay CSVs (`*RelaysFindings/*.csv`) into its deduplicated point-jump dataset.
+  Appendix Copeland charts are in `copeland_scores/`.
 
 ## Related documents
 
-- [Summary_findings.md](Summary_findings.md) — condensed key results and limitations
+- [summaryFindings.md](summaryFindings.md) — condensed key results and limitations
 - `relay_analysis_trends_summary.txt` — full relay-only narrative (10 sections)
 - `relay_inclusion_rq_differences.txt` — full with-vs-without-relays comparison (RQ4)

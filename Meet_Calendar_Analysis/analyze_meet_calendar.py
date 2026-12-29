@@ -166,41 +166,41 @@ def outdoor_paths(discipline: str, gender: str, year: int) -> list[Path]:
         paths.append(
             REPO
             / "new_steeplechase_data"
-            / "Distance_Relays_Findings"
+            / "distance_relays_findings"
             / f"Relays_Distance_{g}_Outdoor_{year}_Data.csv"
         )
         paths.append(
             REPO
             / "non_relays_findings"
-            / "Distance_Events_Counting"
+            / "distance_events_counting"
             / f"Distance_{g}_Outdoor_{year}_Data.csv"
         )
     elif discipline == "Sprints":
         paths.append(
             REPO
             / "non_relays_findings"
-            / "Sprints_Events_Counting"
+            / "sprints_events_counting"
             / f"Sprinters_{g}_Outdoor_{year}_Data.csv"
         )
     elif discipline == "Hurdles":
         paths.append(
             REPO
             / "non_relays_findings"
-            / "Hurdles_Events_Counting"
+            / "hurdles_events_counting"
             / f"Hurdles_{g}_Outdoor_{year}_Data.csv"
         )
     elif discipline == "Jumps":
         paths.append(
             REPO
             / "non_relays_findings"
-            / "Jumps_Events_Counting"
+            / "jumps_events_counting"
             / f"Jumps_{g}_Outdoor_{year}_Data.csv"
         )
     elif discipline == "Throws":
         paths.append(
             REPO
             / "non_relays_findings"
-            / "Throws_Events_Counting"
+            / "throws_events_counting"
             / f"Throws_{g}_Outdoor_{year}_Data.csv"
         )
     return paths
@@ -209,11 +209,11 @@ def outdoor_paths(discipline: str, gender: str, year: int) -> list[Path]:
 def indoor_paths(discipline: str, gender: str, year: int) -> list[Path]:
     g = "Men" if gender == "Men" else "Women"
     folder = {
-        "Distance": "Indoor_Distance",
-        "Sprints": "Indoor_Sprints",
-        "Hurdles": "Indoor_Hurdles",
-        "Jumps": "Indoor_Jumps",
-        "Throws": "Indoor_Throws",
+        "Distance": "indoor_distance",
+        "Sprints": "indoor_sprints",
+        "Hurdles": "indoor_hurdles",
+        "Jumps": "indoor_jumps",
+        "Throws": "indoor_throws",
     }[discipline]
     return [
         REPO
@@ -954,7 +954,7 @@ def write_reports(
         "  output/policy_comparison_overall.csv",
         "  output/recommendations_by_profile.csv",
         "  output/meet_calendar_findings.txt",
-        "  output/Summary_findings.md",
+        "  output/summaryFindings.md",
         "",
     ]
 
@@ -1056,14 +1056,14 @@ def write_reports(
         "## Run",
         "",
         "```bash",
-        "python Meet_Calendar_Analysis/main.py",
-        "# or: python main.py run Meet_Calendar_Analysis",
+        "python meet_calendar_analysis/main.py",
+        "# or: python main.py run meet_calendar_analysis",
         "```",
         "",
     ]
-    (OUT / "Summary_findings.md").write_text("\n".join(md) + "\n")
+    (OUT / "summaryFindings.md").write_text("\n".join(md) + "\n")
     print(f"[Meet_Calendar] Wrote {text_path}")
-    print(f"[Meet_Calendar] Wrote {OUT / 'Summary_findings.md'}")
+    print(f"[Meet_Calendar] Wrote {OUT / 'summaryFindings.md'}")
 
 
 def main(argv: list[str] | None = None) -> None:

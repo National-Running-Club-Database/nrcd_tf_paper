@@ -1,4 +1,4 @@
-"""CLI for Meet_Calendar_Analysis.
+"""CLI for meet_calendar_analysis.
 
 Usage:
   python main.py              # outdoor-only April nationals calendar
@@ -25,7 +25,7 @@ def main(argv: list[str] | None = None) -> None:
     )
     args = parser.parse_args(argv)
     if args.command == "interplay":
-        script = HERE / "Indoor_Outdoor_Calendar_Interplay" / "main.py"
+        script = HERE / "indoor_outdoor_calendar_interplay" / "main.py"
         raise SystemExit(subprocess.call([sys.executable, str(script)]))
     from analyze_meet_calendar import main as outdoor_main
 

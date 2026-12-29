@@ -6,8 +6,8 @@ Usage:
   python main.py validate
   python main.py research
   python main.py d1_only         # NCAA D1 schools only → D1_Only_* artifacts
-  python main.py all_divisions   # all docs (D1/D3/NAIA) → output/All_Divisions/
-  python main.py all_divisions_2plus  # All_Divisions season-PB with ≥2 results in A and B
+  python main.py all_divisions   # all docs (D1/D3/NAIA) → output/all_divisions/
+  python main.py all_divisions_2plus  # all_divisions season-PB with ≥2 results in A and B
   python main.py all_divisions_2plus_from  # ≥2 in A only (B unrestricted)
   python main.py leakage         # quantify feature/protocol leakage on test outputs
   python main.py all

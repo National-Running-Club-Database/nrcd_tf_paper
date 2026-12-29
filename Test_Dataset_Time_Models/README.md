@@ -13,12 +13,12 @@ python main.py research
 python main.py d1_only      # NCAA D1 only → D1_Only_* artifacts
 ```
 
-`d1_only` scrapes existing D1 schools plus newly added D1 PDFs, drops non-D1 divisions, keeps the **same absolute tolerance bands**, and writes every artifact with the `D1_Only_` prefix. See [`output/D1_Only_Summary_findings.md`](output/D1_Only_Summary_findings.md).
+`d1_only` scrapes existing D1 schools plus newly added D1 PDFs, drops non-D1 divisions, keeps the **same absolute tolerance bands**, and writes every artifact with the `D1_Only_` prefix. See [`output/d1OnlySummaryFindings.md`](output/d1OnlySummaryFindings.md).
 
 ## What this folder does
 
 1. **Preprocess** — scrape dated outdoor marks from PDFs, score with World Athletics 2025 outdoor tables, engineer routing features (`bal_spec`, `best_event`, chronology).
-2. **Validate** — apply steeplechase-band pair models (pooled + feature-routed) under season-PB and chronological protocols.
+2. **Validate** — apply steeplechase-band pair models (pooled + feature-routed) under season-PB and chronological protocols. The feature route still uses the earlier circular catalogs, so the 1.43% MedAPE is an upper bound relative to current non-circular routing.
 3. **Research stats** — bootstrap CIs, Wilcoxon bias / paired tests, Spearman correlation, Clopper–Pearson tolerance CIs, and publication figures.
 
 ## Quick start
@@ -41,7 +41,7 @@ test_dataset_time_models/
 ├── validate.py             # model application + descriptive summaries
 ├── research_stats.py       # inferential tests + figures
 ├── README.md
-├── Summary_findings.md
+├── summaryFindings.md
 ├── documents/
 │   ├── men/                # source PDFs/HTML (dated PDFs are scraped)
 │   └── women/              # reserved
@@ -128,6 +128,6 @@ Project venv packages used here: `pandas`, `numpy`, `scipy`, `matplotlib`, `pdfp
 
 ## Related documents
 
-- [Summary_findings.md](Summary_findings.md) — results narrative and limitations  
+- [summaryFindings.md](summaryFindings.md) — results narrative and limitations  
 - `output/model_validation/validation_report.txt` — descriptive validation dump  
 - `output/model_validation/research/inferential_report.txt` — inferential summary  

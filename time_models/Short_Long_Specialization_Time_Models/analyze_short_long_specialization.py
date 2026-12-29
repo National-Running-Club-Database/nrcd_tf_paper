@@ -371,7 +371,7 @@ def write_formula_report(
             f"{row['best_cv']:>7.3f}s  {row['formula']}"
         )
     lines.append("")
-    lines.append("Source: Short_Long_Specialization_Time_Models/analyze_short_long_specialization.py")
+    lines.append("Source: short_long_specialization_time_models/analyze_short_long_specialization.py")
     path.write_text("\n".join(lines).rstrip() + "\n")
 
 
@@ -756,7 +756,7 @@ def main() -> None:
             report.append(
                 f"At exactly 6 races: {s6['wins']}/{s6['best_n']} cohort models beat pooled; "
                 f"routed wins {s6['routed_wins']}/{s6['routed_n']}. "
-                "Only Long Distance reaches n≥12; Short/Mid/Sprints are underpowered."
+                "Only Long Distance reaches n≥12; Short/Mid/sprints are underpowered."
             )
         if s56["comparable"]:
             report.append(
@@ -810,7 +810,7 @@ def main() -> None:
         "  short_long_vs_group_comparison.csv",
         "  time_models_*_{6,5or6}_formulas.txt (per cohort with enough n)",
         "",
-        "Source: Short_Long_Specialization_Time_Models/analyze_short_long_specialization.py",
+        "Source: short_long_specialization_time_models/analyze_short_long_specialization.py",
     ])
 
     # Findings summary

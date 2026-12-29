@@ -21,14 +21,14 @@ from typing import Any, Callable
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
 OUTPUT_ROOT = Path(__file__).resolve().parent
 TIME_MODELS = PROJECT_ROOT / "time_models"
-BAND_FI = TIME_MODELS / "Point_Bands_Time_Models" / "Feature_Importance_Point_Band_Time_Models"
+BAND_FI = TIME_MODELS / "point_bands_time_models" / "feature_importance_point_band_time_models"
 
 sys.path.insert(0, str(OUTPUT_ROOT))
 sys.path.insert(0, str(PROJECT_ROOT / "relays_findings"))
 sys.path.insert(0, str(TIME_MODELS))
 sys.path.insert(0, str(TIME_MODELS / "model_search"))
 sys.path.insert(0, str(TIME_MODELS / "specialized_time_models"))
-sys.path.insert(0, str(TIME_MODELS / "Point_Bands_Time_Models"))
+sys.path.insert(0, str(TIME_MODELS / "point_bands_time_models"))
 sys.path.insert(0, str(BAND_FI))
 
 from build_cross_event_time_models import linreg, ratio_quartiles  # noqa: E402
@@ -556,7 +556,7 @@ def write_band_file(lo: int, hi: int, profiles_by_gg: dict, cv_index: dict) -> P
             "  • Distance includes corrected 3000m Steeplechase WA.",
             "",
             "Source:",
-            "  new_steeplechase_data/Feature_Importance_Point_Band_Time_Models/"
+            "  new_steeplechase_data/feature_importance_point_band_time_models/"
             "generate_new_format_feature_important_time_models.py",
             "  Feature importance CV: pair_strategy_cv_by_band_with_steeple.csv",
         ]

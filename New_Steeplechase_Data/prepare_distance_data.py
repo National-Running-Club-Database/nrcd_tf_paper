@@ -2,7 +2,7 @@
 
 Validates gender labels on Relays_Distance_* files. Women's files in
 new_steeplechase_data currently appear to be men's datasets; when that
-happens, fall back to relays_findings/Distance_Relays_Findings women CSVs
+happens, fall back to relays_findings/distance_relays_findings women CSVs
 and document the issue.
 """
 
@@ -15,8 +15,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 PROJECT = ROOT.parent
-LEGACY_DIST = PROJECT / "relays_findings" / "Distance_Relays_Findings"
-OUT_DIST = ROOT / "Distance_Relays_Findings"
+LEGACY_DIST = PROJECT / "relays_findings" / "distance_relays_findings"
+OUT_DIST = ROOT / "distance_relays_findings"
 
 SEASONS = ("2024", "2025", "2026")
 GENDERS = ("Men", "Women")
@@ -66,7 +66,7 @@ def main() -> None:
         "==============================================",
         "",
         "Source CSVs live in new_steeplechase_data/ (Relays_Distance_*).",
-        "Working copies for analysis are placed in Distance_Relays_Findings/.",
+        "Working copies for analysis are placed in distance_relays_findings/.",
         "",
     ]
     for gender in GENDERS:

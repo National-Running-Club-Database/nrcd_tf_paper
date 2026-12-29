@@ -8,7 +8,7 @@ from collections import defaultdict
 from pathlib import Path
 
 ROOT = Path(__file__).parent
-OUTPUT = ROOT / "RQ3_Population_Dispersion"
+OUTPUT = ROOT / "rq3_population_dispersion"
 OUTPUT.mkdir(exist_ok=True)
 
 SEASONS = ["2024", "2025", "2026"]
@@ -17,15 +17,15 @@ FIELD_EVENT_IDS = {38, 39, 40, 41, 42, 43, 44, 45, 46}
 
 EVENT_MAP = {
     int(r["running_event_id"]): r["event_name"]
-    for r in csv.DictReader(open(ROOT / "Distance_Events_Counting" / "running_event.csv"))
+    for r in csv.DictReader(open(ROOT / "distance_events_counting" / "running_event.csv"))
 }
 
 DISCIPLINES = [
-    ("Sprints", "Sprints_Events_Counting", "Sprinters"),
-    ("Distance", "Distance_Events_Counting", "Distance"),
-    ("Hurdles", "Hurdles_Events_Counting", "Hurdles"),
-    ("Jumps", "Jumps_Events_Counting", "Jumps"),
-    ("Throws", "Throws_Events_Counting", "Throws"),
+    ("Sprints", "sprints_events_counting", "Sprinters"),
+    ("Distance", "distance_events_counting", "Distance"),
+    ("Hurdles", "hurdles_events_counting", "Hurdles"),
+    ("Jumps", "jumps_events_counting", "Jumps"),
+    ("Throws", "throws_events_counting", "Throws"),
 ]
 
 

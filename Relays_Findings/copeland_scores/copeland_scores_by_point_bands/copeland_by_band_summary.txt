@@ -1,0 +1,250 @@
+COPELAND SCORES BY WA POINT BAND
+Seasons: 2024–2026, pooled athlete bests.
+Band membership: highest WA among the discipline events on the chart.
+Bands: [350, 550), [550, 750), [750, 950].
+Outdoor distance uses corrected steeplechase WA scores.
+A beats B when more dual-event athletes in the band have higher WA in A.
+
+## Band 350-550
+  Outdoor distance — Men: n=591 athletes in band
+    Steeple: Copeland 3 (beats 1500, 5k, 800)
+    1500: Copeland 2 (beats 5k, 800)
+    800: Copeland 1 (beats 5k)
+    5k: Copeland 0 (beats —)
+    1500 vs 5k: 86-51 (ties 0, n=137)
+    1500 vs 800: 92-62 (ties 0, n=154)
+    1500 vs Steeple: 21-28 (ties 0, n=49)
+    5k vs 800: 29-32 (ties 0, n=61)
+    5k vs Steeple: 10-22 (ties 0, n=32)
+    800 vs Steeple: 15-16 (ties 0, n=31)
+
+  Outdoor distance — Women: n=305 athletes in band
+    Steeple: Copeland 3 (beats 5k, 1500, 800)
+    5k: Copeland 2 (beats 1500, 800)
+    1500: Copeland 1 (beats 800)
+    800: Copeland 0 (beats —)
+    5k vs 1500: 21-11 (ties 0, n=32)
+    5k vs 800: 18-1 (ties 0, n=19)
+    5k vs Steeple: 1-9 (ties 0, n=10)
+    1500 vs 800: 70-12 (ties 0, n=82)
+    1500 vs Steeple: 0-23 (ties 1, n=24)
+    800 vs Steeple: 1-12 (ties 0, n=13)
+
+  Outdoor sprints — Men: n=320 athletes in band
+    100: Copeland 2 (beats 200, 400)
+    200: Copeland 1 (beats 400)
+    400: Copeland 0 (beats —)
+    100 vs 200: 46-30 (ties 1, n=77)
+    100 vs 400: 25-19 (ties 0, n=44)
+    200 vs 400: 38-30 (ties 0, n=68)
+
+  Outdoor sprints — Women: n=132 athletes in band
+    100: Copeland 2 (beats 400, 200)
+    400: Copeland 1 (beats 200)
+    200: Copeland 0 (beats —)
+    100 vs 400: 11-6 (ties 0, n=17)
+    100 vs 200: 42-5 (ties 0, n=47)
+    400 vs 200: 25-8 (ties 0, n=33)
+
+  Indoor distance — Men: n=643 athletes in band
+    3k: Copeland 2 (beats 5k, 800)
+    Mile: Copeland 2 (beats 3k, 5k)
+    800: Copeland 1 (beats 5k)
+    5k: Copeland 0 (beats —)
+    3k vs 5k: 22-13 (ties 0, n=35)
+    3k vs 800: 26-18 (ties 0, n=44)
+    3k vs Mile: 47-56 (ties 2, n=105)
+    5k vs 800: 8-9 (ties 0, n=17)
+    5k vs Mile: 14-23 (ties 0, n=37)
+    800 vs Mile: 77-77 (ties 1, n=155)
+
+  Indoor distance — Women: n=379 athletes in band
+    5k: Copeland 1 (beats 3k)
+    3k: Copeland 1 (beats Mile)
+    800: Copeland 1 (beats 3k)
+    Mile: Copeland 1 (beats 800)
+    5k vs 3k: 3-2 (ties 0, n=5)  [low n]
+    5k vs 800: 1-1 (ties 0, n=2)  [low n]
+    5k vs Mile: 2-2 (ties 0, n=4)  [low n]
+    3k vs 800: 3-4 (ties 0, n=7)  [low n]
+    3k vs Mile: 15-7 (ties 0, n=22)
+    800 vs Mile: 34-39 (ties 0, n=73)
+
+  Indoor sprints — Men: n=351 athletes in band
+    60: Copeland 2 (beats 200, 400)
+    200: Copeland 1 (beats 400)
+    400: Copeland 0 (beats —)
+    60 vs 200: 69-45 (ties 1, n=115)
+    60 vs 400: 32-29 (ties 0, n=61)
+    200 vs 400: 49-37 (ties 0, n=86)
+
+  Indoor sprints — Women: n=161 athletes in band
+    60: Copeland 2 (beats 400, 200)
+    200: Copeland 1 (beats 400)
+    400: Copeland 0 (beats —)
+    60 vs 400: 11-9 (ties 0, n=20)
+    60 vs 200: 28-4 (ties 0, n=32)
+    400 vs 200: 15-21 (ties 0, n=36)
+
+## Band 550-750
+  Outdoor distance — Men: n=652 athletes in band
+    1500: Copeland 3 (beats 5k, 800, Steeple)
+    5k: Copeland 2 (beats 800, Steeple)
+    800: Copeland 1 (beats Steeple)
+    Steeple: Copeland 0 (beats —)
+    1500 vs 5k: 111-57 (ties 0, n=168)
+    1500 vs 800: 121-98 (ties 0, n=219)
+    1500 vs Steeple: 38-32 (ties 1, n=71)
+    5k vs 800: 46-34 (ties 1, n=81)
+    5k vs Steeple: 20-17 (ties 0, n=37)
+    800 vs Steeple: 25-23 (ties 0, n=48)
+
+  Outdoor distance — Women: n=405 athletes in band
+    Steeple: Copeland 3 (beats 5k, 1500, 800)
+    5k: Copeland 2 (beats 1500, 800)
+    1500: Copeland 1 (beats 800)
+    800: Copeland 0 (beats —)
+    5k vs 1500: 43-29 (ties 0, n=72)
+    5k vs 800: 33-11 (ties 0, n=44)
+    5k vs Steeple: 6-15 (ties 0, n=21)
+    1500 vs 800: 84-31 (ties 0, n=115)
+    1500 vs Steeple: 8-29 (ties 0, n=37)
+    800 vs Steeple: 3-21 (ties 0, n=24)
+
+  Outdoor sprints — Men: n=519 athletes in band
+    100: Copeland 1 (beats 200)
+    200: Copeland 1 (beats 400)
+    400: Copeland 0 (beats —)
+    100 vs 200: 103-98 (ties 1, n=202)
+    100 vs 400: 33-33 (ties 0, n=66)
+    200 vs 400: 64-61 (ties 2, n=127)
+
+  Outdoor sprints — Women: n=273 athletes in band
+    100: Copeland 2 (beats 400, 200)
+    400: Copeland 1 (beats 200)
+    200: Copeland 0 (beats —)
+    100 vs 400: 13-5 (ties 0, n=18)
+    100 vs 200: 81-9 (ties 1, n=91)
+    400 vs 200: 41-17 (ties 0, n=58)
+
+  Indoor distance — Men: n=617 athletes in band
+    3k: Copeland 3 (beats 5k, 800, Mile)
+    5k: Copeland 2 (beats 800, Mile)
+    800: Copeland 1 (beats Mile)
+    Mile: Copeland 0 (beats —)
+    3k vs 5k: 36-22 (ties 0, n=58)
+    3k vs 800: 32-28 (ties 0, n=60)
+    3k vs Mile: 86-78 (ties 0, n=164)
+    5k vs 800: 12-11 (ties 0, n=23)
+    5k vs Mile: 28-22 (ties 1, n=51)
+    800 vs Mile: 88-57 (ties 0, n=145)
+
+  Indoor distance — Women: n=450 athletes in band
+    5k: Copeland 3 (beats 3k, 800, Mile)
+    3k: Copeland 2 (beats 800, Mile)
+    800: Copeland 1 (beats Mile)
+    Mile: Copeland 0 (beats —)
+    5k vs 3k: 15-13 (ties 0, n=28)
+    5k vs 800: 8-3 (ties 0, n=11)
+    5k vs Mile: 15-9 (ties 0, n=24)
+    3k vs 800: 22-9 (ties 0, n=31)
+    3k vs Mile: 63-23 (ties 0, n=86)
+    800 vs Mile: 61-45 (ties 1, n=107)
+
+  Indoor sprints — Men: n=536 athletes in band
+    60: Copeland 1 (beats 200)
+    200: Copeland 1 (beats 400)
+    400: Copeland 1 (beats 60)
+    60 vs 200: 125-87 (ties 2, n=214)
+    60 vs 400: 34-44 (ties 0, n=78)
+    200 vs 400: 58-55 (ties 0, n=113)
+
+  Indoor sprints — Women: n=284 athletes in band
+    60: Copeland 2 (beats 400, 200)
+    400: Copeland 1 (beats 200)
+    200: Copeland 0 (beats —)
+    60 vs 400: 14-10 (ties 0, n=24)
+    60 vs 200: 74-20 (ties 0, n=94)
+    400 vs 200: 41-14 (ties 2, n=57)
+
+## Band 750-950
+  Outdoor distance — Men: n=225 athletes in band
+    1500: Copeland 3 (beats 5k, 800, Steeple)
+    800: Copeland 2 (beats 5k, Steeple)
+    5k: Copeland 1 (beats Steeple)
+    Steeple: Copeland 0 (beats —)
+    1500 vs 5k: 54-21 (ties 1, n=76)
+    1500 vs 800: 67-41 (ties 2, n=110)
+    1500 vs Steeple: 22-6 (ties 0, n=28)
+    5k vs 800: 22-23 (ties 0, n=45)
+    5k vs Steeple: 13-10 (ties 1, n=24)
+    800 vs Steeple: 16-10 (ties 0, n=26)
+
+  Outdoor distance — Women: n=127 athletes in band
+    Steeple: Copeland 3 (beats 5k, 1500, 800)
+    5k: Copeland 2 (beats 1500, 800)
+    1500: Copeland 1 (beats 800)
+    800: Copeland 0 (beats —)
+    5k vs 1500: 23-12 (ties 0, n=35)
+    5k vs 800: 16-3 (ties 0, n=19)
+    5k vs Steeple: 2-11 (ties 0, n=13)
+    1500 vs 800: 41-9 (ties 0, n=50)
+    1500 vs Steeple: 4-15 (ties 0, n=19)
+    800 vs Steeple: 3-11 (ties 0, n=14)
+
+  Outdoor sprints — Men: n=221 athletes in band
+    200: Copeland 2 (beats 100, 400)
+    400: Copeland 1 (beats 100)
+    100: Copeland 0 (beats —)
+    100 vs 200: 61-64 (ties 2, n=127)
+    100 vs 400: 14-16 (ties 1, n=31)
+    200 vs 400: 34-31 (ties 0, n=65)
+
+  Outdoor sprints — Women: n=90 athletes in band
+    400: Copeland 2 (beats 100, 200)
+    100: Copeland 1 (beats 200)
+    200: Copeland 0 (beats —)
+    100 vs 400: 8-14 (ties 0, n=22)
+    100 vs 200: 43-18 (ties 0, n=61)
+    400 vs 200: 22-7 (ties 2, n=31)
+
+  Indoor distance — Men: n=218 athletes in band
+    3k: Copeland 2 (beats 5k, Mile)
+    5k: Copeland 2 (beats 800, Mile)
+    800: Copeland 2 (beats 3k, Mile)
+    Mile: Copeland 0 (beats —)
+    3k vs 5k: 27-11 (ties 0, n=38)
+    3k vs 800: 17-19 (ties 0, n=36)
+    3k vs Mile: 41-34 (ties 0, n=75)
+    5k vs 800: 8-7 (ties 0, n=15)
+    5k vs Mile: 19-13 (ties 1, n=33)
+    800 vs Mile: 47-25 (ties 0, n=72)
+
+  Indoor distance — Women: n=104 athletes in band
+    5k: Copeland 3 (beats 3k, 800, Mile)
+    3k: Copeland 1 (beats Mile)
+    Mile: Copeland 1 (beats 800)
+    800: Copeland 0 (beats —)
+    5k vs 3k: 11-7 (ties 0, n=18)
+    5k vs 800: 5-1 (ties 0, n=6)  [low n]
+    5k vs Mile: 12-5 (ties 0, n=17)
+    3k vs 800: 7-7 (ties 0, n=14)
+    3k vs Mile: 29-11 (ties 0, n=40)
+    800 vs Mile: 15-17 (ties 0, n=32)
+
+  Indoor sprints — Men: n=279 athletes in band
+    60: Copeland 2 (beats 200, 400)
+    200: Copeland 1 (beats 400)
+    400: Copeland 0 (beats —)
+    60 vs 200: 87-55 (ties 1, n=143)
+    60 vs 400: 32-18 (ties 0, n=50)
+    200 vs 400: 39-22 (ties 0, n=61)
+
+  Indoor sprints — Women: n=109 athletes in band
+    400: Copeland 2 (beats 60, 200)
+    60: Copeland 1 (beats 200)
+    200: Copeland 0 (beats —)
+    60 vs 400: 8-11 (ties 0, n=19)
+    60 vs 200: 49-10 (ties 1, n=60)
+    400 vs 200: 19-9 (ties 0, n=28)
+

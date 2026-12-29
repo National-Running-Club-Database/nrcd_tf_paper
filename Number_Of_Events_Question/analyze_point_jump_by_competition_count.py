@@ -13,7 +13,7 @@ from pathlib import Path
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
 RELAYS_ROOT = PROJECT_ROOT / "relays_findings"
 OUTPUT_ROOT = Path(__file__).resolve().parent
-PYLIBS = PROJECT_ROOT / "non_relays_findings" / "Sprints_Events_Counting" / ".pylibs"
+PYLIBS = PROJECT_ROOT / "non_relays_findings" / "sprints_events_counting" / ".pylibs"
 if PYLIBS.exists():
     sys.path.insert(0, str(PYLIBS))
 
@@ -30,17 +30,17 @@ MIN_ATHLETES_PER_BIN = 10
 MARCH1 = {year: datetime(int(year), 3, 1) for year in SEASONS}
 
 DISCIPLINE_FOLDERS = [
-    ("Sprinters_Relays_Findings", "Sprinters"),
-    ("Distance_Relays_Findings", "Distance"),
-    ("Hurdles_Relays_Findings", "Hurdles"),
-    ("Jumps_Relays_Findings", "Jumps"),
-    ("Throws_Relays_Findings", "Throws"),
+    ("sprinters_relays_findings", "Sprinters"),
+    ("distance_relays_findings", "Distance"),
+    ("hurdles_relays_findings", "Hurdles"),
+    ("jumps_relays_findings", "Jumps"),
+    ("throws_relays_findings", "Throws"),
 ]
 
 EVENT_MAP = {
     int(r["running_event_id"]): r["event_name"]
     for r in csv.DictReader(
-        open(PROJECT_ROOT / "non_relays_findings" / "Distance_Events_Counting" / "running_event.csv")
+        open(PROJECT_ROOT / "non_relays_findings" / "distance_events_counting" / "running_event.csv")
     )
 }
 
@@ -346,7 +346,7 @@ def plot_summaries(summary: list[dict], plot_dir: Path, *, title_suffix: str) ->
 
 
 def plot_averaged_summaries(averaged: list[dict]) -> None:
-    plot_dir = OUTPUT_ROOT / "Averaged_Out_Plots"
+    plot_dir = OUTPUT_ROOT / "averaged_out_plots"
     plot_dir.mkdir(parents=True, exist_ok=True)
 
     groups = ["Sprints", "Distance", "Hurdles", "Jumps", "Throws"]

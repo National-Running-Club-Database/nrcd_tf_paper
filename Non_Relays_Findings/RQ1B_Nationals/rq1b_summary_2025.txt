@@ -2,7 +2,7 @@ RQ1B — Nationals Top 8 World Athletics Distributions (2025)
 Ranking: 100m/200m from Prelims; all other events from Finals (or unlabeled nationals rows).
 Performance rank by result_time (fastest/lowest for running; best mark for field).
 
-## Sprints
+## sprints
 
 ### Men — 100m
 Nationals pool: 125 | Season total: 407
@@ -83,7 +83,7 @@ Full season WA points — n=139, mean=604.4, median=621.0, std=178.3, min=40.0, 
   7. 1:00.80 | WA=810 | athlete=24579
   8. 1:01.19 | WA=797 | athlete=24829
 
-## Distance
+## distance
 
 ### Men — 800m
 Nationals pool: 224 | Season total: 581
@@ -181,14 +181,14 @@ Full season WA points — n=53, mean=375.1, median=353.0, std=149.6, min=69.0, m
   7. 12:28.76 | WA=527 | athlete=577
   8. 12:38.98 | WA=503 | athlete=11344
 
-## Hurdles
+## hurdles
 
-### Men — 100m Hurdles
+### Men — 100m hurdles
 Nationals pool: 0 | Season total: 0
 Nationals top-8 WA points — n=0, mean=None, median=None, std=None, min=None, max=None
 Full season WA points — n=0, mean=None, median=None, std=None, min=None, max=None
 
-### Men — 110m Hurdles
+### Men — 110m hurdles
 Nationals pool: 28 | Season total: 86
 Nationals top-8 WA points — n=8, mean=738.5, median=749.5, std=70.8, min=598.0, max=846.0
 Full season WA points — n=86, mean=507.2, median=506.5, std=288.3, min=0.0, max=1007.0
@@ -201,12 +201,12 @@ Full season WA points — n=86, mean=507.2, median=506.5, std=288.3, min=0.0, ma
   7. 16.19 | WA=705 | athlete=24415
   8. 16.95 | WA=598 | athlete=25032
 
-### Men — 300m Hurdles
+### Men — 300m hurdles
 Nationals pool: 0 | Season total: 23
 Nationals top-8 WA points — n=0, mean=None, median=None, std=None, min=None, max=None
 Full season WA points — n=23, mean=148.3, median=12.0, std=206.0, min=0.0, max=611.0
 
-### Men — 400m Hurdles
+### Men — 400m hurdles
 Nationals pool: 42 | Season total: 75
 Nationals top-8 WA points — n=8, mean=829.8, median=834.0, std=39.4, min=786.0, max=903.0
 Full season WA points — n=75, mean=556.6, median=584.0, std=194.4, min=0.0, max=903.0
@@ -219,7 +219,7 @@ Full season WA points — n=75, mean=556.6, median=584.0, std=194.4, min=0.0, ma
   7. 57.39 | WA=792 | athlete=3733
   8. 57.53 | WA=786 | athlete=4461
 
-### Women — 100m Hurdles
+### Women — 100m hurdles
 Nationals pool: 26 | Season total: 59
 Nationals top-8 WA points — n=8, mean=665.1, median=657.5, std=54.6, min=609.0, max=780.0
 Full season WA points — n=59, mean=476.7, median=495.0, std=206.4, min=0.0, max=906.0
@@ -232,17 +232,17 @@ Full season WA points — n=59, mean=476.7, median=495.0, std=206.4, min=0.0, ma
   7. 17.58 | WA=612 | athlete=3566
   8. 17.62 | WA=609 | athlete=24605
 
-### Women — 110m Hurdles
+### Women — 110m hurdles
 Nationals pool: 0 | Season total: 0
 Nationals top-8 WA points — n=0, mean=None, median=None, std=None, min=None, max=None
 Full season WA points — n=0, mean=None, median=None, std=None, min=None, max=None
 
-### Women — 300m Hurdles
+### Women — 300m hurdles
 Nationals pool: 0 | Season total: 8
 Nationals top-8 WA points — n=0, mean=None, median=None, std=None, min=None, max=None
 Full season WA points — n=8, mean=168.2, median=58.5, std=200.6, min=0.0, max=443.0
 
-### Women — 400m Hurdles
+### Women — 400m hurdles
 Nationals pool: 23 | Season total: 40
 Nationals top-8 WA points — n=8, mean=799.5, median=804.0, std=46.4, min=732.0, max=876.0
 Full season WA points — n=40, mean=666.0, median=683.5, std=139.6, min=274.0, max=907.0
@@ -255,7 +255,7 @@ Full season WA points — n=40, mean=666.0, median=683.5, std=139.6, min=274.0, 
   7. 1:09.80 | WA=755 | athlete=22369
   8. 1:10.73 | WA=732 | athlete=3977
 
-## Jumps
+## jumps
 
 ### Men — Long Jump
 Nationals pool: 48 | Season total: 122
@@ -341,7 +341,7 @@ Full season WA points — n=45, mean=691.6, median=687.0, std=103.5, min=462.0, 
   9. 1.47m | WA=697 | athlete=5207
   10. 1.47m | WA=697 | athlete=26695
 
-## Throws
+## throws
 
 ### Men — Shot Put
 Nationals pool: 40 | Season total: 102

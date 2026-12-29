@@ -1,0 +1,48 @@
+APPENDIX COPELAND SCORES
+Seasons 2024–2026. Individual events only.
+Copeland score = number of other events beaten head-to-head on WA best-event identity.
+Outdoor distance uses the archived uncorrected steeplechase pairwise files.
+
+Outdoor distance — Men (2024–2026)
+  1500: Copeland 3 (beats 5k, 800, Steeple)
+  5k: Copeland 2 (beats 800, Steeple)
+  800: Copeland 1 (beats Steeple)
+  Steeple: Copeland 0 (beats —)
+
+Outdoor distance — Women (2024–2026)
+  5k: Copeland 3 (beats 1500, 800, Steeple)
+  1500: Copeland 2 (beats 800, Steeple)
+  800: Copeland 1 (beats Steeple)
+  Steeple: Copeland 0 (beats —)
+
+Outdoor sprints — Men (2024–2026)
+  100: Copeland 2 (beats 200, 400)
+  200: Copeland 1 (beats 400)
+  400: Copeland 0 (beats —)
+
+Outdoor sprints — Women (2024–2026)
+  100: Copeland 2 (beats 400, 200)
+  400: Copeland 1 (beats 200)
+  200: Copeland 0 (beats —)
+
+Indoor distance — Men (2024–2026)
+  3k: Copeland 2 (beats 5k, 800)
+  5k: Copeland 2 (beats 800, Mile)
+  800: Copeland 1 (beats Mile)
+  Mile: Copeland 1 (beats 3k)
+
+Indoor distance — Women (2024–2026)
+  5k: Copeland 3 (beats 3k, 800, Mile)
+  3k: Copeland 2 (beats 800, Mile)
+  800: Copeland 1 (beats Mile)
+  Mile: Copeland 0 (beats —)
+
+Indoor sprints — Men (2024–2026)
+  60: Copeland 2 (beats 200, 400)
+  200: Copeland 1 (beats 400)
+  400: Copeland 0 (beats —)
+
+Indoor sprints — Women (2024–2026)
+  60: Copeland 2 (beats 400, 200)
+  400: Copeland 1 (beats 200)
+  200: Copeland 0 (beats —)

@@ -12,9 +12,9 @@ from collections import defaultdict
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
-OUTPUT = ROOT / "RQ1B_Nationals"
+OUTPUT = ROOT / "rq1b_nationals"
 LEGACY_TOP8 = (
-    ROOT.parent / "relays_findings" / "RQ1B_Nationals" / "rq1b_nationals_top8_all_seasons.csv"
+    ROOT.parent / "relays_findings" / "rq1b_nationals" / "rq1b_nationals_top8_all_seasons.csv"
 )
 NEW_TOP8 = OUTPUT / "rq1b_nationals_top8_all_seasons.csv"
 SEASONS = ("2024", "2025", "2026")

@@ -40,7 +40,7 @@ TIME_MODELS_ROOT = Path(__file__).resolve().parents[1]
 OUTPUT_ROOT = Path(__file__).resolve().parent
 MODEL_SEARCH_ROOT = TIME_MODELS_ROOT / "model_search"
 SPEC_ROOT = TIME_MODELS_ROOT / "specialized_time_models"
-SHORT_LONG_ROOT = TIME_MODELS_ROOT / "Short_Long_Specialization_Time_Models"
+SHORT_LONG_ROOT = TIME_MODELS_ROOT / "short_long_specialization_time_models"
 
 sys.path.insert(0, str(PROJECT_ROOT / "relays_findings"))
 sys.path.insert(0, str(TIME_MODELS_ROOT))
@@ -626,7 +626,7 @@ def main() -> None:
         "  combined_strategy_comparison.csv",
         "  combined_within_arm_comparison.csv",
         "",
-        "Source: Combined_Specialization_Time_Models/analyze_combined_specialization.py",
+        "Source: combined_specialization_time_models/analyze_combined_specialization.py",
     ])
 
     findings = [

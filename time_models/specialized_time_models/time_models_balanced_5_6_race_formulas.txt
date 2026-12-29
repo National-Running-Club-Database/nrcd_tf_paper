@@ -1,4 +1,4 @@
-Cross-Event Time Models — Balanced Athletes — 5 or 6 Races Per Season (Sprints & Distance)
+Cross-Event Time Models — Balanced Athletes — 5 or 6 Races Per Season (sprints & distance)
 =============================================================================================
 
 Method:
@@ -79,7 +79,7 @@ Sprints — Men
   Ratio 200m/400m: median 0.447 (IQR 0.446–0.452)
   Median times in sample: 400m 53.12s, 200m 24.10s
 
-Not reported for Sprints — Men (n < 12 balanced athlete-season pairs):
+Not reported for sprints — Men (n < 12 balanced athlete-season pairs):
   100m -> 400m (n=4), 400m -> 100m (n=4)
 
 
@@ -104,7 +104,7 @@ Sprints — Women
   Ratio 100m/200m: median 0.481 (IQR 0.480–0.486)
   Median times in sample: 200m 27.42s, 100m 13.29s
 
-Not reported for Sprints — Women (n < 12 balanced athlete-season pairs):
+Not reported for sprints — Women (n < 12 balanced athlete-season pairs):
   100m -> 400m (n=2), 200m -> 400m (n=2), 400m -> 100m (n=2), 400m -> 200m (n=2)
 
 
@@ -170,7 +170,7 @@ Distance — Men
   Ratio 1500m/800m: median 2.073 (IQR 2.051–2.089)
   Median times in sample: 800m 129.57s, 1500m 269.19s
 
-Not reported for Distance — Men (n < 12 balanced athlete-season pairs):
+Not reported for distance — Men (n < 12 balanced athlete-season pairs):
   800m -> 5000m (n=2), 5000m -> 800m (n=2)
 
 
@@ -210,7 +210,7 @@ Distance — Women
   Ratio 1500m/800m: median 2.077 (IQR 2.063–2.101)
   Median times in sample: 800m 149.75s, 1500m 311.88s
 
-Not reported for Distance — Women (n < 12 balanced athlete-season pairs):
+Not reported for distance — Women (n < 12 balanced athlete-season pairs):
   800m -> 5000m (n=3), 1500m -> 5000m (n=6), 5000m -> 800m (n=3), 5000m -> 1500m (n=6)
 
 Pair summary tables
@@ -245,18 +245,18 @@ Accuracy vs pooled 5-or-6-race models (applied to balanced cohort)
 
   Pair                    Pooled on balanced   Balanced CV   Improvement
   ----------------------  ------------------   -----------   -----------
-  Men Distance 1500m->5000m             19.956s      14.133s       -5.824s
-  Men Distance 800m->1500m              5.048s       2.330s       -2.719s
-  Men Distance 5000m->1500m              4.893s       2.677s       -2.216s
-  Women Distance 800m->1500m              3.625s       1.785s       -1.840s
-  Women Distance 1500m->800m              1.764s       1.095s       -0.670s
-  Men Distance 1500m->800m              1.337s       1.066s       -0.271s
-  Men Sprints 400m->200m              0.318s       0.191s       -0.127s
-  Women Sprints 100m->200m              0.207s       0.161s       -0.046s
-  Men Sprints 200m->100m              0.113s       0.068s       -0.045s
-  Women Sprints 200m->100m              0.101s       0.059s       -0.042s
-  Men Sprints 100m->200m              0.244s       0.214s       -0.030s
-  Men Sprints 200m->400m              0.499s       0.471s       -0.028s
+  Men distance 1500m->5000m             19.956s      14.133s       -5.824s
+  Men distance 800m->1500m              5.048s       2.330s       -2.719s
+  Men distance 5000m->1500m              4.893s       2.677s       -2.216s
+  Women distance 800m->1500m              3.625s       1.785s       -1.840s
+  Women distance 1500m->800m              1.764s       1.095s       -0.670s
+  Men distance 1500m->800m              1.337s       1.066s       -0.271s
+  Men sprints 400m->200m              0.318s       0.191s       -0.127s
+  Women sprints 100m->200m              0.207s       0.161s       -0.046s
+  Men sprints 200m->100m              0.113s       0.068s       -0.045s
+  Women sprints 200m->100m              0.101s       0.059s       -0.042s
+  Men sprints 100m->200m              0.244s       0.214s       -0.030s
+  Men sprints 200m->400m              0.499s       0.471s       -0.028s
 
 When to use these vs other formula sets
 ---------------------------------------

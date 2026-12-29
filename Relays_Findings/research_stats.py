@@ -5,11 +5,11 @@ nationals and RQ1C competitiveness outputs, without re-scraping any source
 data:
 
   1. Kruskal-Wallis test across events for nationals top-8 WA scores, per
-     discipline x gender, using RQ1B_Nationals/rq1b_nationals_top8_all_seasons.csv
+     discipline x gender, using rq1b_nationals/rq1b_nationals_top8_all_seasons.csv
      (does the "8th-place bar" differ meaningfully across events, i.e. are
      some events' national fields systematically deeper/shallower?).
   2. RQ1A = RQ1C agreement rate, per discipline x gender, with a Wilson 95%
-     CI (parsed from RQ1C_Competitiveness/rq1c_competitiveness_analysis.txt).
+     CI (parsed from rq1c_competitiveness/rq1c_competitiveness_analysis.txt).
   3. Individual-vs-relay and individual-vs-individual head-to-head
      competitiveness margins (same source txt): exact binomial test vs.
      50/50 with Cohen's h, mirroring non_relays_findings' improved-RQ1A
@@ -36,8 +36,8 @@ from scipy import stats
 
 OUT_DIR = ROOT / "research"
 PLOT_DIR = OUT_DIR / "plots"
-TOP8_CSV = ROOT / "RQ1B_Nationals" / "rq1b_nationals_top8_all_seasons.csv"
-RQ1C_TXT = ROOT / "RQ1C_Competitiveness" / "rq1c_competitiveness_analysis.txt"
+TOP8_CSV = ROOT / "rq1b_nationals" / "rq1b_nationals_top8_all_seasons.csv"
+RQ1C_TXT = ROOT / "rq1c_competitiveness" / "rq1c_competitiveness_analysis.txt"
 
 ALPHA = 0.05
 Z = 1.959963984540054
@@ -354,8 +354,8 @@ def write_report(kruskal_rows, agreement_rows, margin_rows) -> None:
         "",
         "Scope: lightweight hypothesis tests / CIs layered on top of the existing",
         "RQ1B nationals top-8 and RQ1C competitiveness outputs (relay-inclusive).",
-        "No raw data was re-scraped; numbers derive from RQ1B_Nationals/",
-        "rq1b_nationals_top8_all_seasons.csv and RQ1C_Competitiveness/",
+        "No raw data was re-scraped; numbers derive from rq1b_nationals/",
+        "rq1b_nationals_top8_all_seasons.csv and rq1c_competitiveness/",
         "rq1c_competitiveness_analysis.txt.",
         "",
         "## 1. Kruskal-Wallis across events — nationals top-8 WA scores",
@@ -418,7 +418,7 @@ def write_report(kruskal_rows, agreement_rows, margin_rows) -> None:
             "The Kruskal-Wallis tests confirm nationals top-8 fields are not equally deep",
             "across events within a discipline (the 4x100m/4x400m relay fields are",
             "consistently shallower than their individual-event counterparts, matching the",
-            "RQ1B threshold table in Summary_findings.md). The individual-vs-relay binomial",
+            "RQ1B threshold table in summaryFindings.md). The individual-vs-relay binomial",
             "tests show that in most sprint/hurdle/jump/throw comparisons the relay wins the",
             "margin comparison significantly more than half the time, while distance events",
             "hold their own against 4x400m/4x100m more often.",

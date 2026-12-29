@@ -271,13 +271,13 @@ Indoor Long Jump -> Outdoor Long Jump  (n=29 athlete-seasons, r=0.463)
 Hurdles — Men
 -------------
 
-Indoor 60m Hurdles -> Outdoor 110m Hurdles  (n=35 athlete-seasons, r=0.678)
+Indoor 60m hurdles -> Outdoor 110m hurdles  (n=35 athlete-seasons, r=0.678)
   Pooled model: log_linear
-  Formula: Outdoor 110m Hurdles = exp(-0.443 + 1.480×log(Indoor 60m Hurdles))
+  Formula: Outdoor 110m hurdles = exp(-0.443 + 1.480×log(Indoor 60m hurdles))
   CV median |error| (pooled routing): 0.312s
   Full-sample median |error|: 0.302s
-  Ratio Outdoor 110m Hurdles/Indoor 60m Hurdles: median 1.804 (IQR 1.773–1.843)
-  Median marks: Indoor 60m Hurdles 8.85, Outdoor 110m Hurdles 15.83
+  Ratio Outdoor 110m hurdles/Indoor 60m hurdles: median 1.804 (IQR 1.773–1.843)
+  Median marks: Indoor 60m hurdles 8.85, Outdoor 110m hurdles 15.83
 
   Important features to know
   --------------------------
@@ -287,10 +287,10 @@ Indoor 60m Hurdles -> Outdoor 110m Hurdles  (n=35 athlete-seasons, r=0.678)
       - pair_wa_gap_50: CV 0.155s (Δ +0.156s) ← recommended
 
   How pair_wa_gap_50 alters the formula:
-  • Baseline (pooled): Outdoor 110m Hurdles = exp(-0.443 + 1.480×log(Indoor 60m Hurdles))
+  • Baseline (pooled): Outdoor 110m hurdles = exp(-0.443 + 1.480×log(Indoor 60m hurdles))
   • If |WA(indoor from) − WA(outdoor to)| ≥ 50, use large_gap; else small_gap.
-      [small_gap] n=19: Outdoor 110m Hurdles = exp(0.159 + 1.193×log(Indoor 60m Hurdles))  (full-sample MedAE 0.142s)
-      [large_gap] n=16: Outdoor 110m Hurdles = exp(-0.491 + 1.513×log(Indoor 60m Hurdles))  (full-sample MedAE 0.257s)
+      [small_gap] n=19: Outdoor 110m hurdles = exp(0.159 + 1.193×log(Indoor 60m hurdles))  (full-sample MedAE 0.142s)
+      [large_gap] n=16: Outdoor 110m hurdles = exp(-0.491 + 1.513×log(Indoor 60m hurdles))  (full-sample MedAE 0.257s)
 
 
 Sprints — Women

@@ -25,8 +25,8 @@ from scoring.marks import is_field_event
 
 OUT = ROOT / "scoring" / "output"
 NON_RELAYS = ROOT / "non_relays_findings"
-# Canonical distance + corrected steeplechase WA (supersedes non_relays Distance_Events_Counting)
-NEW_STEEPLE = ROOT / "new_steeplechase_data" / "Distance_Relays_Findings"
+# Canonical distance + corrected steeplechase WA (supersedes non_relays distance_events_counting)
+NEW_STEEPLE = ROOT / "new_steeplechase_data" / "distance_relays_findings"
 SEASONS = ["2024", "2025", "2026"]
 
 # (discipline, base_dir, subfolder_or_None, file_prefix, event_map)
@@ -35,7 +35,7 @@ DISCIPLINES = [
     (
         "Sprints",
         NON_RELAYS,
-        "Sprints_Events_Counting",
+        "sprints_events_counting",
         "Sprinters",
         {3: "100m", 4: "200m", 6: "400m"},
     ),
@@ -49,21 +49,21 @@ DISCIPLINES = [
     (
         "Hurdles",
         NON_RELAYS,
-        "Hurdles_Events_Counting",
+        "hurdles_events_counting",
         "Hurdles",
         {34: "100m Hurdles", 35: "110m Hurdles", 37: "400m Hurdles"},
     ),
     (
         "Jumps",
         NON_RELAYS,
-        "Jumps_Events_Counting",
+        "jumps_events_counting",
         "Jumps",
         {38: "Long Jump", 39: "Triple Jump", 40: "High Jump"},
     ),
     (
         "Throws",
         NON_RELAYS,
-        "Throws_Events_Counting",
+        "throws_events_counting",
         "Throws",
         {41: "Shot Put", 42: "Discus", 43: "Hammer Throw", 45: "Javelin Throw"},
     ),
@@ -175,8 +175,8 @@ def run_comparison() -> dict:
         "Athletes with season bests in ≥2 events in a discipline; best event = max score.",
         "Field events omitted for Purdy/VDOT (undefined).",
         "",
-        "Distance data: new_steeplechase_data/Distance_Relays_Findings",
-        "  (corrected steeplechase WA; supersedes non_relays Distance_Events_Counting).",
+        "Distance data: new_steeplechase_data/distance_relays_findings",
+        "  (corrected steeplechase WA; supersedes non_relays distance_events_counting).",
         "Other disciplines: non_relays_findings/*_Events_Counting.",
         "",
     ]

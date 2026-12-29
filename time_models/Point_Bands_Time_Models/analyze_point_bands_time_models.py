@@ -425,7 +425,7 @@ def write_width_report(result: dict, path: Path) -> None:
         "  • Mean CV across unequal pair sets favors bands that retain easy pairs;",
         "    prefer bands with ≥4 pairs and stable coverage.",
         "",
-        f"Source: Point_Bands_Time_Models/analyze_point_bands_time_models.py (width={width})",
+        f"Source: point_bands_time_models/analyze_point_bands_time_models.py (width={width})",
     ])
     path.write_text("\n".join(lines).rstrip() + "\n")
 
@@ -495,6 +495,11 @@ def write_combined_findings(results: list[dict], path: Path) -> None:
     lines.extend([
         "",
         "See point_band_report_width_*.txt for full leaderboards.",
+        "",
+        "Matched comparison used by the paper (same 18 outdoor pairs):",
+        "  unbanded mean CV MedAE 4.642s → band [800, 1000) 2.838s.",
+        "  The older 6.768s → 2.838s contrast used 24 unbanded pairs and 18 band pairs.",
+        "  See matched_banding_comparison.txt.",
         "Source: analyze_point_bands_time_models.py",
     ])
     path.write_text("\n".join(lines).rstrip() + "\n")

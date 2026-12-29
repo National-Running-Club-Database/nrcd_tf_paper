@@ -19,17 +19,17 @@ Overall (MedAPE preferred; mixed-second MedAE shown for continuity)
 
 Within event group (absolute seconds are more interpretable)
 ------------------------------------------------------------
-  Distance   feature   n=374  MedAE=6.678s [5.517, 8.025]  MedAPE=2.46%
-  Sprints    feature   n=232  MedAE=0.306s [0.241, 0.396]  MedAPE=1.24%
-  Distance   pooled    n=374  MedAE=8.634s [7.706, 9.942]  MedAPE=3.30%
-  Sprints    pooled    n=232  MedAE=0.591s [0.480, 0.729]  MedAPE=2.91%
+  distance   feature   n=374  MedAE=6.678s [5.517, 8.025]  MedAPE=2.46%
+  sprints    feature   n=232  MedAE=0.306s [0.241, 0.396]  MedAPE=1.24%
+  distance   pooled    n=374  MedAE=8.634s [7.706, 9.942]  MedAPE=3.30%
+  sprints    pooled    n=232  MedAE=0.591s [0.480, 0.729]  MedAPE=2.91%
 
 Feature vs pooled (paired Wilcoxon; negative Δ favors feature)
 --------------------------------------------------------------
   all                          n=606  ΔMed|%|=+0.000  p=4.82e-15  feature_better=True
   mode=season_pb               n=606  ΔMed|%|=+0.000  p=4.82e-15  feature_better=True
-  event_group=Distance         n=374  ΔMed|%|=+0.000  p=0.000943  feature_better=True
-  event_group=Sprints          n=232  ΔMed|%|=-0.627  p=2.44e-16  feature_better=True
+  event_group=distance         n=374  ΔMed|%|=+0.000  p=0.000943  feature_better=True
+  event_group=sprints          n=232  ΔMed|%|=-0.627  p=2.44e-16  feature_better=True
   band=750-950                 n=242  ΔMed|%|=-0.015  p=3.16e-08  feature_better=True
   band=800-1000                n=212  ΔMed|%|=+0.000  p=0.00293  feature_better=True
   band=850-1050                n=152  ΔMed|%|=+0.000  p=1.93e-07  feature_better=True

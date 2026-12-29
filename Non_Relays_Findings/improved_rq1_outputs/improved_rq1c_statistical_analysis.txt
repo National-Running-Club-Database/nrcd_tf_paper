@@ -1,7 +1,7 @@
 IMPROVED RQ1C — Competitiveness vs Best Event (Statistical Tests)
 ========================================================================
 
-## Sprints
+## sprints
 
 ### Men
 RQ1A=RQ1C agreement: 608/647 (94.0%), 95% CI [92.0%, 95.8%] | binomial p vs 50%: 2.35e-132
@@ -17,7 +17,7 @@ RQ1A=RQ1C agreement: 265/290 (91.4%), 95% CI [87.9%, 94.5%] | binomial p vs 50%:
     200m: 25/348 (7.2%) | Wilson CI [4.9%, 10.4%]
     400m: 23/246 (9.3%) | Wilson CI [6.3%, 13.6%]
 
-## Distance
+## distance
 
 ### Men
 RQ1A=RQ1C agreement: 728/961 (75.8%), 95% CI [72.9%, 78.5%] | binomial p vs 50%: 6.71e-60
@@ -37,21 +37,21 @@ RQ1A=RQ1C agreement: 291/424 (68.6%), 95% CI [64.2%, 73.1%] | binomial p vs 50%:
     3000m Steeplechase: 22/135 (16.3%) | Wilson CI [11.0%, 23.4%]
   1500m vs 5000m competitiveness margin: 1500m 65, 5000m 79 (ties 0) | p=2.79e-01
 
-## Hurdles
+## hurdles
 
 ### Men
 RQ1A=RQ1C agreement: 76/93 (81.7%), 95% CI [74.2%, 89.2%] | binomial p vs 50%: 4.45e-10
   Nationals clear-rate (Wilson 95% CI; ordered by count clearing bar):
-    110m Hurdles: 38/134 (28.4%) | Wilson CI [21.4%, 36.5%]
-    400m Hurdles: 27/197 (13.7%) | Wilson CI [9.6%, 19.2%]
+    110m hurdles: 38/134 (28.4%) | Wilson CI [21.4%, 36.5%]
+    400m hurdles: 27/197 (13.7%) | Wilson CI [9.6%, 19.2%]
 
 ### Women
 RQ1A=RQ1C agreement: 45/53 (84.9%), 95% CI [75.5%, 94.3%] | binomial p vs 50%: 2.37e-07
   Nationals clear-rate (Wilson 95% CI; ordered by count clearing bar):
-    400m Hurdles: 32/92 (34.8%) | Wilson CI [25.8%, 44.9%]
-    100m Hurdles: 28/106 (26.4%) | Wilson CI [19.0%, 35.5%]
+    400m hurdles: 32/92 (34.8%) | Wilson CI [25.8%, 44.9%]
+    100m hurdles: 28/106 (26.4%) | Wilson CI [19.0%, 35.5%]
 
-## Jumps
+## jumps
 
 ### Men
 RQ1A=RQ1C agreement: 80/106 (75.5%), 95% CI [67.9%, 83.0%] | binomial p vs 50%: 1.43e-07
@@ -67,7 +67,7 @@ RQ1A=RQ1C agreement: 57/73 (78.1%), 95% CI [68.5%, 87.7%] | binomial p vs 50%: 1
     Long Jump: 26/157 (16.6%) | Wilson CI [11.6%, 23.2%]
     Triple Jump: 18/57 (31.6%) | Wilson CI [21.0%, 44.5%]
 
-## Throws
+## throws
 
 ### Men
 RQ1A=RQ1C agreement: 108/112 (96.4%), 95% CI [92.0%, 99.1%] | binomial p vs 50%: 2.48e-27
@@ -81,7 +81,7 @@ RQ1A=RQ1C agreement: 48/73 (65.8%), 95% CI [54.8%, 76.7%] | binomial p vs 50%: 9
     Discus: 25/86 (29.1%) | Wilson CI [20.5%, 39.4%]
     Shot Put: 23/115 (20.0%) | Wilson CI [13.7%, 28.2%]
 
-## Distance — Clear-rate comparisons (Fisher's exact)
+## distance — Clear-rate comparisons (Fisher's exact)
   Men 3000m Steeplechase vs 1500m (n=171): contingency [[7, 9], [4, 151]] | Fisher p=4.13e-06
   Men 5000m vs 1500m (n=437): contingency [[12, 14], [15, 396]] | Fisher p=1.21e-09
   Women 3000m Steeplechase vs 1500m (n=81): contingency [[8, 8], [2, 63]] | Fisher p=1.47e-05

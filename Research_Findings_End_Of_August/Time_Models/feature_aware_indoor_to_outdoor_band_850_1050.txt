@@ -1,3 +1,7 @@
+SUPERSEDED outdoor circular feature-aware catalogs may still appear below.
+Current paper routing is non-circular; see time_models/point_bands_time_models/
+feature_importance_point_band_time_models/.
+
 Feature-Aware Indoor → Outdoor Time Models — WA Band 850-1050 (Width 200)
 =========================================================================
 

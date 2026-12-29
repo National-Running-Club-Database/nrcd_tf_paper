@@ -7,7 +7,7 @@ from collections import defaultdict
 from pathlib import Path
 
 ROOT = Path(__file__).parent
-OUTPUT = ROOT / "RQ1C_Competitiveness"
+OUTPUT = ROOT / "rq1c_competitiveness"
 OUTPUT.mkdir(exist_ok=True)
 
 SEASONS = ["2024", "2025", "2026"]
@@ -44,19 +44,19 @@ THRESHOLDS = {
 }
 
 DISCIPLINES = [
-    ("Sprints", "Sprints_Events_Counting", "Sprinters", {
+    ("Sprints", "sprints_events_counting", "Sprinters", {
         3: "100m", 4: "200m", 6: "400m"
     }, ["100m", "200m", "400m"]),
-    ("Distance", "Distance_Events_Counting", "Distance", {
+    ("Distance", "distance_events_counting", "Distance", {
         9: "800m", 11: "1500m", 17: "5000m", 20: "3000m Steeplechase"
     }, ["800m", "1500m", "3000m Steeplechase", "5000m"]),
-    ("Hurdles", "Hurdles_Events_Counting", "Hurdles", {
+    ("Hurdles", "hurdles_events_counting", "Hurdles", {
         35: "110m Hurdles", 37: "400m Hurdles", 34: "100m Hurdles", 36: "400m Hurdles"
     }, None),
-    ("Jumps", "Jumps_Events_Counting", "Jumps", {
+    ("Jumps", "jumps_events_counting", "Jumps", {
         38: "Long Jump", 39: "Triple Jump", 40: "High Jump"
     }, ["Long Jump", "Triple Jump", "High Jump"]),
-    ("Throws", "Throws_Events_Counting", "Throws", {
+    ("Throws", "throws_events_counting", "Throws", {
         41: "Shot Put", 42: "Discus"
     }, ["Shot Put", "Discus"]),
 ]
@@ -216,7 +216,7 @@ def main():
     lines.append("=" * 70)
     for gender in ("Men", "Women"):
         em = {9: "800m", 11: "1500m", 17: "5000m", 20: "3000m Steeplechase"}
-        ab = athlete_event_bests(load_combined("Distance_Events_Counting", "Distance", gender, em), em, gender)
+        ab = athlete_event_bests(load_combined("distance_events_counting", "Distance", gender, em), em, gender)
         lines.append(f"\n### {gender}")
         for ev_a, ev_b in [
             ("800m", "1500m"), ("1500m", "5000m"), ("800m", "5000m"),

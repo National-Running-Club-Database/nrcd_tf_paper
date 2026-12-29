@@ -4,7 +4,7 @@ Relay events ranked by team result_time; WA points are team scores.
 
 ## Men
 
-### Sprints — Men — 100m
+### sprints — Men — 100m
 Nationals pool: 114 | Season total: 530
 Nationals top-8 WA points — n=9, mean=847.7, median=825.0, std=36.2, min=820.0, max=916.0
 Full season WA points — n=529, mean=609.5, median=630.0, std=186.9, min=3.0, max=1040.0
@@ -18,7 +18,7 @@ Full season WA points — n=529, mean=609.5, median=630.0, std=186.9, min=3.0, m
   8. 11.22 | WA=820 | athlete=5246
   9. 11.22 | WA=820 | athlete=3871
 
-### Sprints — Men — 200m
+### sprints — Men — 200m
 Nationals pool: 138 | Season total: 537
 Nationals top-8 WA points — n=8, mean=851.1, median=835.5, std=46.3, min=821.0, max=961.0
 Full season WA points — n=536, mean=593.8, median=613.0, std=182.8, min=5.0, max=985.0
@@ -31,7 +31,7 @@ Full season WA points — n=536, mean=593.8, median=613.0, std=182.8, min=5.0, m
   7. 22.74 | WA=825 | athlete=3871
   8. 22.77 | WA=821 | athlete=5238
 
-### Sprints — Men — 400m
+### sprints — Men — 400m
 Nationals pool: 103 | Season total: 395
 Nationals top-8 WA points — n=8, mean=789.8, median=783.0, std=63.2, min=730.0, max=924.0
 Full season WA points — n=395, mean=518.5, median=546.0, std=191.6, min=13.0, max=938.0
@@ -44,7 +44,7 @@ Full season WA points — n=395, mean=518.5, median=546.0, std=191.6, min=13.0, 
   7. 52.15 | WA=735 | athlete=3508
   8. 52.24 | WA=730 | athlete=5248
 
-### Distance — Men — 800m
+### distance — Men — 800m
 Nationals pool: 189 | Season total: 688
 Nationals top-8 WA points — n=8, mean=864.8, median=868.0, std=29.8, min=823.0, max=896.0
 Full season WA points — n=684, mean=499.7, median=505.5, std=216.6, min=12.0, max=915.0
@@ -57,7 +57,7 @@ Full season WA points — n=684, mean=499.7, median=505.5, std=216.6, min=12.0, 
   7. 1:57.28 | WA=829 | athlete=530
   8. 1:57.50 | WA=823 | athlete=1552
 
-### Distance — Men — 1500m
+### distance — Men — 1500m
 Nationals pool: 246 | Season total: 895
 Nationals top-8 WA points — n=8, mean=819.8, median=818.5, std=24.4, min=786.0, max=867.0
 Full season WA points — n=892, mean=477.2, median=482.0, std=201.8, min=2.0, max=919.0
@@ -70,7 +70,7 @@ Full season WA points — n=892, mean=477.2, median=482.0, std=201.8, min=2.0, m
   7. 4:04.93 | WA=797 | athlete=130
   8. 4:05.89 | WA=786 | athlete=4368
 
-### Distance — Men — 5000m
+### distance — Men — 5000m
 Nationals pool: 142 | Season total: 525
 Nationals top-8 WA points — n=8, mean=825.4, median=827.5, std=7.7, min=815.0, max=836.0
 Full season WA points — n=525, mean=501.1, median=533.0, std=192.8, min=10.0, max=967.0
@@ -83,7 +83,7 @@ Full season WA points — n=525, mean=501.1, median=533.0, std=192.8, min=10.0, 
   7. 14:57.56 | WA=817 | athlete=2584
   8. 14:58.18 | WA=815 | athlete=1522
 
-### Distance — Men — 3000m Steeplechase
+### distance — Men — 3000m Steeplechase
 Nationals pool: 40 | Season total: 161
 Nationals top-8 WA points — n=8, mean=541.4, median=545.0, std=47.2, min=484.0, max=611.0
 Full season WA points — n=150, mean=217.4, median=198.0, std=152.5, min=1.0, max=611.0
@@ -96,7 +96,7 @@ Full season WA points — n=150, mean=217.4, median=198.0, std=152.5, min=1.0, m
   7. 9:56.53 | WA=493 | athlete=1998
   8. 9:58.82 | WA=484 | athlete=1992
 
-### Jumps — Men — Long Jump
+### jumps — Men — Long Jump
 Nationals pool: 33 | Season total: 143
 Nationals top-8 WA points — n=8, mean=823.4, median=834.5, std=43.8, min=752.0, max=884.0
 Full season WA points — n=143, mean=628.6, median=658.0, std=154.8, min=96.0, max=884.0
@@ -109,7 +109,7 @@ Full season WA points — n=143, mean=628.6, median=658.0, std=154.8, min=96.0, 
   7. 6.32m | WA=775 | athlete=4419
   8. 6.21m | WA=752 | athlete=4378
 
-### Jumps — Men — Triple Jump
+### jumps — Men — Triple Jump
 Nationals pool: 18 | Season total: 59
 Nationals top-8 WA points — n=8, mean=732.8, median=719.5, std=50.5, min=677.0, max=819.0
 Full season WA points — n=59, mean=642.8, median=652.0, std=113.2, min=274.0, max=881.0
@@ -122,7 +122,7 @@ Full season WA points — n=59, mean=642.8, median=652.0, std=113.2, min=274.0, 
   7. 12.37m | WA=680 | athlete=3512
   8. 12.34m | WA=677 | athlete=5225
 
-### Jumps — Men — High Jump
+### jumps — Men — High Jump
 Nationals pool: 19 | Season total: 66
 Nationals top-8 WA points — n=9, mean=738.9, median=732.0, std=53.1, min=689.0, max=810.0
 Full season WA points — n=66, mean=672.5, median=689.0, std=121.4, min=410.0, max=905.0
@@ -136,7 +136,7 @@ Full season WA points — n=66, mean=672.5, median=689.0, std=121.4, min=410.0, 
   8. 1.75m | WA=689 | athlete=5502
   9. 1.75m | WA=689 | athlete=4462
 
-### Throws — Men — Shot Put
+### throws — Men — Shot Put
 Nationals pool: 35 | Season total: 132
 Nationals top-8 WA points — n=8, mean=690.5, median=695.5, std=53.3, min=612.0, max=776.0
 Full season WA points — n=132, mean=551.5, median=556.5, std=124.7, min=246.0, max=828.0
@@ -149,7 +149,7 @@ Full season WA points — n=132, mean=551.5, median=556.5, std=124.7, min=246.0,
   7. 11.81m | WA=634 | athlete=4425
   8. 11.43m | WA=612 | athlete=4850
 
-### Throws — Men — Discus
+### throws — Men — Discus
 Nationals pool: 26 | Season total: 114
 Nationals top-8 WA points — n=8, mean=717.0, median=701.0, std=65.7, min=633.0, max=841.0
 Full season WA points — n=114, mean=565.9, median=605.5, std=154.5, min=178.0, max=842.0
@@ -162,17 +162,17 @@ Full season WA points — n=114, mean=565.9, median=605.5, std=154.5, min=178.0,
   7. 37.90m | WA=656 | athlete=5229
   8. 36.63m | WA=633 | athlete=5242
 
-### Throws — Men — Hammer Throw
+### throws — Men — Hammer Throw
 Nationals pool: 0 | Season total: 8
 Nationals top-8 WA points — n=0, mean=None, median=None, std=None, min=None, max=None
 Full season WA points — n=8, mean=540.9, median=594.5, std=120.3, min=312.0, max=647.0
 
-### Throws — Men — Javelin Throw
+### throws — Men — Javelin Throw
 Nationals pool: 0 | Season total: 17
 Nationals top-8 WA points — n=0, mean=None, median=None, std=None, min=None, max=None
 Full season WA points — n=17, mean=392.0, median=404.0, std=133.4, min=113.0, max=711.0
 
-### Hurdles — Men — 110m Hurdles
+### hurdles — Men — 110m hurdles
 Nationals pool: 28 | Season total: 88
 Nationals top-8 WA points — n=8, mean=728.2, median=746.0, std=60.1, min=651.0, max=790.0
 Full season WA points — n=87, mean=500.9, median=562.0, std=249.8, min=13.0, max=942.0
@@ -185,7 +185,7 @@ Full season WA points — n=87, mean=500.9, median=562.0, std=249.8, min=13.0, m
   7. 16.52 | WA=658 | athlete=3722
   8. 16.57 | WA=651 | athlete=5252
 
-### Hurdles — Men — 400m Hurdles
+### hurdles — Men — 400m hurdles
 Nationals pool: 23 | Season total: 103
 Nationals top-8 WA points — n=8, mean=674.8, median=671.0, std=65.2, min=600.0, max=774.0
 Full season WA points — n=101, mean=503.4, median=533.0, std=226.5, min=18.0, max=950.0
@@ -259,7 +259,7 @@ Full season WA points — n=0, mean=None, median=None, std=None, min=None, max=N
 
 ## Women
 
-### Sprints — Women — 100m
+### sprints — Women — 100m
 Nationals pool: 65 | Season total: 218
 Nationals top-8 WA points — n=8, mean=877.4, median=878.5, std=35.7, min=826.0, max=935.0
 Full season WA points — n=218, mean=646.3, median=659.0, std=155.1, min=75.0, max=935.0
@@ -272,7 +272,7 @@ Full season WA points — n=218, mean=646.3, median=659.0, std=155.1, min=75.0, 
   7. 12.81 | WA=835 | athlete=3972
   8. 12.86 | WA=826 | athlete=3650
 
-### Sprints — Women — 200m
+### sprints — Women — 200m
 Nationals pool: 70 | Season total: 228
 Nationals top-8 WA points — n=8, mean=802.4, median=785.5, std=37.4, min=777.0, max=880.0
 Full season WA points — n=228, mean=586.6, median=593.0, std=153.7, min=76.0, max=892.0
@@ -285,7 +285,7 @@ Full season WA points — n=228, mean=586.6, median=593.0, std=153.7, min=76.0, 
   7. 26.85 | WA=778 | athlete=3650
   8. 26.87 | WA=777 | athlete=4162
 
-### Sprints — Women — 400m
+### sprints — Women — 400m
 Nationals pool: 57 | Season total: 170
 Nationals top-8 WA points — n=8, mean=781.8, median=770.5, std=42.0, min=751.0, max=880.0
 Full season WA points — n=169, mean=615.5, median=643.0, std=149.4, min=118.0, max=928.0
@@ -298,7 +298,7 @@ Full season WA points — n=169, mean=615.5, median=643.0, std=149.4, min=118.0,
   7. 1:02.58 | WA=752 | athlete=1945
   8. 1:02.63 | WA=751 | athlete=4289
 
-### Distance — Women — 800m
+### distance — Women — 800m
 Nationals pool: 92 | Season total: 280
 Nationals top-8 WA points — n=8, mean=740.9, median=726.5, std=39.4, min=709.0, max=830.0
 Full season WA points — n=279, mean=485.5, median=498.0, std=173.8, min=31.0, max=830.0
@@ -311,7 +311,7 @@ Full season WA points — n=279, mean=485.5, median=498.0, std=173.8, min=31.0, 
   7. 2:28.22 | WA=712 | athlete=291
   8. 2:28.45 | WA=709 | athlete=620
 
-### Distance — Women — 1500m
+### distance — Women — 1500m
 Nationals pool: 98 | Season total: 391
 Nationals top-8 WA points — n=8, mean=750.6, median=746.5, std=29.1, min=711.0, max=809.0
 Full season WA points — n=391, mean=520.4, median=523.0, std=158.3, min=89.0, max=975.0
@@ -324,7 +324,7 @@ Full season WA points — n=391, mean=520.4, median=523.0, std=158.3, min=89.0, 
   7. 5:05.96 | WA=733 | athlete=1930
   8. 5:09.60 | WA=711 | athlete=234
 
-### Distance — Women — 5000m
+### distance — Women — 5000m
 Nationals pool: 63 | Season total: 223
 Nationals top-8 WA points — n=8, mean=818.9, median=799.0, std=50.3, min=771.0, max=907.0
 Full season WA points — n=223, mean=617.0, median=606.0, std=132.8, min=172.0, max=929.0
@@ -337,7 +337,7 @@ Full season WA points — n=223, mean=617.0, median=606.0, std=132.8, min=172.0,
   7. 18:39.78 | WA=776 | athlete=65
   8. 18:42.56 | WA=771 | athlete=567
 
-### Distance — Women — 3000m Steeplechase
+### distance — Women — 3000m Steeplechase
 Nationals pool: 21 | Season total: 78
 Nationals top-8 WA points — n=8, mean=548.2, median=546.5, std=33.6, min=502.0, max=590.0
 Full season WA points — n=78, mean=344.2, median=341.5, std=136.2, min=53.0, max=606.0
@@ -350,7 +350,7 @@ Full season WA points — n=78, mean=344.2, median=341.5, std=136.2, min=53.0, m
   7. 12:37.07 | WA=508 | athlete=1748
   8. 12:39.60 | WA=502 | athlete=3098
 
-### Jumps — Women — Long Jump
+### jumps — Women — Long Jump
 Nationals pool: 30 | Season total: 126
 Nationals top-8 WA points — n=8, mean=850.8, median=835.5, std=57.7, min=798.0, max=960.0
 Full season WA points — n=126, mean=661.4, median=665.0, std=120.6, min=273.0, max=986.0
@@ -363,7 +363,7 @@ Full season WA points — n=126, mean=661.4, median=665.0, std=120.6, min=273.0,
   7. 5.08m | WA=798 | athlete=5510
   8. 5.08m | WA=798 | athlete=4290
 
-### Jumps — Women — Triple Jump
+### jumps — Women — Triple Jump
 Nationals pool: 20 | Season total: 55
 Nationals top-8 WA points — n=8, mean=835.8, median=811.0, std=59.8, min=766.0, max=927.0
 Full season WA points — n=55, mean=726.8, median=707.0, std=103.8, min=530.0, max=956.0
@@ -376,7 +376,7 @@ Full season WA points — n=55, mean=726.8, median=707.0, std=103.8, min=530.0, 
   7. 10.76m | WA=789 | athlete=5510
   8. 10.53m | WA=766 | athlete=4260
 
-### Jumps — Women — High Jump
+### jumps — Women — High Jump
 Nationals pool: 23 | Season total: 62
 Nationals top-8 WA points — n=10, mean=720.6, median=697.0, std=33.5, min=697.0, max=792.0
 Full season WA points — n=62, mean=628.4, median=621.5, std=99.8, min=324.0, max=820.0
@@ -391,7 +391,7 @@ Full season WA points — n=62, mean=628.4, median=621.5, std=99.8, min=324.0, m
   9. 1.47m | WA=697 | athlete=5481
   10. 1.47m | WA=697 | athlete=3825
 
-### Throws — Women — Shot Put
+### throws — Women — Shot Put
 Nationals pool: 28 | Season total: 96
 Nationals top-8 WA points — n=8, mean=607.1, median=585.5, std=56.7, min=556.0, max=732.0
 Full season WA points — n=96, mean=480.9, median=474.0, std=97.1, min=251.0, max=732.0
@@ -404,7 +404,7 @@ Full season WA points — n=96, mean=480.9, median=474.0, std=97.1, min=251.0, m
   7. 9.70m | WA=567 | athlete=4275
   8. 9.53m | WA=556 | athlete=5209
 
-### Throws — Women — Discus
+### throws — Women — Discus
 Nationals pool: 24 | Season total: 72
 Nationals top-8 WA points — n=8, mean=557.0, median=557.0, std=42.0, min=493.0, max=613.0
 Full season WA points — n=72, mean=434.5, median=446.0, std=107.5, min=175.0, max=617.0
@@ -417,17 +417,17 @@ Full season WA points — n=72, mean=434.5, median=446.0, std=107.5, min=175.0, 
   7. 30.12m | WA=524 | athlete=3669
   8. 28.42m | WA=493 | athlete=4294
 
-### Throws — Women — Hammer Throw
+### throws — Women — Hammer Throw
 Nationals pool: 0 | Season total: 2
 Nationals top-8 WA points — n=0, mean=None, median=None, std=None, min=None, max=None
 Full season WA points — n=2, mean=351.0, median=351.0, std=76.4, min=297.0, max=405.0
 
-### Throws — Women — Javelin Throw
+### throws — Women — Javelin Throw
 Nationals pool: 0 | Season total: 11
 Nationals top-8 WA points — n=0, mean=None, median=None, std=None, min=None, max=None
 Full season WA points — n=11, mean=387.3, median=394.0, std=69.8, min=299.0, max=503.0
 
-### Hurdles — Women — 100m Hurdles
+### hurdles — Women — 100m hurdles
 Nationals pool: 25 | Season total: 82
 Nationals top-8 WA points — n=8, mean=690.1, median=646.0, std=88.0, min=612.0, max=843.0
 Full season WA points — n=82, mean=516.3, median=515.5, std=175.8, min=193.0, max=882.0
@@ -440,7 +440,7 @@ Full season WA points — n=82, mean=516.3, median=515.5, std=175.8, min=193.0, 
   7. 17.48 | WA=622 | athlete=1054
   8. 17.58 | WA=612 | athlete=3975
 
-### Hurdles — Women — 400m Hurdles
+### hurdles — Women — 400m hurdles
 Nationals pool: 17 | Season total: 50
 Nationals top-8 WA points — n=8, mean=689.8, median=681.5, std=69.3, min=577.0, max=804.0
 Full season WA points — n=50, mean=577.5, median=581.0, std=164.4, min=178.0, max=912.0

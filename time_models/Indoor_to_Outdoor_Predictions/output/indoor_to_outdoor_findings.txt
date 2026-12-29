@@ -9,15 +9,15 @@ with both marks in the same year (2024–2026).
 
 Model: outdoor = intercept + slope × indoor
 Track events: times in seconds (lower better). Field: marks in meters (higher better).
-Indoor 60m = running_event_id 2; Indoor 60m Hurdles = 33.
+Indoor 60m = running_event_id 2; Indoor 60m hurdles = 33.
 
 Pairs requested
 ---------------
-Sprints: 60m→100m, 200m→200m, 400m→400m
-Distance: 800→800, Mile→1500, 3000→5000, 3000→1500, 3000→Steeple, 5000→5000
-Jumps: LJ→LJ, TJ→TJ, HJ→HJ
-Hurdles: Women 60H→100H; Men 60H→110H
-Throws: SP→SP
+sprints: 60m→100m, 200m→200m, 400m→400m
+distance: 800→800, Mile→1500, 3000→5000, 3000→1500, 3000→Steeple, 5000→5000
+jumps: LJ→LJ, TJ→TJ, HJ→HJ
+hurdles: Women 60H→100H; Men 60H→110H
+throws: SP→SP
 
 Men
 ----------------------------------------
@@ -69,9 +69,9 @@ Men
     n=52  r=0.799  MedAE=0.047  MAPE=3.30%  indoor-only preds=66
     Outdoor High Jump = 0.3644 + 0.7938 × Indoor High Jump  (m)
 
-  Indoor 60m Hurdles → Outdoor 110m Hurdles
+  Indoor 60m hurdles → Outdoor 110m hurdles
     n=85  r=0.812  MedAE=0.505  MAPE=4.32%  indoor-only preds=101
-    Outdoor 110m Hurdles = 1.0316 + 1.7377 × Indoor 60m Hurdles  (s)
+    Outdoor 110m hurdles = 1.0316 + 1.7377 × Indoor 60m hurdles  (s)
 
   Indoor Shot Put → Outdoor Shot Put
     n=113  r=0.928  MedAE=0.459  MAPE=5.60%  indoor-only preds=117
@@ -127,9 +127,9 @@ Women
     n=46  r=0.759  MedAE=0.034  MAPE=3.19%  indoor-only preds=50
     Outdoor High Jump = 0.2521 + 0.8230 × Indoor High Jump  (m)
 
-  Indoor 60m Hurdles → Outdoor 100m Hurdles
+  Indoor 60m hurdles → Outdoor 100m hurdles
     n=70  r=0.844  MedAE=0.492  MAPE=3.33%  indoor-only preds=79
-    Outdoor 100m Hurdles = 4.0895 + 1.2991 × Indoor 60m Hurdles  (s)
+    Outdoor 100m hurdles = 4.0895 + 1.2991 × Indoor 60m hurdles  (s)
 
   Indoor Shot Put → Outdoor Shot Put
     n=73  r=0.847  MedAE=0.411  MAPE=6.13%  indoor-only preds=58
@@ -149,7 +149,7 @@ Example predictions (median indoor mark in paired sample)
   Men Indoor Long Jump 5.94m → pred 5.99m (actual 5.97m)
   Men Indoor Triple Jump 12.39m → pred 12.58m (actual 12.29m)
   Men Indoor High Jump 1.78m → pred 1.78m (actual 1.70m)
-  Men Indoor 60m Hurdles 9.02 → pred 16.71 (actual 16.89)
+  Men Indoor 60m hurdles 9.02 → pred 16.71 (actual 16.89)
   Men Indoor Shot Put 11.25m → pred 11.23m (actual 11.12m)
   Women Indoor 60m 8.61 → pred 13.72 (actual 13.56)
   Women Indoor 200m 29.24 → pred 28.77 (actual 28.52)
@@ -163,7 +163,7 @@ Example predictions (median indoor mark in paired sample)
   Women Indoor Long Jump 4.47m → pred 4.61m (actual 4.73m)
   Women Indoor Triple Jump 9.80m → pred 9.98m (actual 10.12m)
   Women Indoor High Jump 1.45m → pred 1.45m (actual 1.56m)
-  Women Indoor 60m Hurdles 10.65 → pred 17.93 (actual 18.46)
+  Women Indoor 60m hurdles 10.65 → pred 17.93 (actual 18.46)
   Women Indoor Shot Put 8.99m → pred 8.98m (actual 9.04m)
 
 Artifacts
@@ -172,7 +172,7 @@ Artifacts
   output/indoor_to_outdoor_predictions.csv — athlete-level predictions
   output/indoor_to_outdoor_summary.csv     — fit quality summary
   output/indoor_to_outdoor_findings.txt
-  output/Summary_findings.md
+  output/summaryFindings.md
 
-Run: python time_models/Indoor_to_Outdoor_Predictions/main.py
+Run: python time_models/indoor_to_outdoor_predictions/main.py
 

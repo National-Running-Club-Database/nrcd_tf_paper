@@ -610,7 +610,7 @@ def write_reports(
         "How should an athlete's indoor (Dec–Mar) and early outdoor (pre-April",
         "nationals) calendars be structured *together* to maximize nationals margin?",
         "",
-        "Why this differs from outdoor-only Meet_Calendar_Analysis",
+        "Why this differs from outdoor-only meet_calendar_analysis",
         "---------------------------------------------------------",
         "Outdoor pre-nationals runway is extremely short (modal = 1 meet). Indoor is",
         "where most race volume lives (median ~1–2 meets, mean ~1.6, tail to 5–7).",
@@ -779,7 +779,7 @@ def write_reports(
         "  output/combined_policy_comparison.csv",
         "  output/combined_policy_by_discipline.csv",
         "  output/interplay_findings.txt",
-        "  output/Summary_findings.md",
+        "  output/summaryFindings.md",
         "",
     ]
     (OUT / "interplay_findings.txt").write_text("\n".join(lines) + "\n")
@@ -887,13 +887,13 @@ def write_reports(
         "## Run",
         "",
         "```bash",
-        "python Meet_Calendar_Analysis/Indoor_Outdoor_Calendar_Interplay/analyze_interplay.py",
+        "python meet_calendar_analysis/indoor_outdoor_calendar_interplay/analyze_interplay.py",
         "```",
         "",
     ]
-    (OUT / "Summary_findings.md").write_text("\n".join(md) + "\n")
+    (OUT / "summaryFindings.md").write_text("\n".join(md) + "\n")
     print(f"Wrote {OUT / 'interplay_findings.txt'}")
-    print(f"Wrote {OUT / 'Summary_findings.md'}")
+    print(f"Wrote {OUT / 'summaryFindings.md'}")
 
 
 def main(argv: list[str] | None = None) -> None:

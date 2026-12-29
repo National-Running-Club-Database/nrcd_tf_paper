@@ -6,7 +6,7 @@ Significance level α = 0.05; multiple comparisons corrected via Benjamini-Hochb
 IMPROVED RQ1A — Best Event Specialization (2024–2026 Combined)
 ========================================================================
 
-## Sprints
+## sprints
 
 ### Men (n=1248)
 Chi-square vs uniform best-event distribution: χ²=16.88, df=2, p=2.16e-04
@@ -30,7 +30,7 @@ Chi-square vs uniform best-event distribution: χ²=55.31, df=2, p=9.76e-13
     100m vs 400m: 34-26 (ties 0, n=60) | p=3.66e-01, Cohen's h=0.134 ns
     200m vs 400m: 34-94 (ties 2, n=128) | p=1.09e-07, Cohen's h=-0.488 ***
 
-## Distance
+## distance
 
 ### Men (n=1933)
 Chi-square vs uniform best-event distribution: χ²=644.58, df=3, p=2.18e-139
@@ -62,25 +62,25 @@ Chi-square vs uniform best-event distribution: χ²=350.53, df=3, p=1.14e-75
     1500m vs 5000m: 55-89 (ties 0, n=144) | p=5.77e-03, Cohen's h=-0.238 **
     3000m Steeplechase vs 5000m: 1-43 (ties 0, n=44) | p=5.12e-12, Cohen's h=-1.268 ***
 
-## Hurdles
+## hurdles
 
 ### Men (n=238)
 Chi-square vs uniform best-event distribution: χ²=38.62, df=2, p=4.10e-09
-  400m Hurdles: 163 (68.5%) | 95% bootstrap CI [62.6%, 74.4%]
-  110m Hurdles: 75 (31.5%) | 95% bootstrap CI [25.6%, 37.4%]
+  400m hurdles: 163 (68.5%) | 95% bootstrap CI [62.6%, 74.4%]
+  110m hurdles: 75 (31.5%) | 95% bootstrap CI [25.6%, 37.4%]
 
   Pairwise head-to-head (exact binomial vs 50/50 null):
-    110m Hurdles vs 400m Hurdles: 20-59 (ties 14, n=79) | p=1.30e-05, Cohen's h=-0.516 ***
+    110m hurdles vs 400m hurdles: 20-59 (ties 14, n=79) | p=1.30e-05, Cohen's h=-0.516 ***
 
 ### Women (n=145)
 Chi-square vs uniform best-event distribution: χ²=0.08, df=2, p=9.60e-01
-  400m Hurdles: 74 (51.0%) | 95% bootstrap CI [43.4%, 59.3%]
-  100m Hurdles: 71 (49.0%) | 95% bootstrap CI [40.7%, 57.2%]
+  400m hurdles: 74 (51.0%) | 95% bootstrap CI [43.4%, 59.3%]
+  100m hurdles: 71 (49.0%) | 95% bootstrap CI [40.7%, 57.2%]
 
   Pairwise head-to-head (exact binomial vs 50/50 null):
-    100m Hurdles vs 400m Hurdles: 17-35 (ties 1, n=52) | p=1.75e-02, Cohen's h=-0.353 *
+    100m hurdles vs 400m hurdles: 17-35 (ties 1, n=52) | p=1.75e-02, Cohen's h=-0.353 *
 
-## Jumps
+## jumps
 
 ### Men (n=318)
 Chi-square vs uniform best-event distribution: χ²=121.30, df=2, p=4.57e-27
@@ -104,7 +104,7 @@ Chi-square vs uniform best-event distribution: χ²=62.00, df=2, p=3.44e-14
     Long Jump vs High Jump: 24-15 (ties 0, n=39) | p=2.00e-01, Cohen's h=0.233 ns
     Triple Jump vs High Jump: 14-4 (ties 0, n=18) | p=3.09e-02, Cohen's h=0.589 *
 
-## Throws
+## throws
 
 ### Men (n=191)
 Chi-square vs uniform best-event distribution: χ²=26.39, df=1, p=2.79e-07
@@ -144,10 +144,10 @@ IMPROVED RQ1B — Nationals Top-8 vs Full Season (Statistical Tests)
   Women 1500m: Mann-Whitney U (nat>season) p=1.15e-05, rank-biserial r=-0.874, Cohen's d=1.45 *** | nat median=746, season median=523
   Women 5000m: Mann-Whitney U (nat>season) p=2.34e-05, rank-biserial r=-0.848, Cohen's d=1.52 *** | nat median=799, season median=606
   Women 3000m Steeplechase: Mann-Whitney U (nat>season) p=5.37e-05, rank-biserial r=-0.837, Cohen's d=1.50 *** | nat median=546, season median=342
-  Men 110m Hurdles: Mann-Whitney U (nat>season) p=2.23e-03, rank-biserial r=-0.611, Cohen's d=0.92 ** | nat median=746, season median=560
-  Men 400m Hurdles: Mann-Whitney U (nat>season) p=1.15e-02, rank-biserial r=-0.485, Cohen's d=0.77 * | nat median=671, season median=530
-  Women 100m Hurdles: Mann-Whitney U (nat>season) p=2.19e-03, rank-biserial r=-0.614, Cohen's d=0.99 ** | nat median=646, season median=516
-  Women 400m Hurdles: Mann-Whitney U (nat>season) p=1.61e-02, rank-biserial r=-0.478, Cohen's d=0.68 * | nat median=682, season median=581
+  Men 110m hurdles: Mann-Whitney U (nat>season) p=2.23e-03, rank-biserial r=-0.611, Cohen's d=0.92 ** | nat median=746, season median=560
+  Men 400m hurdles: Mann-Whitney U (nat>season) p=1.15e-02, rank-biserial r=-0.485, Cohen's d=0.77 * | nat median=671, season median=530
+  Women 100m hurdles: Mann-Whitney U (nat>season) p=2.19e-03, rank-biserial r=-0.614, Cohen's d=0.99 ** | nat median=646, season median=516
+  Women 400m hurdles: Mann-Whitney U (nat>season) p=1.61e-02, rank-biserial r=-0.478, Cohen's d=0.68 * | nat median=682, season median=581
   Men Long Jump: Mann-Whitney U (nat>season) p=2.70e-05, rank-biserial r=-0.851, Cohen's d=1.26 *** | nat median=834, season median=658
   Men Triple Jump: Mann-Whitney U (nat>season) p=3.20e-03, rank-biserial r=-0.600, Cohen's d=0.79 ** | nat median=720, season median=652
   Men High Jump: Mann-Whitney U (nat>season) p=4.08e-02, rank-biserial r=-0.360, Cohen's d=0.55 * | nat median=732, season median=689
@@ -173,10 +173,10 @@ IMPROVED RQ1B — Nationals Top-8 vs Full Season (Statistical Tests)
   Women 800m: Mann-Whitney U (nat>season) p=3.16e-06, rank-biserial r=-0.939, Cohen's d=1.54 *** | nat median=801, season median=522
   Women 1500m: Mann-Whitney U (nat>season) p=2.99e-06, rank-biserial r=-0.942, Cohen's d=1.73 *** | nat median=852, season median=548
   Women 3000m Steeplechase: Mann-Whitney U (nat>season) p=4.46e-04, rank-biserial r=-0.736, Cohen's d=1.28 *** | nat median=554, season median=353
-  Men 110m Hurdles: Mann-Whitney U (nat>season) p=1.48e-02, rank-biserial r=-0.468, Cohen's d=0.80 * | nat median=750, season median=506
-  Men 400m Hurdles: Mann-Whitney U (nat>season) p=2.73e-05, rank-biserial r=-0.873, Cohen's d=1.41 *** | nat median=834, season median=584
-  Women 100m Hurdles: Mann-Whitney U (nat>season) p=1.50e-03, rank-biserial r=-0.653, Cohen's d=0.91 ** | nat median=658, season median=495
-  Women 400m Hurdles: Mann-Whitney U (nat>season) p=1.75e-03, rank-biserial r=-0.663, Cohen's d=0.96 ** | nat median=804, season median=684
+  Men 110m hurdles: Mann-Whitney U (nat>season) p=1.48e-02, rank-biserial r=-0.468, Cohen's d=0.80 * | nat median=750, season median=506
+  Men 400m hurdles: Mann-Whitney U (nat>season) p=2.73e-05, rank-biserial r=-0.873, Cohen's d=1.41 *** | nat median=834, season median=584
+  Women 100m hurdles: Mann-Whitney U (nat>season) p=1.50e-03, rank-biserial r=-0.653, Cohen's d=0.91 ** | nat median=658, season median=495
+  Women 400m hurdles: Mann-Whitney U (nat>season) p=1.75e-03, rank-biserial r=-0.663, Cohen's d=0.96 ** | nat median=804, season median=684
   Men Long Jump: Mann-Whitney U (nat>season) p=9.24e-06, rank-biserial r=-0.907, Cohen's d=1.32 *** | nat median=845, season median=665
   Men Triple Jump: Mann-Whitney U (nat>season) p=2.59e-03, rank-biserial r=-0.620, Cohen's d=0.80 ** | nat median=780, season median=706
   Men High Jump: Mann-Whitney U (nat>season) p=5.09e-04, rank-biserial r=-0.613, Cohen's d=0.96 *** | nat median=801, season median=672
@@ -203,10 +203,10 @@ IMPROVED RQ1B — Nationals Top-8 vs Full Season (Statistical Tests)
   Women 1500m: Mann-Whitney U (nat>season) p=2.15e-06, rank-biserial r=-0.951, Cohen's d=1.85 *** | nat median=864, season median=551
   Women 5000m: Mann-Whitney U (nat>season) p=5.10e-06, rank-biserial r=-0.923, Cohen's d=1.82 *** | nat median=903, season median=637
   Women 3000m Steeplechase: Mann-Whitney U (nat>season) p=3.16e-05, rank-biserial r=-0.873, Cohen's d=1.83 *** | nat median=636, season median=345
-  Men 110m Hurdles: Mann-Whitney U (nat>season) p=2.91e-03, rank-biserial r=-0.589, Cohen's d=1.02 ** | nat median=720, season median=425
-  Men 400m Hurdles: Mann-Whitney U (nat>season) p=5.66e-05, rank-biserial r=-0.828, Cohen's d=1.43 *** | nat median=842, season median=560
-  Women 100m Hurdles: Mann-Whitney U (nat>season) p=2.21e-02, rank-biserial r=-0.433, Cohen's d=0.52 * | nat median=643, season median=558
-  Women 400m Hurdles: Mann-Whitney U (nat>season) p=8.97e-04, rank-biserial r=-0.685, Cohen's d=1.19 *** | nat median=828, season median=590
+  Men 110m hurdles: Mann-Whitney U (nat>season) p=2.91e-03, rank-biserial r=-0.589, Cohen's d=1.02 ** | nat median=720, season median=425
+  Men 400m hurdles: Mann-Whitney U (nat>season) p=5.66e-05, rank-biserial r=-0.828, Cohen's d=1.43 *** | nat median=842, season median=560
+  Women 100m hurdles: Mann-Whitney U (nat>season) p=2.21e-02, rank-biserial r=-0.433, Cohen's d=0.52 * | nat median=643, season median=558
+  Women 400m hurdles: Mann-Whitney U (nat>season) p=8.97e-04, rank-biserial r=-0.685, Cohen's d=1.19 *** | nat median=828, season median=590
   Men Long Jump: Mann-Whitney U (nat>season) p=1.59e-05, rank-biserial r=-0.874, Cohen's d=1.43 *** | nat median=830, season median=645
   Men Triple Jump: Mann-Whitney U (nat>season) p=1.02e-04, rank-biserial r=-0.808, Cohen's d=1.15 *** | nat median=779, season median=656
   Men High Jump: Mann-Whitney U (nat>season) p=8.50e-05, rank-biserial r=-0.813, Cohen's d=1.25 *** | nat median=827, season median=646
@@ -224,7 +224,7 @@ BH-FDR: 83 / 83 event-season tests significant
 IMPROVED RQ1C — Competitiveness vs Best Event (Statistical Tests)
 ========================================================================
 
-## Sprints
+## sprints
 
 ### Men
 RQ1A=RQ1C agreement: 608/647 (94.0%), 95% CI [92.0%, 95.8%] | binomial p vs 50%: 2.35e-132
@@ -240,7 +240,7 @@ RQ1A=RQ1C agreement: 265/290 (91.4%), 95% CI [87.9%, 94.5%] | binomial p vs 50%:
     200m: 25/348 (7.2%) | Wilson CI [4.9%, 10.4%]
     400m: 23/246 (9.3%) | Wilson CI [6.3%, 13.6%]
 
-## Distance
+## distance
 
 ### Men
 RQ1A=RQ1C agreement: 728/961 (75.8%), 95% CI [72.9%, 78.5%] | binomial p vs 50%: 6.71e-60
@@ -260,21 +260,21 @@ RQ1A=RQ1C agreement: 291/424 (68.6%), 95% CI [64.2%, 73.1%] | binomial p vs 50%:
     3000m Steeplechase: 22/135 (16.3%) | Wilson CI [11.0%, 23.4%]
   1500m vs 5000m competitiveness margin: 1500m 65, 5000m 79 (ties 0) | p=2.79e-01
 
-## Hurdles
+## hurdles
 
 ### Men
 RQ1A=RQ1C agreement: 76/93 (81.7%), 95% CI [74.2%, 89.2%] | binomial p vs 50%: 4.45e-10
   Nationals clear-rate (Wilson 95% CI; ordered by count clearing bar):
-    110m Hurdles: 38/134 (28.4%) | Wilson CI [21.4%, 36.5%]
-    400m Hurdles: 27/197 (13.7%) | Wilson CI [9.6%, 19.2%]
+    110m hurdles: 38/134 (28.4%) | Wilson CI [21.4%, 36.5%]
+    400m hurdles: 27/197 (13.7%) | Wilson CI [9.6%, 19.2%]
 
 ### Women
 RQ1A=RQ1C agreement: 45/53 (84.9%), 95% CI [75.5%, 94.3%] | binomial p vs 50%: 2.37e-07
   Nationals clear-rate (Wilson 95% CI; ordered by count clearing bar):
-    400m Hurdles: 32/92 (34.8%) | Wilson CI [25.8%, 44.9%]
-    100m Hurdles: 28/106 (26.4%) | Wilson CI [19.0%, 35.5%]
+    400m hurdles: 32/92 (34.8%) | Wilson CI [25.8%, 44.9%]
+    100m hurdles: 28/106 (26.4%) | Wilson CI [19.0%, 35.5%]
 
-## Jumps
+## jumps
 
 ### Men
 RQ1A=RQ1C agreement: 80/106 (75.5%), 95% CI [67.9%, 83.0%] | binomial p vs 50%: 1.43e-07
@@ -290,7 +290,7 @@ RQ1A=RQ1C agreement: 57/73 (78.1%), 95% CI [68.5%, 87.7%] | binomial p vs 50%: 1
     Long Jump: 26/157 (16.6%) | Wilson CI [11.6%, 23.2%]
     Triple Jump: 18/57 (31.6%) | Wilson CI [21.0%, 44.5%]
 
-## Throws
+## throws
 
 ### Men
 RQ1A=RQ1C agreement: 108/112 (96.4%), 95% CI [92.0%, 99.1%] | binomial p vs 50%: 2.48e-27
@@ -304,7 +304,7 @@ RQ1A=RQ1C agreement: 48/73 (65.8%), 95% CI [54.8%, 76.7%] | binomial p vs 50%: 9
     Discus: 25/86 (29.1%) | Wilson CI [20.5%, 39.4%]
     Shot Put: 23/115 (20.0%) | Wilson CI [13.7%, 28.2%]
 
-## Distance — Clear-rate comparisons (Fisher's exact)
+## distance — Clear-rate comparisons (Fisher's exact)
   Men 3000m Steeplechase vs 1500m (n=171): contingency [[7, 9], [4, 151]] | Fisher p=4.13e-06
   Men 5000m vs 1500m (n=437): contingency [[12, 14], [15, 396]] | Fisher p=1.21e-09
   Women 3000m Steeplechase vs 1500m (n=81): contingency [[8, 8], [2, 63]] | Fisher p=1.47e-05

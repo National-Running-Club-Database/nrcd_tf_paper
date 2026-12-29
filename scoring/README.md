@@ -2,10 +2,12 @@
 
 ## Framing
 
-| Role | Metrics |
+| Role | metrics |
 |------|---------|
-| **Scientific** | Gardner–Purdy points + Mercier (1999 documented linear tables) |
-| **Sports / coaching** | World Athletics Points + VDOT (Daniels) |
+| **Paper currency** | World Athletics Points |
+| **Comparison metrics** | Gardner–Purdy, Mercier (1999), VDOT (Daniels) |
+
+Athlete-weighted best-event agreement is WA–Mercier 82.6% and WA–Purdy 81.7%. See `summaryFindings.md`.
 
 ## CLI
 

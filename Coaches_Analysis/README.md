@@ -43,15 +43,15 @@ All three reports are derived from the same underlying numbers — RQ1B 8th-plac
 thresholds, RQ1C nationals-margin head-to-head comparisons, and national clearing-pool
 counts, relay-inclusive, outdoor 2024–2026 (March 1+) — but apply three different
 decision frames (clear-rate, margin+spread, points-stacking) to the same data. See
-[Summary_findings.md](Summary_findings.md) for the condensed recommendations and how
+[summaryFindings.md](summaryFindings.md) for the condensed recommendations and how
 the three frames differ.
 
 ## Dependencies on other folders
 
-- **`relays_findings/RQ1B_Nationals/`** and **`RQ1C_Competitiveness/`** — source
+- **`relays_findings/rq1b_nationals/`** and **`rq1c_competitiveness/`** — source
   8th-place thresholds and margin comparisons (relay-inclusive) that these reports
   synthesize.
-- **`non_relays_findings/RQ1B_Nationals/`** and **`RQ1C_Competitiveness/`** — same, for
+- **`non_relays_findings/rq1b_nationals/`** and **`rq1c_competitiveness/`** — same, for
   the individual-events-only baseline referenced in the justification text.
 - **`new_steeplechase_data/coaches_analysis/`** — the corrected-steeplechase mirror of
   this folder's distance/steeple recommendations (sprints/hurdles/jumps/throws
@@ -59,4 +59,4 @@ the three frames differ.
 
 ## Related documents
 
-- [Summary_findings.md](Summary_findings.md) — condensed recommendations by discipline and gender
+- [summaryFindings.md](summaryFindings.md) — condensed recommendations by discipline and gender

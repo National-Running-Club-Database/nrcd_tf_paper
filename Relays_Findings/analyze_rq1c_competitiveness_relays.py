@@ -18,8 +18,8 @@ from relay_rq1_data import (
     load_athlete_event_bests_for_discipline,
 )
 
-OUTPUT = ROOT / "RQ1C_Competitiveness"
-THRESHOLD_PATH = ROOT / "RQ1B_Nationals" / "rq1c_thresholds.json"
+OUTPUT = ROOT / "rq1c_competitiveness"
+THRESHOLD_PATH = ROOT / "rq1b_nationals" / "rq1c_thresholds.json"
 
 DISCIPLINES = ["Sprints", "Distance", "Hurdles", "Jumps", "Throws"]
 

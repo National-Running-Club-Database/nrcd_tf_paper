@@ -1,7 +1,7 @@
 """Feature-aware Indoor → Outdoor formula report.
 
 Mirrors the style of:
-  time_models/Point_Bands_Time_Models/Feature_Importance_Point_Band_Time_Models/
+  time_models/point_bands_time_models/feature_importance_point_band_time_models/
   new_feature_important_time_models_band_750_950.txt
 
 For each indoor→outdoor pair and gender:
@@ -716,7 +716,7 @@ def run() -> None:
         "Method:",
         "  • Data: indoor + outdoor CSVs 2024–2026; same athlete × year.",
         "  • Pairs: Indoor→Outdoor event translations (sprints, distance, jumps,",
-        "    hurdles, throws) as in Indoor_to_Outdoor_Predictions.",
+        "    hurdles, throws) as in indoor_to_outdoor_predictions.",
         "  • Pooled formula: lowest-CV winner among linear_ols, median_ratio,",
         "    log_linear, robust_trimmed_linear (seed=42, folds=5).",
         "  • Feature formulas: re-fit within feature cohorts (n≥12); pair needs n≥20.",
@@ -806,12 +806,12 @@ def run() -> None:
     md += [
         "",
         "```bash",
-        "python time_models/Indoor_to_Outdoor_Predictions/main.py feature",
+        "python time_models/indoor_to_outdoor_predictions/main.py feature",
         "```",
         "",
     ]
-    (OUT / "Feature_Aware_Summary.md").write_text("\n".join(md) + "\n")
-    print(f"Wrote {OUT / 'Feature_Aware_Summary.md'}")
+    (OUT / "featureAwareSummary.md").write_text("\n".join(md) + "\n")
+    print(f"Wrote {OUT / 'featureAwareSummary.md'}")
 
 
 if __name__ == "__main__":

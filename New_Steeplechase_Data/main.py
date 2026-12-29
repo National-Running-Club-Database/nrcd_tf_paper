@@ -25,7 +25,7 @@ MODULE_ROOT = Path(__file__).resolve().parent
 COMMANDS = {
     "distance_rq": "run_distance_rq_analyses.py",
     "rankings": "update_rq1b_all_events_rankings.py",
-    "feature_importance": "Feature_Importance_Point_Band_Time_Models/analyze_feature_importance_with_steeple.py",
+    "feature_importance": "feature_importance_point_band_time_models/analyze_feature_importance_with_steeple.py",
     "research": "research_stats.py",
 }
 

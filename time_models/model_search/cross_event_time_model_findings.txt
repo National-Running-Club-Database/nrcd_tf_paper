@@ -2,7 +2,7 @@ Cross-Event Time Model Findings
 ===============================
 
 Outdoor track data: 2024–2026, results on or after March 1.
-Event groups: Sprints (100m / 200m / 400m) and Distance (800m / 1500m / 5000m).
+Event groups: sprints (100m / 200m / 400m) and distance (800m / 1500m / 5000m).
 Steeplechase excluded. All times in seconds (e.g. 267.7 = 4:27.7).
 
 Always predict TIME in the target event, then convert to World Athletics points
@@ -148,7 +148,7 @@ Compared to all athlete-seasons (mean best CV = 6.768s):
 
 Sample sizes (athlete-seasons in discipline CSV)
 -----------------------------------------------
-Filter     Men Sprints   Women Sprints   Men Distance   Women Distance
+Filter     Men sprints   Women sprints   Men distance   Women distance
 all           1,536            702            2,503            1,181
 4 races         129             60              180               63
 5 races          57             29               87               31

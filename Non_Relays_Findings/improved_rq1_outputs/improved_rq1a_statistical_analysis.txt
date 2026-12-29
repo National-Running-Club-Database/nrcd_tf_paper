@@ -1,7 +1,7 @@
 IMPROVED RQ1A — Best Event Specialization (2024–2026 Combined)
 ========================================================================
 
-## Sprints
+## sprints
 
 ### Men (n=1248)
 Chi-square vs uniform best-event distribution: χ²=16.88, df=2, p=2.16e-04
@@ -25,7 +25,7 @@ Chi-square vs uniform best-event distribution: χ²=55.31, df=2, p=9.76e-13
     100m vs 400m: 34-26 (ties 0, n=60) | p=3.66e-01, Cohen's h=0.134 ns
     200m vs 400m: 34-94 (ties 2, n=128) | p=1.09e-07, Cohen's h=-0.488 ***
 
-## Distance
+## distance
 
 ### Men (n=1933)
 Chi-square vs uniform best-event distribution: χ²=644.58, df=3, p=2.18e-139
@@ -57,25 +57,25 @@ Chi-square vs uniform best-event distribution: χ²=350.53, df=3, p=1.14e-75
     1500m vs 5000m: 55-89 (ties 0, n=144) | p=5.77e-03, Cohen's h=-0.238 **
     3000m Steeplechase vs 5000m: 1-43 (ties 0, n=44) | p=5.12e-12, Cohen's h=-1.268 ***
 
-## Hurdles
+## hurdles
 
 ### Men (n=238)
 Chi-square vs uniform best-event distribution: χ²=38.62, df=2, p=4.10e-09
-  400m Hurdles: 163 (68.5%) | 95% bootstrap CI [62.6%, 74.4%]
-  110m Hurdles: 75 (31.5%) | 95% bootstrap CI [25.6%, 37.4%]
+  400m hurdles: 163 (68.5%) | 95% bootstrap CI [62.6%, 74.4%]
+  110m hurdles: 75 (31.5%) | 95% bootstrap CI [25.6%, 37.4%]
 
   Pairwise head-to-head (exact binomial vs 50/50 null):
-    110m Hurdles vs 400m Hurdles: 20-59 (ties 14, n=79) | p=1.30e-05, Cohen's h=-0.516 ***
+    110m hurdles vs 400m hurdles: 20-59 (ties 14, n=79) | p=1.30e-05, Cohen's h=-0.516 ***
 
 ### Women (n=145)
 Chi-square vs uniform best-event distribution: χ²=0.08, df=2, p=9.60e-01
-  400m Hurdles: 74 (51.0%) | 95% bootstrap CI [43.4%, 59.3%]
-  100m Hurdles: 71 (49.0%) | 95% bootstrap CI [40.7%, 57.2%]
+  400m hurdles: 74 (51.0%) | 95% bootstrap CI [43.4%, 59.3%]
+  100m hurdles: 71 (49.0%) | 95% bootstrap CI [40.7%, 57.2%]
 
   Pairwise head-to-head (exact binomial vs 50/50 null):
-    100m Hurdles vs 400m Hurdles: 17-35 (ties 1, n=52) | p=1.75e-02, Cohen's h=-0.353 *
+    100m hurdles vs 400m hurdles: 17-35 (ties 1, n=52) | p=1.75e-02, Cohen's h=-0.353 *
 
-## Jumps
+## jumps
 
 ### Men (n=318)
 Chi-square vs uniform best-event distribution: χ²=121.30, df=2, p=4.57e-27
@@ -99,7 +99,7 @@ Chi-square vs uniform best-event distribution: χ²=62.00, df=2, p=3.44e-14
     Long Jump vs High Jump: 24-15 (ties 0, n=39) | p=2.00e-01, Cohen's h=0.233 ns
     Triple Jump vs High Jump: 14-4 (ties 0, n=18) | p=3.09e-02, Cohen's h=0.589 *
 
-## Throws
+## throws
 
 ### Men (n=191)
 Chi-square vs uniform best-event distribution: χ²=26.39, df=1, p=2.79e-07

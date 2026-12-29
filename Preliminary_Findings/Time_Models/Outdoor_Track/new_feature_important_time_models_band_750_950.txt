@@ -1,10 +1,15 @@
+SUPERSEDED — circular routing / earlier paper claim.
+Current outdoor feature-aware formulas use non-circular eligibility.
+See Track Paper Feedback/ and feature_importance_point_band_time_models/
+new_feature_important_time_models_noncircular_band_800_1000.txt.
+
 Feature-Important Time Models — WA Band 750-950 (Width 200)
 ===========================================================
 
 Method:
   • Data: outdoor CSVs 2024–2026, results on/after March 1.
   • Population: athlete-seasons with ≥1 individual result in WA [750, 950).
-  • Excludes relays and 3000m Steeplechase. Sprints & Distance only.
+  • Excludes relays and 3000m Steeplechase. sprints & distance only.
   • Pooled formula: lowest-CV winner among candidate families (same search
     as prior time models; seed=42, folds=5).
   • Feature formulas: re-fit within feature cohorts (n≥12); pair needs n≥20.
@@ -903,5 +908,5 @@ Coverage / notes
     otherwise use the next-best listed feature or the pooled formula.
 
 Source:
-  Feature_Importance_Point_Band_Time_Models/generate_new_feature_important_time_models.py
+  feature_importance_point_band_time_models/generate_new_feature_important_time_models.py
   Feature importance CV: pair_strategy_cv_by_band.csv

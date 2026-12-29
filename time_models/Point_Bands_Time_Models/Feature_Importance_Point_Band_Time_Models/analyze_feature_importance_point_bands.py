@@ -5,7 +5,7 @@ does routing by previously important features (balanced/specialized, best_event,
 best_is_from, pair WA gap, from_stronger_wa, bal×best_event) beat the pooled
 band time model?
 
-Population & filters match Point_Bands_Time_Models:
+Population & filters match point_bands_time_models:
   outdoor 2024–2026, on/after March 1, no relays, no steeple; Sprints & Distance.
   Band inclusion: ≥1 individual result WA in [lo, hi).
 """
@@ -26,7 +26,9 @@ from typing import Callable
 PROJECT_ROOT = Path(__file__).resolve().parents[3]
 TIME_MODELS_ROOT = Path(__file__).resolve().parents[2]
 BAND_ROOT = Path(__file__).resolve().parents[1]
-OUTPUT_ROOT = Path(__file__).resolve().parent
+# Circular routing (outdoor target-event WA allowed) is archived. Current
+# paper-facing routing is the non-circular analysis in this folder.
+OUTPUT_ROOT = Path(__file__).resolve().parent / "archive_circular_routing"
 MODEL_SEARCH_ROOT = TIME_MODELS_ROOT / "model_search"
 SPEC_ROOT = TIME_MODELS_ROOT / "specialized_time_models"
 
@@ -590,7 +592,7 @@ def write_reports(results: list[dict]) -> None:
             f"the band {band} time models more accurate than the pooled band model?",
             "",
             "Method:",
-            "  • Same population as Point_Bands_Time_Models (March 1+, no relays/steeple).",
+            "  • Same population as point_bands_time_models (March 1+, no relays/steeple).",
             f"  • Inclusion: ≥1 result with WA in [{result['lo']}, {result['hi']}).",
             "  • For each event pair (n≥20): 5-fold CV routes predictions by feature",
             f"    labels; sub-cohorts need n≥{MIN_COHORT_N} to fit a dedicated model,",
@@ -679,7 +681,7 @@ def write_reports(results: list[dict]) -> None:
         lines.extend(
             [
                 "",
-                "Source: Feature_Importance_Point_Band_Time_Models/"
+                "Source: feature_importance_point_band_time_models/"
                 "analyze_feature_importance_point_bands.py",
             ]
         )

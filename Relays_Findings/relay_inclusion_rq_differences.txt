@@ -79,16 +79,16 @@ distance (where 1500m remains #1).
 **Men hurdles, jumps, throws** — individual counts collapse; relays dominate
 | Discipline | Top individual (without) | Count | Top event (with relays) | Count |
 |------------|--------------------------|-------|-------------------------|-------|
-| Hurdles    | 400m Hurdles             | 154   | **4x400m**              | 688   |
-| Jumps      | Long Jump                | 198   | **4x400m**              | 699   |
-| Throws     | Shot Put                 | 127   | **4x400m**              | 707   |
+| hurdles    | 400m hurdles             | 154   | **4x400m**              | 688   |
+| jumps      | Long Jump                | 198   | **4x400m**              | 699   |
+| throws     | Shot Put                 | 127   | **4x400m**              | 707   |
 
 **Women hurdles, jumps, throws** — same pattern
 | Discipline | Top individual (without) | Count | Top event (with relays) | Count |
 |------------|--------------------------|-------|-------------------------|-------|
-| Hurdles    | 100m Hurdles             | 72    | **4x400m**              | 356   |
-| Jumps      | Long Jump                | 119   | **4x400m**              | 354   |
-| Throws     | Shot Put                 | 98    | **4x400m**              | 361   |
+| hurdles    | 100m hurdles             | 72    | **4x400m**              | 356   |
+| jumps      | Long Jump                | 119   | **4x400m**              | 354   |
+| throws     | Shot Put                 | 98    | **4x400m**              | 361   |
 
 ### Change 2: Pairwise best-event landscape is transformed
 - **New pair types:** Every individual event is compared against 4x100m and
@@ -97,9 +97,9 @@ distance (where 1500m remains #1).
 - **Relay wins overwhelmingly:** Across all individual×relay pairings among
   athletes in both events, relay events are the pairwise “best event” in ~48 of
   63 pair types vs. ~15 for individual events.
-- **Distance is the exception:** 6 of 16 distance pair types still favor
+- **distance is the exception:** 6 of 16 distance pair types still favor
   individual events (notably 1500m and 5000m vs. relays).
-- **Hurdles:** 0 of 8 individual×relay pair types favor the individual event.
+- **hurdles:** 0 of 8 individual×relay pair types favor the individual event.
 
 ### Change 3: Interpretation of “specialization” shifts
 Without relays, RQ1A describes **individual event specialization** (e.g.,
@@ -134,7 +134,7 @@ Relays are **inserted** into the ranked list:
 |------|---------------------|-----------------------|
 | 7    | 5000m (786.0)       | 5000m (786.0)         |
 | 8    | High Jump (732.0)   | **4x400m (785.3)**    |
-| 9    | 400m Hurdles (728.3)| **4x100m (760.3)**    |
+| 9    | 400m hurdles (728.3)| **4x100m (760.3)**    |
 | 10   | Triple Jump (725.7) | High Jump (732.0)     |
 
 **Women — insertions (individual ranks 1–5 unchanged)**
@@ -201,9 +201,9 @@ RQ1C — WHICH EVENT SHOULD ATHLETES PURSUE TO BE MOST COMPETITIVE?
 **Men hurdles / jumps / throws** — RQ1C collapses to relays
 | Discipline | Modal RQ1C without | Modal RQ1C with relays |
 |------------|--------------------|------------------------|
-| Hurdles    | 400m Hurdles (146) | **4x400m (672)** |
-| Jumps      | Long Jump (173)    | **4x400m (686)** |
-| Throws     | Shot Put (127)     | **4x400m (691)** |
+| hurdles    | 400m hurdles (146) | **4x400m (672)** |
+| jumps      | Long Jump (173)    | **4x400m (686)** |
+| throws     | Shot Put (127)     | **4x400m (691)** |
 
 ### Change 2: RQ1A vs. RQ1C agreement rates move in both directions
 
@@ -211,16 +211,16 @@ Multi-event athletes (2+ events in discipline):
 
 | Discipline | Gender | Agreement without | Agreement with | Δ |
 |------------|--------|-----------------|----------------|---|
-| Sprints    | Men    | 94.0%           | 89.8%          | −4.2 pp |
-| Sprints    | Women  | 91.4%           | 91.0%          | −0.4 pp |
-| Distance   | Men    | 75.8%           | 80.7%          | +4.9 pp |
-| Distance   | Women  | 68.6%           | 75.8%          | +7.2 pp |
-| Hurdles    | Men    | 81.7%           | 88.2%          | +6.5 pp |
-| Hurdles    | Women  | 84.9%           | 77.3%          | −7.6 pp |
-| Jumps      | Men    | 75.5%           | 87.9%          | +12.4 pp |
-| Jumps      | Women  | 78.1%           | 86.1%          | +8.0 pp |
-| Throws     | Men    | 96.4%           | 91.5%          | −4.9 pp |
-| Throws     | Women  | 65.8%           | 76.5%          | +10.7 pp |
+| sprints    | Men    | 94.0%           | 89.8%          | −4.2 pp |
+| sprints    | Women  | 91.4%           | 91.0%          | −0.4 pp |
+| distance   | Men    | 75.8%           | 80.7%          | +4.9 pp |
+| distance   | Women  | 68.6%           | 75.8%          | +7.2 pp |
+| hurdles    | Men    | 81.7%           | 88.2%          | +6.5 pp |
+| hurdles    | Women  | 84.9%           | 77.3%          | −7.6 pp |
+| jumps      | Men    | 75.5%           | 87.9%          | +12.4 pp |
+| jumps      | Women  | 78.1%           | 86.1%          | +8.0 pp |
+| throws     | Men    | 96.4%           | 91.5%          | −4.9 pp |
+| throws     | Women  | 65.8%           | 76.5%          | +10.7 pp |
 
 **How to read this:** Higher agreement does not mean relays confirm prior
 coaching advice — it often means relays dominate **both** RQ1A and RQ1C
@@ -241,11 +241,11 @@ but whose best nationals margin remains an individual sprint (or vice versa).
 | Rank | Without relays | With relays |
 |------|----------------|-------------|
 | 1 | 1500m (46) | **4x100m (105)** |
-| 2 | 400m Hurdles (32) | **4x400m (78)** |
+| 2 | 400m hurdles (32) | **4x400m (78)** |
 | 3 | 800m (30) | 1500m (46) |
 
 Relays displace technical/field events from the top of the population clear-
-count list for men (110m Hurdles 28.4% rate remains high but lower absolute
+count list for men (110m hurdles 28.4% rate remains high but lower absolute
 count than 4x100m clears).
 
 ### Change 4: Nationals clear-rates — 4x100m vs. 4x400m paradox
@@ -277,10 +277,10 @@ margin above 8th-place threshold:
 | 1500m vs. 4x400m | 58 | **74** |
 | 5000m vs. 4x400m | **42** | 29 |
 
-Distance and throws retain more individual wins in selected pairings; sprints
+distance and throws retain more individual wins in selected pairings; sprints
 and hurdles overwhelmingly favor relays on margin.
 
-### Change 6: Distance pairwise conclusions mostly persist
+### Change 6: distance pairwise conclusions mostly persist
 
 Core non-relay distance findings survive relay inclusion:
 - Men 1500m vs. 5000m: 5000m still wins margin among dual athletes (225 vs.
@@ -298,13 +298,13 @@ Relay legs add events and participants, especially outside sprints:
 
 | Discipline | Men athletes (without → with) |
 |------------|-------------------------------|
-| Sprints    | 1,248 → 1,830 |
-| Distance   | 1,933 → 2,518 |
-| Hurdles    | 238 → 1,228 |
-| Jumps      | 318 → 1,325 |
-| Throws     | 191 → 1,285 |
+| sprints    | 1,248 → 1,830 |
+| distance   | 1,933 → 2,518 |
+| hurdles    | 238 → 1,228 |
+| jumps      | 318 → 1,325 |
+| throws     | 191 → 1,285 |
 
-Hurdles/jumps/throws counts rise sharply because discipline relay CSVs include
+hurdles/jumps/throws counts rise sharply because discipline relay CSVs include
 all relay leg athletes (822 men with 4x400m results), not only discipline
 specialists. Interpret RQ1C modal relay recommendations in those disciplines
 as **roster-wide relay opportunity**, not “hurdlers should quit hurdles.”
@@ -343,7 +343,7 @@ even for athletes whose primary discipline is jumps, throws, or hurdles. The
   (b) best margin vs. threshold (RQ1C, often 4x400m),
   (c) highest probability path by population clears (often 4x100m).
 
-### Hypothesis / paper framing impact (from Research_Questions.md)
+### Hypothesis / paper framing impact (from researchQuestions.md)
 - **H1C-1** (RQ1A ≠ RQ1C): Still supported with relays, but mismatch patterns
   change — distance women agreement rises; men's sprints agreement falls.
 - **H1C-2** (gender distance asymmetry): **Unchanged** in 1500m vs. 5000m
@@ -361,13 +361,13 @@ SOURCE FILES
 
 Non-relay (baseline):
   non_relays_findings/*_Events_Counting/best_event_counts_*_2024_2026.txt
-  non_relays_findings/RQ1B_Nationals/rq1b_nationals_8th_place_rankings_3yr_avg_by_gender.txt
-  non_relays_findings/RQ1C_Competitiveness/rq1c_competitiveness_analysis.txt
+  non_relays_findings/rq1b_nationals/rq1b_nationals_8th_place_rankings_3yr_avg_by_gender.txt
+  non_relays_findings/rq1c_competitiveness/rq1c_competitiveness_analysis.txt
 
 Relay-inclusive:
   relays_findings/*_relays_findings/best_event_counts_*_2024_2026.txt
-  relays_findings/RQ1B_Nationals/rq1b_nationals_8th_place_rankings_3yr_avg_by_gender.txt
-  relays_findings/RQ1C_Competitiveness/rq1c_competitiveness_analysis.txt
+  relays_findings/rq1b_nationals/rq1b_nationals_8th_place_rankings_3yr_avg_by_gender.txt
+  relays_findings/rq1c_competitiveness/rq1c_competitiveness_analysis.txt
   relays_findings/relay_analysis_trends_summary.txt (relay-only trends)
 
 Generated: July 2026

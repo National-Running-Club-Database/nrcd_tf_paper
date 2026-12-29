@@ -8,7 +8,7 @@ from itertools import combinations
 from pathlib import Path
 
 # Use bundled matplotlib from sibling project if available
-for lib in (Path(__file__).parent / ".pylibs", Path(__file__).parent.parent / "Sprints_Events_Counting" / ".pylibs"):
+for lib in (Path(__file__).parent / ".pylibs", Path(__file__).parent.parent / "sprints_events_counting" / ".pylibs"):
     if lib.exists():
         sys.path.insert(0, str(lib))
         break

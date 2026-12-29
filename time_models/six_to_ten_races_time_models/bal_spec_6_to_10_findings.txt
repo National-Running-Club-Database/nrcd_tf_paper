@@ -3,10 +3,10 @@ Balanced / Specialized — 6 to 10 Races — Findings
 
 Question: Do bal/spec-stratified formulas improve 6–10 race time models?
 
-  Men Distance: bal=30, spec=65, total=95
-  Men Sprints: bal=53, spec=55, total=108
-  Women Distance: bal=11, spec=18, total=29
-  Women Sprints: bal=23, spec=17, total=40
+  Men distance: bal=30, spec=65, total=95
+  Men sprints: bal=53, spec=55, total=108
+  Women distance: bal=11, spec=18, total=29
+  Women sprints: bal=23, spec=17, total=40
 
 Cohort vs pooled-on-cohort: 12/26 beat pooled (46%)
 Routed vs group: 8/18 (44%)

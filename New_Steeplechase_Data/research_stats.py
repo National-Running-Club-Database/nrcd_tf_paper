@@ -1,10 +1,10 @@
 """Inferential statistics layer for new_steeplechase_data.
 
 This folder is the **canonical, steeplechase-corrected** distance dataset for
-the project (see DATA_NOTES.txt / Summary_findings.md) — any paper text or
+the project (see DATA_NOTES.txt / summaryFindings.md) — any paper text or
 downstream model that needs distance-event best-event counts, nationals
 thresholds, or steeplechase WA scores should read from here rather than the
-legacy, pre-fix copies in `relays_findings/Distance_Relays_Findings/` or
+legacy, pre-fix copies in `relays_findings/distance_relays_findings/` or
 `non_relays_findings/`.
 
 Adds hypothesis tests / confidence intervals on top of the existing RQ1
@@ -16,11 +16,11 @@ best-event and RQ1B nationals outputs, without re-scraping any source data:
      50/50 with Cohen's h (mirrors indoor_analysis / relays_findings).
   3. Legacy-vs-corrected steeplechase best-event share: Fisher's exact test
      comparing 3000m Steeplechase's share of the best-event pool in this
-     (corrected) dataset vs. the legacy `relays_findings/Distance_Relays_Findings/`
+     (corrected) dataset vs. the legacy `relays_findings/distance_relays_findings/`
      counts — quantifies how much the scoring fix moved steeple's specialization
      share.
   4. Kruskal-Wallis across distance events for nationals top-8 WA scores
-     (RQ1B_Nationals/rq1b_nationals_top8_all_seasons.csv, corrected steeple).
+     (rq1b_nationals/rq1b_nationals_top8_all_seasons.csv, corrected steeple).
 """
 
 from __future__ import annotations
@@ -43,9 +43,9 @@ from scipy import stats
 
 OUT_DIR = ROOT / "research"
 PLOT_DIR = OUT_DIR / "plots"
-RQ1_DIR = ROOT / "Distance_Relays_Findings"
-LEGACY_RQ1_DIR = ROOT.parent / "relays_findings" / "Distance_Relays_Findings"
-TOP8_CSV = ROOT / "RQ1B_Nationals" / "rq1b_nationals_top8_all_seasons.csv"
+RQ1_DIR = ROOT / "distance_relays_findings"
+LEGACY_RQ1_DIR = ROOT.parent / "relays_findings" / "distance_relays_findings"
+TOP8_CSV = ROOT / "rq1b_nationals" / "rq1b_nationals_top8_all_seasons.csv"
 
 GENDERS = ["men", "women"]
 ALPHA = 0.05
@@ -430,7 +430,7 @@ def write_report(share_rows, pair_rows, legacy_rows, kruskal_rows) -> None:
         "",
         "IMPORTANT: this folder holds the CANONICAL, steeplechase-corrected distance",
         "dataset for this project. Legacy pre-fix steeplechase numbers live in",
-        "relays_findings/Distance_Relays_Findings/ and non_relays_findings/ — see",
+        "relays_findings/distance_relays_findings/ and non_relays_findings/ — see",
         "DATA_NOTES.txt for the correction magnitude (steeple WA means roughly doubled).",
         "Any paper text citing distance best-event shares, nationals thresholds, or",
         "steeplechase WA scores should use the numbers in THIS folder.",

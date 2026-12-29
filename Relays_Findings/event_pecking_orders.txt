@@ -10,7 +10,7 @@ Pecking order ranks events by head-to-head wins; when pairwise results
 are cyclic or incomplete, Copeland score (total head-to-head wins)
 breaks ties.
 
-## Sprints
+## sprints
 
 ### Men — Individual
 (Individual events only)
@@ -117,7 +117,7 @@ All pairwise comparisons included.
   • 400m: 1
   • 200m: 0
 
-## Distance
+## distance
 
 ### Men — Individual
 (Individual events only)
@@ -251,91 +251,91 @@ All pairwise comparisons included.
   • 800m: 1
   • 3000m Steeplechase: 0
 
-## Hurdles
+## hurdles
 
 ### Men — Individual
 (Individual events only)
 All pairwise comparisons included.
 
-**Pecking order:** 400m Hurdles → 110m Hurdles
+**Pecking order:** 400m hurdles → 110m hurdles
 
 **Pairwise wins (higher best-event count wins):**
-  • 400m Hurdles beats 110m Hurdles (57 vs. 12; 69 athletes in both)
+  • 400m hurdles beats 110m hurdles (57 vs. 12; 69 athletes in both)
 
 **Justification chain (each event beats all below it in the order):**
-  • 400m Hurdles: wins over 110m Hurdles
+  • 400m hurdles: wins over 110m hurdles
 
 **Copeland scores (number of other events beaten head-to-head):**
-  • 400m Hurdles: 1
-  • 110m Hurdles: 0
+  • 400m hurdles: 1
+  • 110m hurdles: 0
 
 ### Men — All Events
 (Individual + relay events)
 All pairwise comparisons included.
 
-**Pecking order:** 4x100m → 4x400m → 400m Hurdles → 110m Hurdles
+**Pecking order:** 4x100m → 4x400m → 400m hurdles → 110m hurdles
 
 **Pairwise wins (higher best-event count wins):**
-  • 400m Hurdles beats 110m Hurdles (57 vs. 12; 69 athletes in both)
-  • 4x100m beats 110m Hurdles (30 vs. 9; 39 athletes in both)
-  • 4x400m beats 110m Hurdles (28 vs. 14; 42 athletes in both)
-  • 4x100m beats 400m Hurdles (29 vs. 20; ties: 1; 50 athletes in both)
-  • 4x400m beats 400m Hurdles (45 vs. 36; 81 athletes in both)
+  • 400m hurdles beats 110m hurdles (57 vs. 12; 69 athletes in both)
+  • 4x100m beats 110m hurdles (30 vs. 9; 39 athletes in both)
+  • 4x400m beats 110m hurdles (28 vs. 14; 42 athletes in both)
+  • 4x100m beats 400m hurdles (29 vs. 20; ties: 1; 50 athletes in both)
+  • 4x400m beats 400m hurdles (45 vs. 36; 81 athletes in both)
   • 4x100m beats 4x400m (108 vs. 96; ties: 1; 205 athletes in both)
 
 **Justification chain (each event beats all below it in the order):**
-  • 4x100m: wins over 4x400m, 400m Hurdles, 110m Hurdles
-  • 4x400m: wins over 400m Hurdles, 110m Hurdles
-  • 400m Hurdles: wins over 110m Hurdles
+  • 4x100m: wins over 4x400m, 400m hurdles, 110m hurdles
+  • 4x400m: wins over 400m hurdles, 110m hurdles
+  • 400m hurdles: wins over 110m hurdles
 
 **Copeland scores (number of other events beaten head-to-head):**
   • 4x100m: 3
   • 4x400m: 2
-  • 400m Hurdles: 1
-  • 110m Hurdles: 0
+  • 400m hurdles: 1
+  • 110m hurdles: 0
 
 ### Women — Individual
 (Individual events only)
 All pairwise comparisons included.
 
-**Pecking order:** 400m Hurdles → 100m Hurdles
+**Pecking order:** 400m hurdles → 100m hurdles
 
 **Pairwise wins (higher best-event count wins):**
-  • 400m Hurdles beats 100m Hurdles (34 vs. 10; 44 athletes in both)
+  • 400m hurdles beats 100m hurdles (34 vs. 10; 44 athletes in both)
 
 **Justification chain (each event beats all below it in the order):**
-  • 400m Hurdles: wins over 100m Hurdles
+  • 400m hurdles: wins over 100m hurdles
 
 **Copeland scores (number of other events beaten head-to-head):**
-  • 400m Hurdles: 1
-  • 100m Hurdles: 0
+  • 400m hurdles: 1
+  • 100m hurdles: 0
 
 ### Women — All Events
 (Individual + relay events)
 All pairwise comparisons included.
 
-**Pecking order:** 4x100m → 4x400m → 400m Hurdles → 100m Hurdles
+**Pecking order:** 4x100m → 4x400m → 400m hurdles → 100m hurdles
 
 **Pairwise wins (higher best-event count wins):**
-  • 400m Hurdles beats 100m Hurdles (34 vs. 10; 44 athletes in both)
-  • 4x100m beats 100m Hurdles (38 vs. 6; ties: 2; 46 athletes in both)
-  • 4x400m beats 100m Hurdles (25 vs. 5; ties: 1; 31 athletes in both)
-  • 4x100m beats 400m Hurdles (26 vs. 4; 30 athletes in both)
-  • 4x400m beats 400m Hurdles (22 vs. 13; 35 athletes in both)
+  • 400m hurdles beats 100m hurdles (34 vs. 10; 44 athletes in both)
+  • 4x100m beats 100m hurdles (38 vs. 6; ties: 2; 46 athletes in both)
+  • 4x400m beats 100m hurdles (25 vs. 5; ties: 1; 31 athletes in both)
+  • 4x100m beats 400m hurdles (26 vs. 4; 30 athletes in both)
+  • 4x400m beats 400m hurdles (22 vs. 13; 35 athletes in both)
   • 4x100m beats 4x400m (67 vs. 41; 108 athletes in both)
 
 **Justification chain (each event beats all below it in the order):**
-  • 4x100m: wins over 4x400m, 400m Hurdles, 100m Hurdles
-  • 4x400m: wins over 400m Hurdles, 100m Hurdles
-  • 400m Hurdles: wins over 100m Hurdles
+  • 4x100m: wins over 4x400m, 400m hurdles, 100m hurdles
+  • 4x400m: wins over 400m hurdles, 100m hurdles
+  • 400m hurdles: wins over 100m hurdles
 
 **Copeland scores (number of other events beaten head-to-head):**
   • 4x100m: 3
   • 4x400m: 2
-  • 400m Hurdles: 1
-  • 100m Hurdles: 0
+  • 400m hurdles: 1
+  • 100m hurdles: 0
 
-## Jumps
+## jumps
 
 ### Men — Individual
 (Individual events only)
@@ -446,7 +446,7 @@ All pairwise comparisons included.
   • 4x400m: 0
   • High Jump: 0
 
-## Throws
+## throws
 
 ### Men — Individual
 (Individual events only)

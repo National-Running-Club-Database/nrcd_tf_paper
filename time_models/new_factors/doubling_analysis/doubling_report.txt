@@ -7,7 +7,7 @@ Questions:
 
 Definition:
   A meet is a double if the athlete has ≥2 distinct individual events from
-  the event group (Sprints: 100/200/400; Distance: 800/1500/5000) with the
+  the event group (sprints: 100/200/400; distance: 800/1500/5000) with the
   same meet_id. Relays and 3000m steeplechase excluded.
 
 Method:
@@ -20,14 +20,14 @@ Method:
 
 Cohort sizes
 ------------
-  5_or_6     Men    Sprints    n=94    ever_doubled=93 (98.9%)
-  5_or_6     Women  Sprints    n=40    ever_doubled=40 (100.0%)
-  5_or_6     Men    Distance   n=140   ever_doubled=135 (96.4%)
-  5_or_6     Women  Distance   n=42    ever_doubled=42 (100.0%)
-  all        Men    Sprints    n=770   ever_doubled=723 (93.9%)
-  all        Women  Sprints    n=346   ever_doubled=332 (96.0%)
-  all        Men    Distance   n=1065  ever_doubled=884 (83.0%)
-  all        Women  Distance   n=419   ever_doubled=357 (85.2%)
+  5_or_6     Men    sprints    n=94    ever_doubled=93 (98.9%)
+  5_or_6     Women  sprints    n=40    ever_doubled=40 (100.0%)
+  5_or_6     Men    distance   n=140   ever_doubled=135 (96.4%)
+  5_or_6     Women  distance   n=42    ever_doubled=42 (100.0%)
+  all        Men    sprints    n=770   ever_doubled=723 (93.9%)
+  all        Women  sprints    n=346   ever_doubled=332 (96.0%)
+  all        Men    distance   n=1065  ever_doubled=884 (83.0%)
+  all        Women  distance   n=419   ever_doubled=357 (85.2%)
 
 1) Doubling and World Athletics scores
 --------------------------------------
@@ -49,8 +49,8 @@ Cohort sizes
     Season PBs set at a double meet: 79.3%
 
   Primary (5_or_6) by gender × group — Δ mean max WA (doubled−never):
-    Men Distance: Δ=-187.9  (doubled n=135, never n=5)
-    Men Sprints: Δ=+443.59  (doubled n=93, never n=1)
+    Men distance: Δ=-187.9  (doubled n=135, never n=5)
+    Men sprints: Δ=+443.59  (doubled n=93, never n=1)
 
 WA interpretation notes:
   • Cross-sectional Δ may reflect selection (stronger / busier athletes
@@ -71,14 +71,14 @@ WA interpretation notes:
     ≥1 meet with 2+ distinct group events (yes/no)
 
   Pair-level bests (ever_doubled factor):
-    Men Sprints 200m->400m: pooled=1.054s factor=0.888s (Δ +0.166s) best=joint
-    Men Sprints 400m->200m: pooled=0.424s factor=0.477s (Δ -0.054s) best=bal_spec
-    Men Distance 800m->1500m: pooled=6.752s factor=6.758s (Δ -0.006s) best=joint
-    Men Distance 800m->5000m: pooled=27.183s factor=34.563s (Δ -7.380s) best=pooled
-    Men Distance 1500m->800m: pooled=3.129s factor=3.117s (Δ +0.012s) best=joint
-    Men Distance 1500m->5000m: pooled=15.735s factor=17.077s (Δ -1.342s) best=pooled
-    Men Distance 5000m->800m: pooled=4.491s factor=4.570s (Δ -0.078s) best=joint
-    Men Distance 5000m->1500m: pooled=5.175s factor=5.014s (Δ +0.161s) best=joint
+    Men sprints 200m->400m: pooled=1.054s factor=0.888s (Δ +0.166s) best=joint
+    Men sprints 400m->200m: pooled=0.424s factor=0.477s (Δ -0.054s) best=bal_spec
+    Men distance 800m->1500m: pooled=6.752s factor=6.758s (Δ -0.006s) best=joint
+    Men distance 800m->5000m: pooled=27.183s factor=34.563s (Δ -7.380s) best=pooled
+    Men distance 1500m->800m: pooled=3.129s factor=3.117s (Δ +0.012s) best=joint
+    Men distance 1500m->5000m: pooled=15.735s factor=17.077s (Δ -1.342s) best=pooled
+    Men distance 5000m->800m: pooled=4.491s factor=4.570s (Δ -0.078s) best=joint
+    Men distance 5000m->1500m: pooled=5.175s factor=5.014s (Δ +0.161s) best=joint
 
 Time-model verdict
 -----------------

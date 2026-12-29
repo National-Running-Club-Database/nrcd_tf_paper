@@ -28,7 +28,7 @@ MEN'S TEAM
 ================================================================================
 
 --------------------------------------------------------------------------------
-Sprints
+sprints
 --------------------------------------------------------------------------------
 
 Focus on: 400m (primary open), 4x100m (relay)
@@ -57,7 +57,7 @@ is best there but the field is deepest.
 
 
 --------------------------------------------------------------------------------
-Distance
+distance
 --------------------------------------------------------------------------------
 
 Focus on: Steeplechase (if cleared), then 5000m, then 1500m
@@ -89,17 +89,17 @@ above the line and stronger there than at 1500m.
 
 
 --------------------------------------------------------------------------------
-Hurdles
+hurdles
 --------------------------------------------------------------------------------
 
-Focus on: 400m Hurdles (primary individual), 4x100m (relay)
+Focus on: 400m hurdles (primary individual), 4x100m (relay)
 
 Rank | Event        | Why
 -----|--------------|----------------------------------------------------------
-1    | 400m Hurdles | Beats 110mH on nationals margin (42–27). Among clearing
+1    | 400m hurdles | Beats 110mH on nationals margin (42–27). Among clearing
      |              | hurdlers, long hurdles are the stronger individual bet.
      |              | Smaller clearing pool (27 vs. 38 for 110mH).
-2    | 110m Hurdles | Best for dedicated sprint hurdlers who don't run 400mH.
+2    | 110m hurdles | Best for dedicated sprint hurdlers who don't run 400mH.
      |              | Margin vs. relays is essentially even (21–21 vs. 4x400;
      |              | 18–21 vs. 4x100).
 3    | 4x100m       | Pecking order and margin favor it over 4x400 for hurdlers
@@ -114,7 +114,7 @@ clearly a 110m specialist. Relay them in 4x100, not automatically 4x400.
 
 
 --------------------------------------------------------------------------------
-Jumps
+jumps
 --------------------------------------------------------------------------------
 
 Focus on: Triple Jump, then High Jump
@@ -139,7 +139,7 @@ only if it's clearly their outlier mark.
 
 
 --------------------------------------------------------------------------------
-Throws
+throws
 --------------------------------------------------------------------------------
 
 Focus on: Shot Put, then Discus
@@ -163,7 +163,7 @@ WOMEN'S TEAM
 ================================================================================
 
 --------------------------------------------------------------------------------
-Sprints
+sprints
 --------------------------------------------------------------------------------
 
 Focus on: 400m (primary open), 4x100m (relay)
@@ -188,7 +188,7 @@ the A relay. Open 100m/200m only when margin data clearly supports it.
 
 
 --------------------------------------------------------------------------------
-Distance
+distance
 --------------------------------------------------------------------------------
 
 Focus on: Steeplechase, then 5000m, then 4x400m / 1500m
@@ -213,17 +213,17 @@ Coaching read: Steeple → 5K → 4x400/1500m hierarchy. Don't default milers to
 
 
 --------------------------------------------------------------------------------
-Hurdles
+hurdles
 --------------------------------------------------------------------------------
 
-Focus on: 400m Hurdles
+Focus on: 400m hurdles
 
 Rank | Event        | Why
 -----|--------------|----------------------------------------------------------
-1    | 400m Hurdles | Best margin in the group: beats 100mH (26–18), beats 4x400
+1    | 400m hurdles | Best margin in the group: beats 100mH (26–18), beats 4x400
      |              | strongly (25–9), beats 4x100 (17–13). Highest clear rate
      |              | among women's hurdle events (40%).
-2    | 100m Hurdles | For sprint-hurdle specialists. Loses to 400mH on margin but
+2    | 100m hurdles | For sprint-hurdle specialists. Loses to 400mH on margin but
      |              | still clearing-viable.
 3    | 4x100m       | Beats 100mH on margin (25–21). Relay option for hurdlers with
      |              | speed.
@@ -235,7 +235,7 @@ Coaching read: Clearing-capable women hurdlers should almost all default to
 
 
 --------------------------------------------------------------------------------
-Jumps
+jumps
 --------------------------------------------------------------------------------
 
 Focus on: High Jump, then Triple Jump
@@ -256,7 +256,7 @@ lead with high jump, then triple.
 
 
 --------------------------------------------------------------------------------
-Throws
+throws
 --------------------------------------------------------------------------------
 
 Focus on: Discus, then Shot Put
@@ -299,11 +299,11 @@ QUICK REFERENCE — CLEARING-CAPABLE ATHLETE FOCUS
 
 Group     | Men — focus here              | Women — focus here
 ----------|-------------------------------|----------------------------------
-Sprints   | 400m, 4x100                   | 400m, 4x100
-Distance  | Steeple → 5000m → 1500m       | Steeple → 5000m → 4x400/1500m
-Hurdles   | 400mH, 4x100                  | 400mH
-Jumps     | Triple → High                 | High → Triple
-Throws    | Shot → Discus                 | Discus → Shot
+sprints   | 400m, 4x100                   | 400m, 4x100
+distance  | Steeple → 5000m → 1500m       | Steeple → 5000m → 4x400/1500m
+hurdles   | 400mH, 4x100                  | 400mH
+jumps     | Triple → High                 | High → Triple
+throws    | Shot → Discus                 | Discus → Shot
 
 
 SHIFT FROM CLEAR-RATE REPORT

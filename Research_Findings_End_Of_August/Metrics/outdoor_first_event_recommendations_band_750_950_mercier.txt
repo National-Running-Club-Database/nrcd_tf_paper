@@ -46,14 +46,14 @@ Overall outdoor openers with highest mean Mercier (1999) (min n=10)
 Outdoor opener — mean Mercier (1999) by gender × event group
 ------------------------------------------------------------
 
-Men — Sprints  (n=118 athlete-years, mean Mercier (1999)=645.8)
+Men — sprints  (n=118 athlete-years, mean Mercier (1999)=645.8)
   Event                     n      mean    median
   400m                     23     668.7     661.0
   200m                     58     652.6     650.5
   100m                     37     621.0     602.0
   → Highest mean Mercier (1999) (n≥5): 400m (668.7, n=23)
 
-Men — Distance  (n=133 athlete-years, mean Mercier (1999)=663.4)
+Men — distance  (n=133 athlete-years, mean Mercier (1999)=663.4)
   Event                     n      mean    median
   3000m                     1     690.0     690.0
   800m                     57     674.2     670.0
@@ -63,33 +63,33 @@ Men — Distance  (n=133 athlete-years, mean Mercier (1999)=663.4)
   Mile                      2     628.0     628.0
   → Highest mean Mercier (1999) (n≥5): 800m (674.2, n=57)
 
-Men — Hurdles  (n=14 athlete-years, mean Mercier (1999)=677.6)
+Men — hurdles  (n=14 athlete-years, mean Mercier (1999)=677.6)
   Event                     n      mean    median
-  110m Hurdles              8     681.2     696.0
-  400m Hurdles              6     672.7     666.5
-  → Highest mean Mercier (1999) (n≥5): 110m Hurdles (681.2, n=8)
+  110m hurdles              8     681.2     696.0
+  400m hurdles              6     672.7     666.5
+  → Highest mean Mercier (1999) (n≥5): 110m hurdles (681.2, n=8)
 
-Men — Jumps  (n=43 athlete-years, mean Mercier (1999)=604.0)
+Men — jumps  (n=43 athlete-years, mean Mercier (1999)=604.0)
   Event                     n      mean    median
   High Jump                13     620.1     602.0
   Triple Jump               5     617.0     603.0
   Long Jump                25     593.0     593.0
   → Highest mean Mercier (1999) (n≥5): High Jump (620.1, n=13)
 
-Men — Throws  (n=13 athlete-years, mean Mercier (1999)=682.3)
+Men — throws  (n=13 athlete-years, mean Mercier (1999)=682.3)
   Event                     n      mean    median
   Discus                    4     692.5     680.0
   Shot Put                  9     677.8     672.0
   → Highest mean Mercier (1999) (n≥5): Shot Put (677.8, n=9)
 
-Women — Sprints  (n=61 athlete-years, mean Mercier (1999)=614.8)
+Women — sprints  (n=61 athlete-years, mean Mercier (1999)=614.8)
   Event                     n      mean    median
   400m                     23     624.6     614.0
   200m                     23     612.2     612.0
   100m                     15     603.9     599.0
   → Highest mean Mercier (1999) (n≥5): 400m (624.6, n=23)
 
-Women — Distance  (n=88 athlete-years, mean Mercier (1999)=624.2)
+Women — distance  (n=88 athlete-years, mean Mercier (1999)=624.2)
   Event                     n      mean    median
   3000m                     4     626.8     622.5
   3000m Steeplechase        6     626.7     618.5
@@ -99,13 +99,13 @@ Women — Distance  (n=88 athlete-years, mean Mercier (1999)=624.2)
   5000m                    27     622.0     611.0
   → Highest mean Mercier (1999) (n≥5): 3000m Steeplechase (626.7, n=6)
 
-Women — Hurdles  (n=11 athlete-years, mean Mercier (1999)=623.7)
+Women — hurdles  (n=11 athlete-years, mean Mercier (1999)=623.7)
   Event                     n      mean    median
-  400m Hurdles              9     633.1     639.0
-  100m Hurdles              2     581.5     581.5
-  → Highest mean Mercier (1999) (n≥5): 400m Hurdles (633.1, n=9)
+  400m hurdles              9     633.1     639.0
+  100m hurdles              2     581.5     581.5
+  → Highest mean Mercier (1999) (n≥5): 400m hurdles (633.1, n=9)
 
-Women — Jumps  (n=24 athlete-years, mean Mercier (1999)=653.5)
+Women — jumps  (n=24 athlete-years, mean Mercier (1999)=653.5)
   Event                     n      mean    median
   High Jump                 7     674.9     670.0
   Triple Jump              11     666.7     642.0
@@ -115,15 +115,15 @@ Women — Jumps  (n=24 athlete-years, mean Mercier (1999)=653.5)
 Headline recommendations (n≥5 within gender × group)
 ----------------------------------------------------
 Outdoor season openers:
-  Outdoor | Men Sprints: 400m (mean Mercier (1999) 668.7, n=23)
-  Outdoor | Men Distance: 800m (mean Mercier (1999) 674.2, n=57)
-  Outdoor | Men Hurdles: 110m Hurdles (mean Mercier (1999) 681.2, n=8)
-  Outdoor | Men Jumps: High Jump (mean Mercier (1999) 620.1, n=13)
-  Outdoor | Men Throws: Shot Put (mean Mercier (1999) 677.8, n=9)
-  Outdoor | Women Sprints: 400m (mean Mercier (1999) 624.6, n=23)
-  Outdoor | Women Distance: 3000m Steeplechase (mean Mercier (1999) 626.7, n=6)
-  Outdoor | Women Hurdles: 400m Hurdles (mean Mercier (1999) 633.1, n=9)
-  Outdoor | Women Jumps: High Jump (mean Mercier (1999) 674.9, n=7)
+  Outdoor | Men sprints: 400m (mean Mercier (1999) 668.7, n=23)
+  Outdoor | Men distance: 800m (mean Mercier (1999) 674.2, n=57)
+  Outdoor | Men hurdles: 110m hurdles (mean Mercier (1999) 681.2, n=8)
+  Outdoor | Men jumps: High Jump (mean Mercier (1999) 620.1, n=13)
+  Outdoor | Men throws: Shot Put (mean Mercier (1999) 677.8, n=9)
+  Outdoor | Women sprints: 400m (mean Mercier (1999) 624.6, n=23)
+  Outdoor | Women distance: 3000m Steeplechase (mean Mercier (1999) 626.7, n=6)
+  Outdoor | Women hurdles: 400m hurdles (mean Mercier (1999) 633.1, n=9)
+  Outdoor | Women jumps: High Jump (mean Mercier (1999) 674.9, n=7)
 
 Caveats:
   • Conditioning on outdoor opener already in 750–950 truncates

@@ -16,8 +16,8 @@ PROJECT_ROOT = ROOT.parent
 if str(PROJECT_ROOT) not in sys.path:
     sys.path.insert(0, str(PROJECT_ROOT))
 for lib in (
-    ROOT / "Distance_Events_Counting" / ".pylibs",
-    ROOT / "Sprints_Events_Counting" / ".pylibs",
+    ROOT / "distance_events_counting" / ".pylibs",
+    ROOT / "sprints_events_counting" / ".pylibs",
 ):
     if lib.exists():
         sys.path.insert(0, str(lib))
@@ -45,7 +45,7 @@ RNG = random.Random(42)
 
 EVENT_MAP = {
     int(r["running_event_id"]): r["event_name"]
-    for r in csv.DictReader(open(ROOT / "Distance_Events_Counting" / "running_event.csv"))
+    for r in csv.DictReader(open(ROOT / "distance_events_counting" / "running_event.csv"))
 }
 
 THRESHOLDS = {
@@ -80,27 +80,27 @@ THRESHOLDS = {
 }
 
 DISCIPLINES = [
-    ("Sprints", "Sprints_Events_Counting", "Sprinters", {
+    ("Sprints", "sprints_events_counting", "Sprinters", {
         3: "100m", 4: "200m", 6: "400m"
     }, ["100m", "200m", "400m"], [
         ("100m", "200m"), ("100m", "400m"), ("200m", "400m")
     ]),
-    ("Distance", "Distance_Events_Counting", "Distance", {
+    ("Distance", "distance_events_counting", "Distance", {
         9: "800m", 11: "1500m", 17: "5000m", 20: "3000m Steeplechase"
     }, ["800m", "1500m", "3000m Steeplechase", "5000m"], [
         ("800m", "1500m"), ("800m", "3000m Steeplechase"), ("800m", "5000m"),
         ("1500m", "3000m Steeplechase"), ("1500m", "5000m"),
         ("3000m Steeplechase", "5000m"),
     ]),
-    ("Hurdles", "Hurdles_Events_Counting", "Hurdles", {
+    ("Hurdles", "hurdles_events_counting", "Hurdles", {
         35: "110m Hurdles", 37: "400m Hurdles", 34: "100m Hurdles", 36: "400m Hurdles"
     }, None, None),
-    ("Jumps", "Jumps_Events_Counting", "Jumps", {
+    ("Jumps", "jumps_events_counting", "Jumps", {
         38: "Long Jump", 39: "Triple Jump", 40: "High Jump"
     }, ["Long Jump", "Triple Jump", "High Jump"], [
         ("Long Jump", "Triple Jump"), ("Long Jump", "High Jump"), ("Triple Jump", "High Jump")
     ]),
-    ("Throws", "Throws_Events_Counting", "Throws", {
+    ("Throws", "throws_events_counting", "Throws", {
         41: "Shot Put", 42: "Discus"
     }, ["Shot Put", "Discus"], [("Shot Put", "Discus")]),
 ]
@@ -503,7 +503,7 @@ def run_rq1c(lines: list[str], csv_rows: list[dict]) -> None:
     lines.append("## Distance — Clear-rate comparisons (Fisher's exact)")
     for gender in ("Men", "Women"):
         em = {9: "800m", 11: "1500m", 17: "5000m", 20: "3000m Steeplechase"}
-        rows = load_combined("Distance_Events_Counting", "Distance", gender, em)
+        rows = load_combined("distance_events_counting", "Distance", gender, em)
         ab = athlete_event_bests(rows, em, gender)
         for ev_a, ev_b in [("3000m Steeplechase", "1500m"), ("5000m", "1500m")]:
             both = [pts for pts in ab.values() if ev_a in pts and ev_b in pts]
@@ -551,7 +551,7 @@ def plot_improved_clear_rates(csv_rows: list[dict]) -> None:
         cis_lo = []
         cis_hi = []
         for ev in events:
-            folder = "Distance_Events_Counting"
+            folder = "distance_events_counting"
             rows = load_combined(folder, "Distance", gender, {9: "800m", 11: "1500m", 17: "5000m", 20: "3000m Steeplechase"})
             ab = athlete_event_bests(rows, {9: "800m", 11: "1500m", 17: "5000m", 20: "3000m Steeplechase"}, gender)
             nc = sum(1 for pts in ab.values() if ev in pts and pts[ev] >= THRESHOLDS[(gender, ev)])
@@ -577,7 +577,7 @@ def plot_improved_clear_rates(csv_rows: list[dict]) -> None:
 
 def write_improved_findings(rq1c_text: str) -> None:
     src = ROOT / "findings.md"
-    dst = OUT / "improved_findings.md"
+    dst = OUT / "improvedFindings.md"
 
     # Parse key stats from RQ1C output
     men_1500_5k = "p=3.89e-01" in rq1c_text or "p=0.389" in rq1c_text
@@ -671,7 +671,7 @@ def _run_once(metric: str, out_dir: Path) -> None:
         f"Metric: {metric}",
         "",
     ]
-    top8_csv = ROOT / "RQ1B_Nationals" / "rq1b_nationals_top8_all_seasons.csv"
+    top8_csv = ROOT / "rq1b_nationals" / "rq1b_nationals_top8_all_seasons.csv"
     if top8_csv.exists() and metric == "wa":
         by_key = defaultdict(list)
         for r in csv.DictReader(open(top8_csv)):

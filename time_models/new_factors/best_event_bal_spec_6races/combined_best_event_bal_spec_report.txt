@@ -45,23 +45,23 @@ Strategy vs bal_spec alone (wins / mean Δ)
 Pair-level CV median |error|
 ----------------------------
 Pair                                 n    Pool     Bal     BIF      BE   B×BIF    B×BE    Hier Best
-Men Distance 1500m->5000m           34 16.844s 17.172s 17.349s 17.349s 16.250s 16.250s 16.250s bal_x_best_is_from
-Men Distance 1500m->800m            48  3.286s  2.931s  2.333s  2.422s  2.121s  2.000s  2.000s bal_x_best_event
-Men Distance 5000m->1500m           34  4.545s  4.837s  4.284s  4.998s  4.527s  4.825s  4.825s best_is_from
-Men Distance 5000m->800m            24  2.550s  2.143s  1.892s  2.550s  1.622s  1.622s  1.622s bal_x_best_is_from
-Men Distance 800m->1500m            48  6.660s  6.787s  4.819s  4.547s  4.496s  4.220s  4.031s hierarchical_all_three
-Men Distance 800m->5000m            24 15.963s 23.880s 21.383s 13.316s 21.892s 18.004s 19.139s best_event
-Men Sprints 100m->200m              33  0.392s  0.455s  0.372s  0.366s  0.390s  0.390s  0.390s best_event
-Men Sprints 200m->100m              33  0.144s  0.169s  0.145s  0.141s  0.146s  0.141s  0.141s best_event
-Men Sprints 200m->400m              22  1.402s  1.937s  1.402s  1.402s  1.937s  1.937s  1.937s pooled
-Men Sprints 400m->200m              22  0.457s  0.487s  0.540s  0.457s  0.540s  0.540s  0.540s pooled
+Men distance 1500m->5000m           34 16.844s 17.172s 17.349s 17.349s 16.250s 16.250s 16.250s bal_x_best_is_from
+Men distance 1500m->800m            48  3.286s  2.931s  2.333s  2.422s  2.121s  2.000s  2.000s bal_x_best_event
+Men distance 5000m->1500m           34  4.545s  4.837s  4.284s  4.998s  4.527s  4.825s  4.825s best_is_from
+Men distance 5000m->800m            24  2.550s  2.143s  1.892s  2.550s  1.622s  1.622s  1.622s bal_x_best_is_from
+Men distance 800m->1500m            48  6.660s  6.787s  4.819s  4.547s  4.496s  4.220s  4.031s hierarchical_all_three
+Men distance 800m->5000m            24 15.963s 23.880s 21.383s 13.316s 21.892s 18.004s 19.139s best_event
+Men sprints 100m->200m              33  0.392s  0.455s  0.372s  0.366s  0.390s  0.390s  0.390s best_event
+Men sprints 200m->100m              33  0.144s  0.169s  0.145s  0.141s  0.146s  0.141s  0.141s best_event
+Men sprints 200m->400m              22  1.402s  1.937s  1.402s  1.402s  1.937s  1.937s  1.937s pooled
+Men sprints 400m->200m              22  0.457s  0.487s  0.540s  0.457s  0.540s  0.540s  0.540s pooled
 
 Dedicated bal×best_event formulas (n≥12)
 ----------------------------------------------------
-  [specialized ∩ best_1500m / best_is_from] Men Distance 1500m->5000m n=21: 5000m = 3.806 × 1500m  CV=11.904s
-  [specialized ∩ best_1500m / best_is_from] Men Distance 1500m->800m n=23: 800m = 0.497 × 1500m − 0.087  CV=1.370s
-  [specialized ∩ best_1500m / best_not_from] Men Distance 5000m->800m n=18: 800m = 6.459 + 0.125 × 5000m  CV=1.847s
-  [specialized ∩ best_1500m / best_not_from] Men Distance 800m->5000m n=18: 5000m = 111.435 + 6.737 × 800m  CV=12.723s
+  [specialized ∩ best_1500m / best_is_from] Men distance 1500m->5000m n=21: 5000m = 3.806 × 1500m  CV=11.904s
+  [specialized ∩ best_1500m / best_is_from] Men distance 1500m->800m n=23: 800m = 0.497 × 1500m − 0.087  CV=1.370s
+  [specialized ∩ best_1500m / best_not_from] Men distance 5000m->800m n=18: 800m = 6.459 + 0.125 × 5000m  CV=1.847s
+  [specialized ∩ best_1500m / best_not_from] Men distance 800m->5000m n=18: 5000m = 111.435 + 6.737 × 800m  CV=12.723s
 
 Cell power
 ----------

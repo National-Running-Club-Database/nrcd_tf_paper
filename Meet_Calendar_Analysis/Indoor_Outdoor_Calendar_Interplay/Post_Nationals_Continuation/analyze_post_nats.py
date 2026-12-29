@@ -1,7 +1,7 @@
 """Post-NIRCA-Nationals continuation: do indoor↔outdoor calendar recommendations change?
 
 Compares athletes who keep racing after April nationals vs the pre-nationals-only
-calendar framing used in Indoor_Outdoor_Calendar_Interplay.
+calendar framing used in indoor_outdoor_calendar_interplay.
 
 Outputs a separate findings file under ``output/``.
 """
@@ -18,7 +18,7 @@ import numpy as np
 import pandas as pd
 
 HERE = Path(__file__).resolve().parent
-PARENT = HERE.parent.parent  # Meet_Calendar_Analysis
+PARENT = HERE.parent.parent  # meet_calendar_analysis
 REPO = PARENT.parent
 OUT = HERE / "output"
 OUT.mkdir(parents=True, exist_ok=True)
@@ -344,7 +344,7 @@ def write_findings(
         "Question",
         "--------",
         "If an athlete plans to keep racing after April NIRCA Nationals, do the",
-        "indoor↔outdoor calendar recommendations from Indoor_Outdoor_Calendar_Interplay",
+        "indoor↔outdoor calendar recommendations from indoor_outdoor_calendar_interplay",
         "change?",
         "",
         "Setup",
@@ -500,7 +500,7 @@ def write_findings(
         "Artifacts",
         "---------",
         "  output/post_nats_calendar_findings.txt",
-        "  output/Summary_findings.md",
+        "  output/summaryFindings.md",
         "  output/post_nats_runway_distribution.csv",
         "  output/post_nats_runway_by_gender_discipline.csv",
         "  output/post_nats_policy_comparison.csv",
@@ -558,13 +558,13 @@ def write_findings(
         "## Run",
         "",
         "```bash",
-        "python Meet_Calendar_Analysis/Indoor_Outdoor_Calendar_Interplay/Post_Nationals_Continuation/analyze_post_nats.py",
+        "python meet_calendar_analysis/indoor_outdoor_calendar_interplay/post_nationals_continuation/analyze_post_nats.py",
         "```",
         "",
     ]
-    (OUT / "Summary_findings.md").write_text("\n".join(md) + "\n")
+    (OUT / "summaryFindings.md").write_text("\n".join(md) + "\n")
     print(f"Wrote {text_path}")
-    print(f"Wrote {OUT / 'Summary_findings.md'}")
+    print(f"Wrote {OUT / 'summaryFindings.md'}")
 
 
 def main(argv: list[str] | None = None) -> None:

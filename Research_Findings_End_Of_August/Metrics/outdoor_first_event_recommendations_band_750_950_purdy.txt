@@ -43,14 +43,14 @@ Overall outdoor openers with highest mean Gardner–Purdy (min n=10)
 Outdoor opener — mean Gardner–Purdy by gender × event group
 ------------------------------------------------------------
 
-Men — Sprints  (n=125 athlete-years, mean Gardner–Purdy=766.3)
+Men — sprints  (n=125 athlete-years, mean Gardner–Purdy=766.3)
   Event                     n      mean    median
   400m                     26     794.0     787.5
   200m                     50     767.3     767.8
   100m                     49     750.7     740.5
   → Highest mean Gardner–Purdy (n≥5): 400m (794.0, n=26)
 
-Men — Distance  (n=133 athlete-years, mean Gardner–Purdy=792.1)
+Men — distance  (n=133 athlete-years, mean Gardner–Purdy=792.1)
   Event                     n      mean    median
   3000m                     1     845.5     845.5
   5000m                    28     820.1     818.1
@@ -60,20 +60,20 @@ Men — Distance  (n=133 athlete-years, mean Gardner–Purdy=792.1)
   3000m Steeplechase        4     635.9     644.0
   → Highest mean Gardner–Purdy (n≥5): 5000m (820.1, n=28)
 
-Men — Hurdles  (n=5 athlete-years, mean Gardner–Purdy=486.6)
+Men — hurdles  (n=5 athlete-years, mean Gardner–Purdy=486.6)
   Event                     n      mean    median
-  400m Hurdles              3     549.5     568.4
-  110m Hurdles              2     392.2     392.2
-  → Highest mean Gardner–Purdy (n≥5): 400m Hurdles (549.5, n=3)
+  400m hurdles              3     549.5     568.4
+  110m hurdles              2     392.2     392.2
+  → Highest mean Gardner–Purdy (n≥5): 400m hurdles (549.5, n=3)
 
-Women — Sprints  (n=71 athlete-years, mean Gardner–Purdy=470.4)
+Women — sprints  (n=71 athlete-years, mean Gardner–Purdy=470.4)
   Event                     n      mean    median
   400m                     21     477.8     466.5
   100m                     37     470.5     475.1
   200m                     13     458.1     473.2
   → Highest mean Gardner–Purdy (n≥5): 400m (477.8, n=21)
 
-Women — Distance  (n=89 athlete-years, mean Gardner–Purdy=514.0)
+Women — distance  (n=89 athlete-years, mean Gardner–Purdy=514.0)
   Event                     n      mean    median
   5000m                    27     538.9     528.8
   3000m                     4     527.3     523.1
@@ -83,20 +83,20 @@ Women — Distance  (n=89 athlete-years, mean Gardner–Purdy=514.0)
   3000m Steeplechase        4     348.0     351.8
   → Highest mean Gardner–Purdy (n≥5): 5000m (538.9, n=27)
 
-Women — Hurdles  (n=5 athlete-years, mean Gardner–Purdy=345.9)
+Women — hurdles  (n=5 athlete-years, mean Gardner–Purdy=345.9)
   Event                     n      mean    median
-  400m Hurdles              5     345.9     350.5
-  → Highest mean Gardner–Purdy (n≥5): 400m Hurdles (345.9, n=5)
+  400m hurdles              5     345.9     350.5
+  → Highest mean Gardner–Purdy (n≥5): 400m hurdles (345.9, n=5)
 
 Headline recommendations (n≥5 within gender × group)
 ----------------------------------------------------
 Outdoor season openers:
-  Outdoor | Men Sprints: 400m (mean Gardner–Purdy 794.0, n=26)
-  Outdoor | Men Distance: 5000m (mean Gardner–Purdy 820.1, n=28)
-  Outdoor | Men Hurdles: 400m Hurdles (mean Gardner–Purdy 549.5, n=3)
-  Outdoor | Women Sprints: 400m (mean Gardner–Purdy 477.8, n=21)
-  Outdoor | Women Distance: 5000m (mean Gardner–Purdy 538.9, n=27)
-  Outdoor | Women Hurdles: 400m Hurdles (mean Gardner–Purdy 345.9, n=5)
+  Outdoor | Men sprints: 400m (mean Gardner–Purdy 794.0, n=26)
+  Outdoor | Men distance: 5000m (mean Gardner–Purdy 820.1, n=28)
+  Outdoor | Men hurdles: 400m hurdles (mean Gardner–Purdy 549.5, n=3)
+  Outdoor | Women sprints: 400m (mean Gardner–Purdy 477.8, n=21)
+  Outdoor | Women distance: 5000m (mean Gardner–Purdy 538.9, n=27)
+  Outdoor | Women hurdles: 400m hurdles (mean Gardner–Purdy 345.9, n=5)
 
 Caveats:
   • Conditioning on outdoor opener already in 750–950 truncates

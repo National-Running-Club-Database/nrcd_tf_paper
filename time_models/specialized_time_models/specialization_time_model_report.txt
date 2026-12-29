@@ -24,18 +24,18 @@ Model evaluation:
 
 Cohort sizes (6-race athlete-seasons)
 --------------------------------
-  Men Distance: n=58  median spread=63.0 WA  specialized=40 (69%)  balanced=18
-  Men Sprints: n=39  median spread=63.0 WA  specialized=21 (54%)  balanced=18
-  Women Distance: n=11  median spread=50.0 WA  specialized=6 (55%)  balanced=5
-  Women Sprints: n=12  median spread=57.5 WA  specialized=7 (58%)  balanced=5
+  Men distance: n=58  median spread=63.0 WA  specialized=40 (69%)  balanced=18
+  Men sprints: n=39  median spread=63.0 WA  specialized=21 (54%)  balanced=18
+  Women distance: n=11  median spread=50.0 WA  specialized=6 (55%)  balanced=5
+  Women sprints: n=12  median spread=57.5 WA  specialized=7 (58%)  balanced=5
 
 Pair-level comparison (linear OLS CV median |error|)
 -------------------------------------------------------
 Gender  Group     Pair            n     All    Spec     Bal   Δ(S-B) Better?
-Men     Distance  1500m->800m    48  3.011s  3.322s  1.232s  +2.090s balanced
-Men     Distance  800m->1500m    48  6.194s  6.719s  3.495s  +3.224s balanced
-Men     Sprints   100m->200m     33  0.393s  0.892s  0.239s  +0.653s balanced
-Men     Sprints   200m->100m     33  0.134s  0.257s  0.102s  +0.155s balanced
+Men     distance  1500m->800m    48  3.011s  3.322s  1.232s  +2.090s balanced
+Men     distance  800m->1500m    48  6.194s  6.719s  3.495s  +3.224s balanced
+Men     sprints   100m->200m     33  0.393s  0.892s  0.239s  +0.653s balanced
+Men     sprints   200m->100m     33  0.134s  0.257s  0.102s  +0.155s balanced
 
 Headline — specialization spread ≥50 WA vs balanced:
   Pairs with both cohorts n≥12: 4
@@ -46,10 +46,10 @@ Headline — specialization spread ≥50 WA vs balanced:
 
 Predicting toward best vs non-best event (linear CV)
 --------------------------------------------------
-  Men Distance 1500m->800m: to non-best 1.494s (n=31)  to best 2.230s (n=17)  Δ=-0.736s
-  Men Distance 800m->1500m: to non-best 3.686s (n=21)  to best 2.960s (n=27)  Δ=+0.726s
-  Men Sprints 100m->200m: to non-best 0.274s (n=20)  to best 0.447s (n=13)  Δ=-0.173s
-  Men Sprints 200m->100m: to non-best 0.200s (n=17)  to best 0.195s (n=16)  Δ=+0.005s
+  Men distance 1500m->800m: to non-best 1.494s (n=31)  to best 2.230s (n=17)  Δ=-0.736s
+  Men distance 800m->1500m: to non-best 3.686s (n=21)  to best 2.960s (n=27)  Δ=+0.726s
+  Men sprints 100m->200m: to non-best 0.274s (n=20)  to best 0.447s (n=13)  Δ=-0.173s
+  Men sprints 200m->100m: to non-best 0.200s (n=17)  to best 0.195s (n=16)  Δ=+0.005s
 
 Interpretation
 --------------

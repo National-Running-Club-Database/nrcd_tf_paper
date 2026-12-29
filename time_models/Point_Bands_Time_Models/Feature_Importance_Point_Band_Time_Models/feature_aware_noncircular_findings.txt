@@ -1,0 +1,54 @@
+Non-Circular Feature-Aware Point-Band Analysis — Findings
+============================================================
+
+Rule:
+  • Indoor ≥2 events in group → features from indoor marks (preferred).
+  • Else outdoor ≥2 events after excluding the prediction target →
+    features from those outdoor marks (never WA of the target).
+  • Else pooled only.
+  • pair_wa_gap_50 / from_stronger_wa only when both endpoints exist in
+    the indoor feature profile (non-circular for outdoor predictions).
+
+Population: outdoor 2024–2026 (Mar 1+), sprints & distance, no relays/steeple.
+Bands: 750–950, 800–1000, 850–1050. Pair n≥20; 5-fold CV MedAE.
+
+Band 750-950 (22 pairs)  mean pooled CV=4.6523s  mean best-route CV=4.2361s
+  best_is_from           beats pooled 9/22 (mean Δ +0.338s); best on 7 pairs
+  bal_x_best_event       beats pooled 4/22 (mean Δ -0.196s); best on 1 pairs
+  bal_spec               beats pooled 4/22 (mean Δ -0.301s); best on 3 pairs
+  best_event             beats pooled 3/22 (mean Δ -0.044s); best on 3 pairs
+  from_stronger_wa       beats pooled 2/22 (mean Δ -0.007s); best on 1 pairs
+  pair_wa_gap_50         beats pooled 0/22 (mean Δ -0.008s); best on 0 pairs
+  pooled best on 7/22 pairs
+  Eligibility (athlete-pair rows): indoor-features 736, outdoor-excl-target 226, pooled-only 496 (50% / 16% / 34%)
+
+Band 800-1000 (18 pairs)  mean pooled CV=3.0174s  mean best-route CV=2.9699s
+  best_is_from           beats pooled 5/18 (mean Δ -0.721s); best on 3 pairs
+  bal_spec               beats pooled 4/18 (mean Δ -0.302s); best on 3 pairs
+  bal_x_best_event       beats pooled 3/18 (mean Δ -0.319s); best on 1 pairs
+  best_event             beats pooled 1/18 (mean Δ -0.033s); best on 0 pairs
+  pair_wa_gap_50         beats pooled 0/18 (mean Δ +0.000s); best on 0 pairs
+  from_stronger_wa       beats pooled 0/18 (mean Δ +0.000s); best on 0 pairs
+  pooled best on 11/18 pairs
+  Eligibility (athlete-pair rows): indoor-features 456, outdoor-excl-target 128, pooled-only 286 (52% / 15% / 33%)
+
+Band 850-1050 (10 pairs)  mean pooled CV=2.6537s  mean best-route CV=2.6116s
+  best_is_from           beats pooled 3/10 (mean Δ -0.038s); best on 2 pairs
+  bal_spec               beats pooled 1/10 (mean Δ -0.017s); best on 1 pairs
+  bal_x_best_event       beats pooled 1/10 (mean Δ -0.022s); best on 0 pairs
+  pair_wa_gap_50         beats pooled 0/10 (mean Δ +0.000s); best on 0 pairs
+  from_stronger_wa       beats pooled 0/10 (mean Δ +0.000s); best on 0 pairs
+  best_event             beats pooled 0/10 (mean Δ -0.002s); best on 0 pairs
+  pooled best on 7/10 pairs
+  Eligibility (athlete-pair rows): indoor-features 206, outdoor-excl-target 44, pooled-only 138 (53% / 11% / 36%)
+
+Comparison to published circular claim (band 800–1000):
+  Published: pooled 4.41s → routed 2.88s (circular features allowed).
+  This run: pooled 3.0174s → best-route 2.9699s (non-circular eligibility; ineligible → pooled).
+
+Artifacts:
+  • pair_strategy_cv_noncircular_by_band.csv
+  • eligibility_by_pair.csv
+  • strategy_summary_noncircular.csv
+  • feature_importance_noncircular_band_*_report.txt
+Source: analyze_feature_aware_noncircular.py

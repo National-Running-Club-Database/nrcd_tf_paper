@@ -1,0 +1,36 @@
+MATCHED BANDING COMPARISON
+Width-200 bands. Band [800, 1000). Same 18 outdoor sprint and distance pairs.
+
+Unbanded mean CV MedAE, all 24 pairs: 6.768s
+Unbanded mean CV MedAE, matched 18 pairs: 4.642s
+Band [800, 1000) mean CV MedAE, matched 18 pairs: 2.838s
+
+Feedback draft: matched unbanded 4.64s → band 2.84s.
+The older 6.768s → 2.838s contrast used 24 unbanded pairs and 18 band pairs.
+
+Full-population men's 800→1500 line retained by the feedback draft:
+  Formula: 1500m = 27.594 + 1.856 × 800m
+
+Men's band [800, 1000) 800↔1500 fits omitted from the feedback-draft band table:
+  800m→1500m: {"intercept": 239.6985602445176, "slope": 0.01943975941693595}  n=79  CV 3.011s
+  1500m→800m: {"intercept": 125.82592370940513, "slope": -0.03516160928274862}  n=79  CV 2.116s
+
+Matched pairs
+  Men 1500m→5000m: unbanded 23.114s, band 12.327s
+  Men 1500m→800m: unbanded 2.991s, band 2.116s
+  Men 5000m→1500m: unbanded 5.817s, band 3.165s
+  Men 5000m→800m: unbanded 4.100s, band 2.230s
+  Men 800m→1500m: unbanded 6.304s, band 3.011s
+  Men 800m→5000m: unbanded 23.740s, band 19.215s
+  Men 100m→200m: unbanded 0.406s, band 0.202s
+  Men 100m→400m: unbanded 1.138s, band 0.875s
+  Men 200m→100m: unbanded 0.183s, band 0.120s
+  Men 200m→400m: unbanded 1.170s, band 0.838s
+  Men 400m→100m: unbanded 0.272s, band 0.203s
+  Men 400m→200m: unbanded 0.527s, band 0.209s
+  Women 1500m→800m: unbanded 3.658s, band 1.986s
+  Women 800m→1500m: unbanded 7.638s, band 3.301s
+  Women 100m→200m: unbanded 0.482s, band 0.307s
+  Women 200m→100m: unbanded 0.187s, band 0.144s
+  Women 200m→400m: unbanded 1.314s, band 0.634s
+  Women 400m→200m: unbanded 0.521s, band 0.197s

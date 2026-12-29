@@ -131,15 +131,15 @@ Sprints — Women
 Pair summary
 ------------
   Gender  Group     From     To          n        CV  Formula
-  Men     Distance  1500m    800m       24    0.911s  800m = 0.480 × 1500m
-  Men     Distance  800m     1500m      24    1.899s  1500m = 2.083 × 800m
-  Men     Sprints   100m     200m       45    0.126s  200m = 0.657 + 1.771×100m + 0.018093×100m²
-  Men     Sprints   200m     100m       45    0.062s  100m = -2.741 + 0.768×200m − 0.006817×200m²
-  Men     Sprints   200m     400m       13    0.410s  400m = 99.301 + -6.031×200m + 0.171313×200m²
-  Men     Sprints   400m     200m       13    0.167s  200m = -42.063 + 2.040×400m − 0.015009×400m²
-  Women   Sprints   100m     200m       21    0.148s  200m = exp(0.458 + 1.104×log(100m))
-  Women   Sprints   200m     100m       21    0.074s  100m = 200m × ratio_bin(200m)
-  Women   Sprints   200m     400m       12    0.430s  400m = -241.855 + 19.653×200m − 0.310924×200m²
-  Women   Sprints   400m     200m       12    0.084s  200m = 400m × ratio_bin(400m)
+  Men     distance  1500m    800m       24    0.911s  800m = 0.480 × 1500m
+  Men     distance  800m     1500m      24    1.899s  1500m = 2.083 × 800m
+  Men     sprints   100m     200m       45    0.126s  200m = 0.657 + 1.771×100m + 0.018093×100m²
+  Men     sprints   200m     100m       45    0.062s  100m = -2.741 + 0.768×200m − 0.006817×200m²
+  Men     sprints   200m     400m       13    0.410s  400m = 99.301 + -6.031×200m + 0.171313×200m²
+  Men     sprints   400m     200m       13    0.167s  200m = -42.063 + 2.040×400m − 0.015009×400m²
+  Women   sprints   100m     200m       21    0.148s  200m = exp(0.458 + 1.104×log(100m))
+  Women   sprints   200m     100m       21    0.074s  100m = 200m × ratio_bin(200m)
+  Women   sprints   200m     400m       12    0.430s  400m = -241.855 + 19.653×200m − 0.310924×200m²
+  Women   sprints   400m     200m       12    0.084s  200m = 400m × ratio_bin(400m)
 
 Source: six_to_ten_races_time_models/build_bal_spec_6_to_10_models.py

@@ -1,4 +1,4 @@
-"""CLI for Indoor_Outdoor_Calendar_Interplay.
+"""CLI for indoor_outdoor_calendar_interplay.
 
 Usage:
   python main.py           # combined indoor + pre-nats outdoor calendar
@@ -25,7 +25,7 @@ def main(argv: list[str] | None = None) -> None:
     )
     args = parser.parse_args(argv)
     if args.command == "post_nats":
-        script = HERE / "Post_Nationals_Continuation" / "main.py"
+        script = HERE / "post_nationals_continuation" / "main.py"
         raise SystemExit(subprocess.call([sys.executable, str(script)]))
     from analyze_interplay import main as interplay_main
 

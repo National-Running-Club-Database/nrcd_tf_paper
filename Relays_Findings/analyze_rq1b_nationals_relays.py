@@ -24,7 +24,7 @@ from relay_rq1_data import (
 )
 
 for lib in (
-    NON_RELAYS_ROOT := ROOT.parent / "non_relays_findings" / "Sprints_Events_Counting" / ".pylibs",
+    NON_RELAYS_ROOT := ROOT.parent / "non_relays_findings" / "sprints_events_counting" / ".pylibs",
 ):
     if lib.exists():
         sys.path.insert(0, str(lib))
@@ -36,7 +36,7 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import numpy as np
 
-OUTPUT = ROOT / "RQ1B_Nationals"
+OUTPUT = ROOT / "rq1b_nationals"
 OUTPUT.mkdir(exist_ok=True)
 
 
@@ -90,7 +90,7 @@ def event_jobs(gender: str) -> list[tuple[str, str, str, int]]:
     for disc, folder, prefix, ids, _ in DISCIPLINE_INDIVIDUAL:
         for eid in sorted(ids):
             jobs.append((disc, folder, prefix, eid))
-    h_folder, h_prefix = "Hurdles_Relays_Findings", "Hurdles"
+    h_folder, h_prefix = "hurdles_relays_findings", "Hurdles"
     for eid in sorted(hurdles_event_ids(gender)):
         jobs.append(("Hurdles", h_folder, h_prefix, eid))
     r_folder, r_prefix = RELAY_SOURCE

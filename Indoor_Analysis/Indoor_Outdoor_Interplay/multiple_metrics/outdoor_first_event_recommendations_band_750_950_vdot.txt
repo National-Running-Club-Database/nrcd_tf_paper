@@ -42,14 +42,14 @@ Overall outdoor openers with highest mean VDOT (min n=10)
 Outdoor opener — mean VDOT by gender × event group
 ------------------------------------------------------------
 
-Men — Sprints  (n=131 athlete-years, mean VDOT=93.3)
+Men — sprints  (n=131 athlete-years, mean VDOT=93.3)
   Event                     n      mean    median
   100m                     63      95.7      95.4
   200m                     48      94.0      94.5
   400m                     20      83.8      83.5
   → Highest mean VDOT (n≥5): 100m (95.7, n=63)
 
-Men — Distance  (n=127 athlete-years, mean VDOT=70.3)
+Men — distance  (n=127 athlete-years, mean VDOT=70.3)
   Event                     n      mean    median
   800m                     62      72.4      72.4
   5000m                    26      69.0      68.9
@@ -58,20 +58,20 @@ Men — Distance  (n=127 athlete-years, mean VDOT=70.3)
   3000m Steeplechase        4      59.9      60.2
   → Highest mean VDOT (n≥5): 800m (72.4, n=62)
 
-Men — Hurdles  (n=5 athlete-years, mean VDOT=71.6)
+Men — hurdles  (n=5 athlete-years, mean VDOT=71.6)
   Event                     n      mean    median
-  110m Hurdles              2      72.4      72.4
-  400m Hurdles              3      71.1      72.1
-  → Highest mean VDOT (n≥5): 110m Hurdles (72.4, n=2)
+  110m hurdles              2      72.4      72.4
+  400m hurdles              3      71.1      72.1
+  → Highest mean VDOT (n≥5): 110m hurdles (72.4, n=2)
 
-Women — Sprints  (n=72 athlete-years, mean VDOT=76.9)
+Women — sprints  (n=72 athlete-years, mean VDOT=76.9)
   Event                     n      mean    median
   100m                     46      79.4      79.3
   200m                     17      75.7      75.8
   400m                      9      66.5      66.0
   → Highest mean VDOT (n≥5): 100m (79.4, n=46)
 
-Women — Distance  (n=88 athlete-years, mean VDOT=55.5)
+Women — distance  (n=88 athlete-years, mean VDOT=55.5)
   Event                     n      mean    median
   800m                     30      57.6      57.5
   1500m                    22      55.4      55.2
@@ -81,21 +81,21 @@ Women — Distance  (n=88 athlete-years, mean VDOT=55.5)
   3000m Steeplechase        4      46.2      46.3
   → Highest mean VDOT (n≥5): 800m (57.6, n=30)
 
-Women — Hurdles  (n=5 athlete-years, mean VDOT=61.6)
+Women — hurdles  (n=5 athlete-years, mean VDOT=61.6)
   Event                     n      mean    median
-  100m Hurdles              3      63.3      64.4
-  400m Hurdles              2      59.0      59.0
-  → Highest mean VDOT (n≥5): 100m Hurdles (63.3, n=3)
+  100m hurdles              3      63.3      64.4
+  400m hurdles              2      59.0      59.0
+  → Highest mean VDOT (n≥5): 100m hurdles (63.3, n=3)
 
 Headline recommendations (n≥5 within gender × group)
 ----------------------------------------------------
 Outdoor season openers:
-  Outdoor | Men Sprints: 100m (mean VDOT 95.7, n=63)
-  Outdoor | Men Distance: 800m (mean VDOT 72.4, n=62)
-  Outdoor | Men Hurdles: 110m Hurdles (mean VDOT 72.4, n=2)
-  Outdoor | Women Sprints: 100m (mean VDOT 79.4, n=46)
-  Outdoor | Women Distance: 800m (mean VDOT 57.6, n=30)
-  Outdoor | Women Hurdles: 100m Hurdles (mean VDOT 63.3, n=3)
+  Outdoor | Men sprints: 100m (mean VDOT 95.7, n=63)
+  Outdoor | Men distance: 800m (mean VDOT 72.4, n=62)
+  Outdoor | Men hurdles: 110m hurdles (mean VDOT 72.4, n=2)
+  Outdoor | Women sprints: 100m (mean VDOT 79.4, n=46)
+  Outdoor | Women distance: 800m (mean VDOT 57.6, n=30)
+  Outdoor | Women hurdles: 100m hurdles (mean VDOT 63.3, n=3)
 
 Caveats:
   • Conditioning on outdoor opener already in 750–950 truncates

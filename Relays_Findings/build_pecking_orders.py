@@ -8,11 +8,11 @@ from pathlib import Path
 ROOT = Path(__file__).parent
 
 DISCIPLINES = [
-    ("Sprints", "Sprinters_Relays_Findings"),
-    ("Distance", "Distance_Relays_Findings"),
-    ("Hurdles", "Hurdles_Relays_Findings"),
-    ("Jumps", "Jumps_Relays_Findings"),
-    ("Throws", "Throws_Relays_Findings"),
+    ("Sprints", "sprinters_relays_findings"),
+    ("Distance", "distance_relays_findings"),
+    ("Hurdles", "hurdles_relays_findings"),
+    ("Jumps", "jumps_relays_findings"),
+    ("Throws", "throws_relays_findings"),
 ]
 GENDERS = [("Men", "men"), ("Women", "women")]
 VARIANTS = [

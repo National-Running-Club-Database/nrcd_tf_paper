@@ -16,11 +16,11 @@ from pathlib import Path
 MODULE_ROOT = Path(__file__).resolve().parent
 
 SUCCESSOR_MAP = {
-    "NIRCA_Nationals_Strategy/": "../relays_findings/RQ1B_Nationals/, ../new_steeplechase_data/RQ1B_Nationals/",
-    "Number_Of_Events/": "../number_of_events_question/, ../causal_analysis/",
-    "Pairwise_Events/": "../non_relays_findings/*_Events_Counting/, ../indoor_analysis/RQ1A_Best_Event/",
-    "Indoor_Outdoor_Interplay/": "../indoor_analysis/Indoor_Outdoor_Interplay/",
-    "Time_Models/": "../time_models/, ../indoor_analysis/Feature_Importance_Point_Band_Time_Models/",
+    "nirca_nationals_strategy/": "../relays_findings/rq1b_nationals/, ../new_steeplechase_data/rq1b_nationals/",
+    "number_of_events/": "../number_of_events_question/, ../causal_analysis/",
+    "pairwise_events/": "../non_relays_findings/*_Events_Counting/, ../indoor_analysis/rq1a_best_event/",
+    "indoor_outdoor_interplay/": "../indoor_analysis/indoor_outdoor_interplay/",
+    "time_models/": "../time_models/, ../indoor_analysis/feature_importance_point_band_time_models/",
 }
 
 
@@ -45,7 +45,7 @@ def main(argv: list[str] | None = None) -> None:
     for subfolder, successor in SUCCESSOR_MAP.items():
         marker = "found" if (MODULE_ROOT / subfolder).exists() else "missing"
         print(f"  - {subfolder} ({marker}) -> see {successor}")
-    print("\nSee README.md and Summary_findings.md for details.")
+    print("\nSee README.md and summaryFindings.md for details.")
 
 
 if __name__ == "__main__":

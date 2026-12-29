@@ -17,7 +17,7 @@ from relay_best_event_analysis import (  # noqa: E402
 )
 
 ROOT = Path(__file__).resolve().parent
-OUT = ROOT / "Distance_Relays_Findings"
+OUT = ROOT / "distance_relays_findings"
 
 DISTANCE_INDIVIDUAL = {
     9: "800m",

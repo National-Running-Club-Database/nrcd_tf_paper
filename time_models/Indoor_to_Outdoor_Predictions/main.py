@@ -1,4 +1,4 @@
-"""CLI for Indoor_to_Outdoor_Predictions.
+"""CLI for indoor_to_outdoor_predictions.
 
 Usage:
   python main.py              # baseline + feature-aware reports

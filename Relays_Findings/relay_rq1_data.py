@@ -26,7 +26,7 @@ from scoring.columns import points_col as scoring_points_col  # noqa: E402
 NON_RELAYS_ROOT = PROJECT_ROOT / "non_relays_findings"
 EVENT_MAP = {
     int(r["running_event_id"]): r["event_name"]
-    for r in csv.DictReader(open(NON_RELAYS_ROOT / "Distance_Events_Counting" / "running_event.csv"))
+    for r in csv.DictReader(open(NON_RELAYS_ROOT / "distance_events_counting" / "running_event.csv"))
 }
 
 SEASONS = ["2024", "2025", "2026"]
@@ -43,13 +43,13 @@ STANDARD_RELAY_IDS = set(STANDARD_RELAY_MAP)
 PRELIM_EVENT_IDS = {3, 4}
 FIELD_EVENT_IDS = {38, 39, 40, 41, 42, 43, 44, 45, 46}
 
-RELAY_SOURCE = ("Sprinters_Relays_Findings", "Sprinters")
+RELAY_SOURCE = ("sprinters_relays_findings", "Sprinters")
 
 DISCIPLINE_INDIVIDUAL = [
-    ("Sprints", "Sprinters_Relays_Findings", "Sprinters", {3, 4, 6}, ["100m", "200m", "400m"]),
-    ("Distance", "Distance_Relays_Findings", "Distance", {9, 11, 17, 20}, ["800m", "1500m", "3000m Steeplechase", "5000m"]),
-    ("Jumps", "Jumps_Relays_Findings", "Jumps", {38, 39, 40}, ["Long Jump", "Triple Jump", "High Jump"]),
-    ("Throws", "Throws_Relays_Findings", "Throws", {41, 42, 43, 45}, ["Shot Put", "Discus", "Hammer Throw", "Javelin Throw"]),
+    ("Sprints", "sprinters_relays_findings", "Sprinters", {3, 4, 6}, ["100m", "200m", "400m"]),
+    ("Distance", "distance_relays_findings", "Distance", {9, 11, 17, 20}, ["800m", "1500m", "3000m Steeplechase", "5000m"]),
+    ("Jumps", "jumps_relays_findings", "Jumps", {38, 39, 40}, ["Long Jump", "Triple Jump", "High Jump"]),
+    ("Throws", "throws_relays_findings", "Throws", {41, 42, 43, 45}, ["Shot Put", "Discus", "Hammer Throw", "Javelin Throw"]),
 ]
 
 HURDLES_MEN = {35: "110m Hurdles", 37: "400m Hurdles"}
@@ -109,7 +109,7 @@ def all_event_sources(gender: str) -> list[tuple[str, str, str, set[int]]]:
     """Discipline label, folder, prefix, event ids for this gender."""
     sources = [(d, f, p, ids) for d, f, p, ids, _ in DISCIPLINE_INDIVIDUAL]
     hmap = hurdles_event_map(gender)
-    sources.append(("Hurdles", "Hurdles_Relays_Findings", "Hurdles", set(hmap)))
+    sources.append(("Hurdles", "hurdles_relays_findings", "Hurdles", set(hmap)))
     sources.append(("Relays", *RELAY_SOURCE, set(STANDARD_RELAY_IDS)))
     return sources
 
@@ -145,7 +145,7 @@ def load_athlete_event_bests_for_discipline(
 ) -> dict[str, dict[str, float]]:
     """Personal bests for one discipline folder (individual + relay leg expansion)."""
     if discipline == "Hurdles":
-        folder, prefix = "Hurdles_Relays_Findings", "Hurdles"
+        folder, prefix = "hurdles_relays_findings", "Hurdles"
         allowed = set(hurdles_event_map(gender)) | STANDARD_RELAY_IDS
     else:
         folder = prefix = None

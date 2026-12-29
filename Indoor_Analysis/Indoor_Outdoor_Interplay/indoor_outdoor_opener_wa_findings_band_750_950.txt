@@ -102,4 +102,4 @@ Caveats
   • This file restricts to outdoor opener WA ∈ [750, 950); indoor opener
     WA is unrestricted (may fall outside the band).
 
-Source: indoor_analysis/Indoor_Outdoor_Interplay/analyze_indoor_outdoor_opener_wa.py
+Source: indoor_analysis/indoor_outdoor_interplay/analyze_indoor_outdoor_opener_wa.py

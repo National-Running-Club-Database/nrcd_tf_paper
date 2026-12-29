@@ -1,9 +1,8 @@
 # Number Of Events Question
 
-Descriptive (non-causal) analyses of the research question: **does competing in more
-races during a season associate with a bigger World Athletics (WA) score improvement,
-and when in the season do athletes actually hit their season best?** The causal,
-fixed-effects follow-up to this module lives in `../causal_analysis/`.
+Descriptive analyses of race count versus seasonal WA change, and of when athletes hit
+their season best. Season-max minus first-date WA rises with race count even without
+improvement; see `../causal_analysis/order_statistic_checks/` and `../causal_analysis/`.
 
 ## What this folder does
 
@@ -56,7 +55,7 @@ number_of_events_question/
 ├── best_event_proportion_report.txt
 ├── best_event_proportion_report_by_season.txt
 ├── plots/                          # point_jump_{gender}_{group}_{season}.png
-├── Averaged_Out_Plots/             # point_jump_{gender}_{group}_averaged_2024_2026.png
+├── averaged_out_plots/             # point_jump_{gender}_{group}_averaged_2024_2026.png
 └── research/
     ├── inferential_report.txt      # bootstrap CIs, Spearman tests, design caveats
     ├── point_jump_bootstrap_ci_by_bin.csv
@@ -68,7 +67,7 @@ number_of_events_question/
 ## Methods
 
 - **Combined dataset**: all relay-inclusive discipline CSVs from `relays_findings/` (and
-  event names from `non_relays_findings/Distance_Events_Counting/running_event.csv`),
+  event names from `non_relays_findings/distance_events_counting/running_event.csv`),
   deduplicated by `result_id`. Relay leg athletes each receive the team WA score for
   that relay appearance.
 - **Season window**: outdoor year file (2024/2025/2026), results on/after March 1.
@@ -84,18 +83,18 @@ number_of_events_question/
 
 ## Dependencies on other folders
 
-- **`relays_findings/{Distance,Hurdles,Jumps,Sprinters,Throws}_relays_findings/*.csv`** —
+- **`relays_findings/{sprinters,distance,hurdles,jumps,throws}RelaysFindings/*.csv`** —
   source per-discipline relay result files, combined and deduplicated here.
-- **`non_relays_findings/Distance_Events_Counting/running_event.csv`** — event ID → name
+- **`non_relays_findings/distance_events_counting/running_event.csv`** — event ID → name
   lookup table.
-- **`non_relays_findings/Sprints_Events_Counting/.pylibs/`** — vendored `matplotlib`
+- **`non_relays_findings/sprints_events_counting/.pylibs/`** — vendored `matplotlib`
   wheels used as a `sys.path` fallback.
 - Downstream: **`causal_analysis/analyze_causal_competition_volume.py`** consumes
   `athlete_point_jumps_by_season.csv` produced here.
 
 ## Related documents
 
-- [Summary_findings.md](Summary_findings.md) — key numbers and limitations
+- [summaryFindings.md](summaryFindings.md) — key numbers and limitations
 - `point_jump_findings.txt`, `best_event_proportion_report.txt`,
   `best_event_proportion_report_by_season.txt` — full generated text reports
 - `research/inferential_report.txt` — bootstrap CIs and Spearman hypothesis tests

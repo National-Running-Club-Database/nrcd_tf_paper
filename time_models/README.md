@@ -2,17 +2,16 @@
 
 Cross-event time-prediction models for outdoor track: given an athlete's personal best
 in one event, predict their likely time in another event (and, by extension, their World
-Athletics point total). This is the largest and most heavily subdivided module in the
-repo — it explores many candidate modeling strategies (pooled linear, point-banded,
-cohort/feature-routed, specialization-stratified, race-count-stratified) rather than
-shipping a single final model.
+Athletics point total). Paper-facing results use matched banding and **non-circular**
+feature routing. Circular catalogs that allowed the prediction-target WA are archived
+under `point_bands_time_models/feature_importance_point_band_time_models/archive_circular_routing/`.
 
 ## What this folder does
 
 ### Root-level build scripts (wired into `main.py`)
 
 1. **`build_cross_event_time_models.py`** — the baseline: pooled linear OLS
-   `to_event = a + b × from_event` for every ordered Sprints/Distance event pair
+   `to_event = a + b × from_event` for every ordered sprints/distance event pair
    (steeplechase excluded). Outputs `cross_event_time_models.csv` /
    `cross_event_time_models_report.txt`. This is the baseline every other subfolder
    compares against.
@@ -26,12 +25,12 @@ shipping a single final model.
 
 | Subfolder | Question | Primary script(s) |
 |-----------|----------|--------------------|
-| `Point_Bands_Time_Models/` | Does banding athletes by WA score range improve accuracy? | `analyze_point_bands_time_models.py`, `generate_point_band_formulas.py` |
-| `Point_Bands_Time_Models/Feature_Importance_Point_Band_Time_Models/` | Do cohort features (bal/spec, best_event, etc.) beat the pooled band model? | `analyze_feature_importance_point_bands.py`, `generate_new_feature_important_time_models.py` |
-| `Point_Bands_Time_Models/Balanced_Specialization_Counts/` | How many athletes are "balanced" vs "specialized" per band? | `count_balanced_specialization_by_band.py` |
+| `point_bands_time_models/` | Does banding athletes by WA score range improve accuracy on matched pairs? | `analyze_point_bands_time_models.py`, `generate_point_band_formulas.py`, `compare_matched_banding.py` |
+| `point_bands_time_models/feature_importance_point_band_time_models/` | Do non-circular cohort features beat the pooled band model? | Current catalogs are the non-circular files; circular scripts write to `archive_circular_routing/` |
+| `point_bands_time_models/balanced_specialization_counts/` | How many athletes are "balanced" vs "specialized" per band? | `count_balanced_specialization_by_band.py` |
 | `specialized_time_models/` | Does event-group specialization (WA spread) help or hurt prediction? | `analyze_specialization_time_models.py`, `build_specialization_time_models.py` |
-| `Short_Long_Specialization_Time_Models/` | Short-sprint vs long-sprint / mid- vs long-distance stratification | `analyze_short_long_specialization.py` |
-| `Combined_Specialization_Time_Models/` | Specialization × another factor combined | `analyze_combined_specialization.py` |
+| `short_long_specialization_time_models/` | Short-sprint vs long-sprint / mid- vs long-distance stratification | `analyze_short_long_specialization.py` |
+| `combined_specialization_time_models/` | Specialization × another factor combined | `analyze_combined_specialization.py` |
 | `six_to_ten_races_time_models/` | Do 6-10-race-cohort models differ from the 5-6-race baseline? | `analyze_6_to_10_races_time_models.py`, `build_bal_spec_6_to_10_models.py` |
 | `new_factors/` | Do new engineered factors (doubling, combined bal×best-event) help? | `analyze_new_factors.py` |
 | `new_factors/doubling_analysis/` | Does doubling (2+ events per meet) change scores or predictability? | `analyze_doubling.py`, `analyze_doubling_wa_buffer.py` |
@@ -51,7 +50,7 @@ python main.py higher_races_report
 python main.py all
 
 # subfolder pipelines (run directly), e.g.:
-python Point_Bands_Time_Models/analyze_point_bands_time_models.py
+python point_bands_time_models/analyze_point_bands_time_models.py
 python specialized_time_models/analyze_specialization_time_models.py
 python new_factors/doubling_analysis/analyze_doubling.py
 python six_to_ten_races_time_models/analyze_6_to_10_races_time_models.py
@@ -68,12 +67,12 @@ time_models/
 ├── time_models_5_races_formulas.txt
 ├── time_models_5_or_6_races_formulas.txt
 ├── time_models_higher_races_formulas.txt
-├── Point_Bands_Time_Models/
-│   ├── Feature_Importance_Point_Band_Time_Models/
-│   └── Balanced_Specialization_Counts/
+├── point_bands_time_models/
+│   ├── feature_importance_point_band_time_models/
+│   └── balanced_specialization_counts/
 ├── specialized_time_models/
-├── Short_Long_Specialization_Time_Models/
-├── Combined_Specialization_Time_Models/
+├── short_long_specialization_time_models/
+├── combined_specialization_time_models/
 ├── six_to_ten_races_time_models/        # renamed from "6-10 races_time_models"
 ├── new_factors/
 │   ├── doubling_analysis/
@@ -99,8 +98,8 @@ time_models/
   fitting, on the hypothesis that athletes of similar ability transfer between events
   more predictably than the full population.
 - **Cohort/feature routing**: within a band, route athletes to a cohort-specific formula
-  based on a label (balanced/specialized, best-event, which event they're coming
-  *from*, etc.) instead of one pooled formula for the whole band.
+  only from a non-circular profile (indoor multi-event preferred; otherwise outdoor
+  marks excluding the prediction target). Ineligible athletes receive the pooled formula.
 - **Alternative functional forms** (`model_search/`): median ratio, quadratic,
   log-linear, k-NN median, multivariate OLS, binned ratio, robust trimmed linear,
   chain-residual-adjusted — compared against the linear baseline per pair.
@@ -110,18 +109,20 @@ time_models/
 - Uses relay-inclusive discipline CSVs from `../relays_findings/` (via each subfolder's
   own data-loading code) and, where noted in individual scripts, steeplechase-corrected
   distance data from `../new_steeplechase_data/`.
-- `indoor_analysis/Point_Bands_Time_Models/` and
-  `indoor_analysis/Feature_Importance_Point_Band_Time_Models/` mirror this folder's
+- `indoor_analysis/point_bands_time_models/` and
+  `indoor_analysis/feature_importance_point_band_time_models/` mirror this folder's
   point-band methodology for indoor track.
 - `../test_dataset_time_models/` externally validates a subset of these formulas
   (steeplechase-band pair models) against dated NCAA D1 results — see that folder's
-  `Summary_findings.md` for out-of-sample accuracy.
+  `summaryFindings.md` for out-of-sample accuracy.
 - `../coaches_analysis/` and `../new_steeplechase_data/coaches_analysis/` translate
   some of these formulas into roster-planning recommendations.
 
 ## Related documents
 
-- [Summary_findings.md](Summary_findings.md) — condensed key results across all subfolders
-- `Point_Bands_Time_Models/point_band_combined_report.txt` — full point-band leaderboard
-- `Point_Bands_Time_Models/Feature_Importance_Point_Band_Time_Models/feature_importance_combined_report.txt` — full cohort-routing comparison
+- [summaryFindings.md](summaryFindings.md) — condensed key results across all subfolders
+- `point_bands_time_models/point_band_combined_report.txt` — full point-band leaderboard
+- `point_bands_time_models/matched_banding_comparison.txt` — matched 18-pair banding comparison
+- `point_bands_time_models/feature_importance_point_band_time_models/feature_aware_noncircular_findings.txt` — current non-circular routing comparison
+- `point_bands_time_models/feature_importance_point_band_time_models/archive_circular_routing/` — withdrawn circular catalogs
 - `model_search/model_search_report.txt` — full functional-form comparison

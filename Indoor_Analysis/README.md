@@ -9,20 +9,20 @@ indoor point-band time models, and the indoor→outdoor season-opener transition
 ### Top-level analyses (wired into `main.py`)
 
 1. **`analyze_indoor_rq1a.py`** — best-event counts and pairwise comparisons for
-   indoor Sprints (60m/200m/400m), Distance (800m/Mile/3000m/5000m), Hurdles
-   (55m/60m Hurdles), Jumps (LJ/TJ/HJ), and Throws (Shot Put/Discus/Javelin).
-   Outputs per-discipline folders under `RQ1A_Best_Event/`.
+   indoor sprints (60m/200m/400m), distance (800m/Mile/3000m/5000m), hurdles
+   (55m/60m hurdles), jumps (LJ/TJ/HJ), and throws (Shot Put/Discus/Javelin).
+   Outputs per-discipline folders under `rq1a_best_event/`.
 2. **`analyze_indoor_point_bands.py`** — searches WA point-band widths/placements for
-   indoor time-equivalency models (Sprints 60/200/400, Distance 800/Mile/3000; relays
-   excluded). Outputs to `Point_Bands_Time_Models/`.
+   indoor time-equivalency models (sprints 60/200/400, distance 800/Mile/3000; relays
+   excluded). Outputs to `point_bands_time_models/`.
 
 ### Subfolder analyses (run individually — not wired into `main.py`)
 
-- **`Indoor_Outdoor_Interplay/analyze_indoor_outdoor_opener_wa.py`** — compares indoor
+- **`indoor_outdoor_interplay/analyze_indoor_outdoor_opener_wa.py`** — compares indoor
   vs. outdoor season-opener WA scores for athletes who compete in both seasons.
-- **`Feature_Importance_Point_Band_Time_Models/analyze_indoor_feature_importance_point_bands.py`**
-  — cohort-formula feature importance for indoor point bands (mirrors the outdoor
-  version in `../time_models/Point_Bands_Time_Models/Feature_Importance_Point_Band_Time_Models/`).
+- **`feature_importance_point_band_time_models/analyze_indoor_feature_importance_point_bands.py`**
+  — cohort-formula feature importance for indoor point bands. Outdoor paper routing
+  is now non-circular; these indoor catalogs have not been re-fit under that rule.
 
 ## How to run
 
@@ -34,8 +34,8 @@ python main.py point_bands
 python main.py all
 
 # subfolder scripts (run directly):
-python Indoor_Outdoor_Interplay/analyze_indoor_outdoor_opener_wa.py
-python Feature_Importance_Point_Band_Time_Models/analyze_indoor_feature_importance_point_bands.py
+python indoor_outdoor_interplay/analyze_indoor_outdoor_opener_wa.py
+python feature_importance_point_band_time_models/analyze_indoor_feature_importance_point_bands.py
 ```
 
 ## Layout
@@ -45,17 +45,17 @@ indoor_analysis/
 ├── main.py
 ├── analyze_indoor_rq1a.py
 ├── analyze_indoor_point_bands.py
-├── RQ1A_Best_Event/
+├── rq1a_best_event/
 │   ├── rq1a_indoor_summary.txt
-│   └── {Distance,Sprints,Hurdles,Jumps,Throws}/   # best-event + pairwise counts/histograms
-├── Point_Bands_Time_Models/
+│   └── {distance,sprints,hurdles,jumps,throws}/   # best-event + pairwise counts/histograms
+├── point_bands_time_models/
 │   ├── point_band_findings_width_200.txt
 │   ├── point_band_report_width_200.txt
 │   └── point_band_{cohort,summary,pair_results}_width_200.csv
-├── Feature_Importance_Point_Band_Time_Models/     # cohort-formula feature importance (indoor)
-├── Indoor_Outdoor_Interplay/                      # season-opener WA comparison
-├── Indoor_Distance/, Indoor_Sprints/, Indoor_Hurdles/,
-│   Indoor_Jumps/, Indoor_Throws/                  # source data CSVs (2024-2026)
+├── feature_importance_point_band_time_models/     # cohort-formula feature importance (indoor)
+├── indoor_outdoor_interplay/                      # season-opener WA comparison
+├── indoor_distance/, indoor_sprints/, indoor_hurdles/,
+│   indoor_jumps/, indoor_throws/                  # source data CSVs (2024-2026)
 ```
 
 ## Methods
@@ -65,7 +65,7 @@ indoor_analysis/
   filter, since indoor season timing differs). Relay team WA is credited to every leg
   athlete; specialization reads should prefer the `*_2plus_individual.txt` /
   `pairwise_*_individual.txt` outputs, since "all athletes" counts are relay-inflated
-  for Hurdles/Jumps/Throws.
+  for hurdles/jumps/throws.
 - **Point bands**: WA point bands of width 200, tested at 50-point starting increments;
   ranked by mean cross-validated (CV) time-prediction error in seconds, among pairs with
   sufficient sample size.
@@ -77,13 +77,13 @@ indoor_analysis/
 
 - **`new_steeplechase_data/`** — the indoor↔outdoor opener comparison uses corrected
   outdoor distance/steeplechase WA scores from this folder when available.
-- **`time_models/Point_Bands_Time_Models/Feature_Importance_Point_Band_Time_Models/`** —
+- **`time_models/point_bands_time_models/feature_importance_point_band_time_models/`** —
   the outdoor analogue of this folder's indoor feature-importance analysis; useful for
   side-by-side indoor/outdoor comparison.
 
 ## Related documents
 
-- [Summary_findings.md](Summary_findings.md) — key numbers and limitations
-- `RQ1A_Best_Event/rq1a_indoor_summary.txt` — full RQ1A narrative
-- `Point_Bands_Time_Models/point_band_findings_width_200.txt` — full point-band leaderboard
-- `Indoor_Outdoor_Interplay/indoor_outdoor_opener_wa_findings_band_750_950.txt` — full opener-comparison report
+- [summaryFindings.md](summaryFindings.md) — key numbers and limitations
+- `rq1a_best_event/rq1a_indoor_summary.txt` — full RQ1A narrative
+- `point_bands_time_models/point_band_findings_width_200.txt` — full point-band leaderboard
+- `indoor_outdoor_interplay/indoor_outdoor_opener_wa_findings_band_750_950.txt` — full opener-comparison report

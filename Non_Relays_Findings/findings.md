@@ -2,7 +2,7 @@
 
 **Data:** National Running Club Database (NRCD), outdoor track 2024–2026  
 **Metric:** World Athletics scoring points (gender-specific)  
-**Disciplines:** Sprints, Distance, Hurdles, Jumps, Throws
+**Disciplines:** sprints, distance, hurdles, jumps, throws
 
 ---
 
@@ -28,7 +28,7 @@ Three central conclusions emerge:
 | **RQ1C (most competitive)** | Event with the largest margin above the 3-year average **8th-place nationals WA threshold**; if none clear the bar, the smallest deficit |
 
 **Analysis windows:** Individual seasons (2024, 2025, 2026) and combined 2024–2026.  
-**Outputs:** Discipline folders (`*_Events_Counting/`), `RQ1B_Nationals/`, `RQ1C_Competitiveness/`.
+**Outputs:** Discipline folders (`*_Events_Counting/`), `rq1b_nationals/`, `rq1c_competitiveness/`.
 
 ---
 
@@ -89,13 +89,13 @@ Despite meaningful participation (281 men, 135 women across three seasons), stee
 - **Men:** 100m beats 200m (239 vs. 208); 200m beats 400m (155 vs. 136) — a gradient toward shorter events.
 - **Women:** 100m dominates 200m (171 vs. 32, **84%**); but **400m beats 200m** (94 vs. 34) among dual athletes — women who extend to the 400m tend to score higher there than in the 200m.
 
-### Finding 5: Hurdles, jumps, and throws show discipline-specific specialization
+### Finding 5: hurdles, jumps, and throws show discipline-specific specialization
 
 | Discipline | Men — modal best event | Women — modal best event |
 |------------|------------------------|--------------------------|
-| Hurdles | 400m Hurdles (154) | 400m Hurdles (75) |
-| Jumps | Long Jump (198) | Long Jump (119) |
-| Throws | Shot Put (127) | Shot Put (99) |
+| hurdles | 400m hurdles (154) | 400m hurdles (75) |
+| jumps | Long Jump (198) | Long Jump (119) |
+| throws | Shot Put (127) | Shot Put (99) |
 
 ### Finding 6: Season-to-season patterns are stable
 
@@ -160,17 +160,17 @@ In 2026, women's 5000m 8th-place WA (**846**) ranked **#1 for women that year** 
 
 | Discipline | Men | Women |
 |------------|-----|-------|
-| Sprints | 94.0% | 91.4% |
-| Throws | 96.4% | 65.8% |
-| Jumps | 75.5% | 78.1% |
-| Distance | **75.8%** | **68.6%** |
-| Hurdles | 66.7% | 83.0% |
+| sprints | 94.0% | 91.4% |
+| throws | 96.4% | 65.8% |
+| jumps | 75.5% | 78.1% |
+| distance | **75.8%** | **68.6%** |
+| hurdles | 66.7% | 83.0% |
 
 **24–35% of multi-event distance athletes** should pursue a different event than their absolute best to maximize nationals competitiveness. Sprinters show the highest agreement (~91–94%).
 
 ### Finding 12: The "best" event is not always the most competitive event
 
-**Distance example (men, 2024–2026):**
+**distance example (men, 2024–2026):**
 
 | Metric | 1500m | 5000m | Steeple |
 |--------|-------|-------|---------|
@@ -199,8 +199,8 @@ Among athletes who compete in **both 1500m and steeplechase**:
 
 | Men | Clear rate | Women | Clear rate |
 |-----|------------|-------|------------|
-| 110m Hurdles | **28.4%** | High Jump | **37.3%** |
-| High Jump | 27.9% | 400m Hurdles | 34.8% |
+| 110m hurdles | **28.4%** | High Jump | **37.3%** |
+| High Jump | 27.9% | 400m hurdles | 34.8% |
 | Triple Jump | 23.0% | Triple Jump | 31.6% |
 | Discus | 19.1% | Discus | 29.1% |
 | … | | … | |
@@ -251,9 +251,9 @@ Steeplechase represents a **nationals opportunity event** more than a **peak-sco
 
 | Discipline | Men with 2+ events | Women with 2+ events |
 |------------|-------------------|---------------------|
-| Sprints | 647 / 1,248 (52%) | 290 / 542 (54%) |
-| Distance | 961 / 1,933 (50%) | 424 / 946 (45%) |
-| Throws | 112 / 191 (59%) | 73 / 128 (57%) |
+| sprints | 647 / 1,248 (52%) | 290 / 542 (54%) |
+| distance | 961 / 1,933 (50%) | 424 / 946 (45%) |
+| throws | 112 / 191 (59%) | 73 / 128 (57%) |
 
 Roughly **half** of athletes in sprints, distance, and throws compete in multiple events within their discipline — making pairwise and RQ1C analyses directly relevant to roster decisions.
 
@@ -289,12 +289,12 @@ Roughly **half** of athletes in sprints, distance, and throws compete in multipl
 |----------|----------|
 | RQ1A best-event counts & histograms | `{Discipline}_Events_Counting/best_event_counts_{gender}_{year}.txt` |
 | RQ1A pairwise comparisons | `{Discipline}_Events_Counting/pairwise_best_event_counts_{gender}_{year}.txt` |
-| RQ1B nationals distributions | `RQ1B_Nationals/rq1b_summary_{year}.txt`, `rq1b_distributions_{year}.png` |
-| RQ1B 8th-place rankings | `RQ1B_Nationals/rq1b_nationals_8th_place_rankings_by_year_gender.txt` |
-| RQ1B 3-year average thresholds | `RQ1B_Nationals/rq1b_nationals_8th_place_rankings_3yr_avg_by_gender.txt` |
-| RQ1C competitiveness analysis | `RQ1C_Competitiveness/rq1c_competitiveness_analysis.txt` |
+| RQ1B nationals distributions | `rq1b_nationals/rq1b_summary_{year}.txt`, `rq1b_distributions_{year}.png` |
+| RQ1B 8th-place rankings | `rq1b_nationals/rq1b_nationals_8th_place_rankings_by_year_gender.txt` |
+| RQ1B 3-year average thresholds | `rq1b_nationals/rq1b_nationals_8th_place_rankings_3yr_avg_by_gender.txt` |
+| RQ1C competitiveness analysis | `rq1c_competitiveness/rq1c_competitiveness_analysis.txt` |
 | Analysis scripts | `analyze_rq1b_nationals.py`, discipline-specific `analyze_*.py` files |
-| Research question framework | `Research_Questions.md` |
+| Research question framework | `researchQuestions.md` |
 
 ---
 

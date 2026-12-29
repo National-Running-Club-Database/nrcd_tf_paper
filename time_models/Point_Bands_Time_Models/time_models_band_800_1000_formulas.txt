@@ -1,4 +1,4 @@
-Cross-Event Time Models — WA Point Band 800-1000 (Width 200) (Sprints & Distance)
+Cross-Event Time Models — WA Point Band 800-1000 (Width 200) (sprints & distance)
 ======================================================================================
 
 Method:
@@ -8,7 +8,7 @@ Method:
   • Athlete-season PB: fastest valid mark per event within that season (WA > 0).
   • Model selection: 5-fold cross-validation across 8+ candidate model families;
     the formula below is the lowest-CV-median-|error| winner for each pair.
-  • Relays and 3000m Steeplechase excluded. Sprints and Distance only.
+  • Relays and 3000m Steeplechase excluded. sprints and distance only.
   • Minimum n = 20 athlete-season pairs required to report a model.
   • CV settings: seed=42, folds=5.
 
@@ -18,10 +18,15 @@ Use:
     time to World Athletics points in the TARGET event table.
   • Treat CV median |error| as the typical ± uncertainty band (cross-validated).
   • Do not compare WA across events directly.
+  • Men's 800m↔1500m band formulas are omitted: any-event band membership
+    flattens those slopes (r≈0.007; 800m = 125.826 − 0.035 × 1500m has the
+    wrong sign). Use the full-population line
+    1500m = 27.594 + 1.856 × 800m.
 
 Coverage note:
   18 of 24 event pairs met n ≥ 20 in band 800-1000 (351 athlete-seasons).
   Mean CV median |error| across reported pairs: 2.838s.
+  Matched unbanded mean CV MedAE on the same 18 pairs: 4.642s.
 
 
 Sprints — Men
@@ -175,12 +180,11 @@ Distance — Men
   Ratio 5000m/1500m: median 3.795 (IQR 3.684–3.875)
   Median times in sample: 1500m 240.93s, 5000m 911.44s
 
-1500m -> 800m  (n=79 athlete-seasons, r=0.007)
-  Model: robust_trimmed_linear
-  Formula: 800m = 125.826 + -0.035 × 1500m
-  CV median |error|: 2.116s | full-sample median |error|: 2.023s
-  Ratio 800m/1500m: median 0.487 (IQR 0.475–0.499)
-  Median times in sample: 1500m 242.35s, 800m 117.52s
+1500m -> 800m  (n=79 athlete-seasons)
+  Omitted: band [800, 1000) membership flattens this slope (r=0.007) and the
+  fitted line 800m = 125.826 − 0.035 × 1500m has the wrong sign.
+  Use the full-population reverse of 1500m = 27.594 + 1.856 × 800m.
+
 
 5000m -> 1500m  (n=57 athlete-seasons, r=0.534)
   Model: knn_median
@@ -196,12 +200,11 @@ Distance — Men
   Ratio 800m/5000m: median 0.130 (IQR 0.122–0.132)
   Median times in sample: 5000m 915.95s, 800m 118.16s
 
-800m -> 1500m  (n=79 athlete-seasons, r=0.007)
-  Model: robust_trimmed_linear
-  Formula: 1500m = 239.699 + 0.019 × 800m
-  CV median |error|: 3.011s | full-sample median |error|: 2.872s
-  Ratio 1500m/800m: median 2.052 (IQR 2.004–2.101)
-  Median times in sample: 800m 117.52s, 1500m 242.35s
+800m -> 1500m  (n=79 athlete-seasons)
+  Omitted: band [800, 1000) membership flattens this slope
+  (1500m ≈ 239.699 + 0.019 × 800m, r=0.007).
+  Use the full-population line 1500m = 27.594 + 1.856 × 800m.
+
 
 800m -> 5000m  (n=24 athlete-seasons, r=-0.342)
   Model: knn_median
@@ -238,10 +241,10 @@ Distance — Women
   Ratio 1500m/800m: median 2.004 (IQR 1.977–2.029)
   Median times in sample: 800m 145.15s, 1500m 291.39s
 
-Not reported for Sprints — Women (n < 20 athlete-season pairs):
+Not reported for sprints — Women (n < 20 athlete-season pairs):
   100m -> 400m, 400m -> 100m
 
-Not reported for Distance — Women (n < 20 athlete-season pairs):
+Not reported for distance — Women (n < 20 athlete-season pairs):
   800m -> 5000m, 1500m -> 5000m, 5000m -> 800m, 5000m -> 1500m
 
 Pair summary tables
@@ -266,10 +269,10 @@ Sprints — Women (band 800-1000)
 Distance — Men (band 800-1000)
   From     To           n      r  CV Med|err|  Formula
   1500m    5000m       57  0.534      12.327s  5000m = 1500m × ratio_bin(1500m)  [nearest speed bin; see binned table below]
-  1500m    800m        79  0.007       2.116s  800m = 125.826 + -0.035 × 1500m
+  1500m    800m        79     —            —  omitted; use full-population formula
   5000m    1500m       57  0.534       3.165s  k=20 nearest neighbors
   5000m    800m        24 -0.342       2.230s  k=20 nearest neighbors
-  800m     1500m       79  0.007       3.011s  1500m = 239.699 + 0.019 × 800m
+  800m     1500m       79     —            —  omitted; use 1500m = 27.594 + 1.856 × 800m
   800m     5000m       24 -0.342      19.215s  k=20 nearest neighbors
 
 Distance — Women (band 800-1000)
@@ -284,4 +287,4 @@ When to use these vs other formula sets
     time_models_5_races_formulas.txt (5 races), and
     cross_event_time_models_report.txt (full sample).
 
-Source: Point_Bands_Time_Models/generate_point_band_formulas.py
+Source: point_bands_time_models/generate_point_band_formulas.py

@@ -6,7 +6,7 @@ time models on indoor data when band width = 200 points?
 
 Method:
   • Data: indoor_analysis CSVs 2024–2026 (all dates in files).
-  • Events: Sprints (60/200/400) and Distance (800/Mile/3000) only.
+  • Events: sprints (60/200/400) and distance (800/Mile/3000) only.
   • Excludes relay results.
   • Inclusion: athlete-season enters a band if ≥1 individual result has
     WA points in [lo, lo+200).
@@ -50,22 +50,22 @@ Most accurate band
 
 Pair results — band 800-1000
 ----------------------------------------
-  Men Distance 3000m->800m n=20  binned_ratio  CV=2.426s
-  Men Distance 3000m->Mile n=48  binned_ratio  CV=3.960s
-  Men Distance 800m->3000m n=20  robust_trimmed_linear  CV=6.756s
-  Men Distance 800m->Mile n=47  robust_trimmed_linear  CV=5.044s
-  Men Distance Mile->3000m n=48  robust_trimmed_linear  CV=9.776s
-  Men Distance Mile->800m n=47  robust_trimmed_linear  CV=1.264s
-  Men Sprints 200m->400m n=37  robust_trimmed_linear  CV=1.215s
-  Men Sprints 200m->60m n=129  robust_trimmed_linear  CV=0.074s
-  Men Sprints 400m->200m n=37  knn_median  CV=0.295s
-  Men Sprints 400m->60m n=28  robust_trimmed_linear  CV=0.077s
-  Men Sprints 60m->200m n=129  knn_median  CV=0.275s
-  Men Sprints 60m->400m n=28  knn_median  CV=1.302s
-  Women Sprints 200m->400m n=24  knn_median  CV=0.623s
-  Women Sprints 200m->60m n=52  quadratic  CV=0.066s
-  Women Sprints 400m->200m n=24  robust_trimmed_linear  CV=0.538s
-  Women Sprints 60m->200m n=52  binned_ratio  CV=0.376s
+  Men distance 3000m->800m n=20  binned_ratio  CV=2.426s
+  Men distance 3000m->Mile n=48  binned_ratio  CV=3.960s
+  Men distance 800m->3000m n=20  robust_trimmed_linear  CV=6.756s
+  Men distance 800m->Mile n=47  robust_trimmed_linear  CV=5.044s
+  Men distance Mile->3000m n=48  robust_trimmed_linear  CV=9.776s
+  Men distance Mile->800m n=47  robust_trimmed_linear  CV=1.264s
+  Men sprints 200m->400m n=37  robust_trimmed_linear  CV=1.215s
+  Men sprints 200m->60m n=129  robust_trimmed_linear  CV=0.074s
+  Men sprints 400m->200m n=37  knn_median  CV=0.295s
+  Men sprints 400m->60m n=28  robust_trimmed_linear  CV=0.077s
+  Men sprints 60m->200m n=129  knn_median  CV=0.275s
+  Men sprints 60m->400m n=28  knn_median  CV=1.302s
+  Women sprints 200m->400m n=24  knn_median  CV=0.623s
+  Women sprints 200m->60m n=52  quadratic  CV=0.066s
+  Women sprints 400m->200m n=24  robust_trimmed_linear  CV=0.538s
+  Women sprints 60m->200m n=52  binned_ratio  CV=0.376s
 
 Top 5 bands by mean best CV
 ---------------------------
